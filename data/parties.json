@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-12T00:44Z",
+ "checked": "2026-12-12T20:54Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1574,7 +1574,7 @@
    "end": "2027-04-24",
    "cc": "FI",
    "country": "Finland",
-   "city": "Hämeenlinna",
+   "city": "Helsinki",
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/68k-inside/68k-inside-2027",

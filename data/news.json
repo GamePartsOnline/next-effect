@@ -1,13 +1,118 @@
 {
- "checked": "2026-12-12T01:45Z",
+ "checked": "2026-12-12T20:55Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://news.scene.org/news/839/demoscene-report-12-december-2026",
+   "title": "Demoscene Report 12 December 2026",
+   "date": "2026-12-12T16:25Z",
+   "summary": "All of the latest news, links and releases from the active demoscene community, this episode in particular covering releases from Transmission64 and Inércia 2026. https://youtu.be/FrCNoadktJM [...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FrCNoadktJM",
+   "title": "Demoscene Report 12 December 2026",
+   "date": "2026-12-12T16:06Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "FrCNoadktJM",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/dig-dug-namcos-1982-classic-comes-to.html",
+   "title": "DIG DUG - Namco's 1982 Arcade classic comes to the Amstrad CPC via AI/DVG Games",
+   "date": "2026-12-12T13:36Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107535",
+   "title": "First Raster Bar (Pixel Punx)",
+   "date": "2026-12-12T13:33Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "First Raster Bar",
+   "group": "Pixel Punx",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107535.gif",
+   "video": "FZ83ZmNsZK8",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/reticulating-splines-free-standalone.html",
+   "title": "Reticulating Splines - A free, standalone recompiled fan remake of SimCity 2000!",
+   "date": "2026-12-12T13:13Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/penguin-adventure-conversion-based-on.html",
+   "title": "Penguin Adventure - A conversion based on the original 1986 MSX version for the Commodore Amiga 500",
+   "date": "2026-12-12T12:55Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/alien-vs-predator-aga-rebellions-1994.html",
+   "title": "Alien vs Predator AGA - Rebellion's 1994 Jaguar classic, rebuilt for the Commodore Amiga AGA",
+   "date": "2026-12-12T12:39Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/835/sos8-release-show-part-1-with-steph-kevman",
+   "title": "SoS8 Release Show part 1 with Steph & Kevman",
+   "date": "2026-12-12T09:08Z",
+   "summary": "12 Dec 2026, 19:00 CET – 20:40 CET Audio · Channel: main Steph and Kevman are here to give you a first taste of the new compilation, playing an assorted...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/836/sos8-release-show-part-2-with-ziphoid-firefox-alpa",
+   "title": "SoS8 Release Show part 2 with Ziphoid, Firefox & ALPA",
+   "date": "2026-12-12T09:08Z",
+   "summary": "12 Dec 2026, 20:45 CET – 23:00 CET Audio & video · Channel: main In the second part of this evening, Ziphoid, Firefox and ALPA will give you...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
   {
    "url": "https://www.indieretronews.com/2026/12/solar-rescue-new-space-shooter-for.html",
    "title": "Solar Rescue - A new space shooter for the Amiga dev'd with SEUCK from 1997",
    "date": "2026-12-11T22:27Z",
    "summary": "",
    "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00072-EN.html",
+   "title": "A festive take on Boulder Dash: SantaDash",
+   "date": "2026-12-11T21:39Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00071-EN.html",
+   "title": "Amiga emulator with IDE: Amulet 0.3.0 for Windows, macOS and Linux",
+   "date": "2026-12-11T21:13Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00070-EN.html",
+   "title": "Amiga emulator: Denise 3.0",
+   "date": "2026-12-11T20:46Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
    "kind": "news"
   },
   {
@@ -1130,16 +1235,6 @@
    "source": "YouTube, Inércia",
    "kind": "video",
    "video": "BN2nOPabcho",
-   "channel": "Inércia"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=coHVXkANXKk",
-   "title": "Impulse 2026 (noite)",
-   "date": "2026-07-11T21:58Z",
-   "summary": "",
-   "source": "YouTube, Inércia",
-   "kind": "video",
-   "video": "coHVXkANXKk",
    "channel": "Inércia"
   },
   {
