@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-12T20:54Z",
+ "checked": "2026-12-13T20:06Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1347,6 +1347,18 @@
    "url": "https://www.demoparty.net/syntax-society/syntax-society-julhack-2026"
   },
   {
+   "id": "experience-2026",
+   "name": "Experience 2026",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "cc": "HU",
+   "country": "Hungary",
+   "city": "Budapest",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/experience/experience-2026"
+  },
+  {
    "id": "vintage-computing-carinthia-42",
    "name": "Vintage Computing Carinthia $42",
    "start": "2026-12-19",
@@ -1603,7 +1615,8 @@
    "city": "Den Haag",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/outline/outline-2027"
+   "url": "https://www.demoparty.net/outline/outline-2027",
+   "website": "https://outlinedemoparty.nl/"
   },
   {
    "id": "nova-2027",

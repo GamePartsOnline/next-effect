@@ -1,7 +1,244 @@
 {
- "checked": "2026-12-12T20:55Z",
+ "checked": "2026-12-13T20:08Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.pouet.net/prod.php?which=107543",
+   "title": "Colors By Deluxe (Brutal Deluxe)",
+   "date": "2026-12-13T19:34Z",
+   "summary": "demo / Apple II GS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Colors By Deluxe",
+   "group": "Brutal Deluxe",
+   "type": "demo",
+   "platform": "Apple II GS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107543.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00093-EN.html",
+   "title": "AROS: Progress in week 50, 2026",
+   "date": "2026-12-13T19:05Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107542",
+   "title": "Tiny Bits (MoonShine)",
+   "date": "2026-12-13T19:02Z",
+   "summary": "demo / Wild",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Tiny Bits",
+   "group": "MoonShine",
+   "type": "demo",
+   "platform": "Wild",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107542.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/cactstyle-tales-of-also-lovely-xmas.html",
+   "title": "Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!",
+   "date": "2026-12-13T14:41Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107541",
+   "title": "Impossible Dream (Vacuum Arts)",
+   "date": "2026-12-13T14:39Z",
+   "summary": "demo / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Impossible Dream",
+   "group": "Vacuum Arts",
+   "type": "demo",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107541.jpg",
+   "video": "CvtiIPoDSRo",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/altered-beast-new-conversion-of-segas.html",
+   "title": "Altered Beast - A new conversion of Sega's 1988 coin-op for the Commodore Amiga via AI/GuruVision",
+   "date": "2026-12-13T14:11Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107540",
+   "title": "demojoe goes on vacation (Tifeco)",
+   "date": "2026-12-13T14:10Z",
+   "summary": "4k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "demojoe goes on vacation",
+   "group": "Tifeco",
+   "type": "4k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107540.png",
+   "video": "ji6p9mmQhpQ",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amimail-pudelkowa-wersja-programu.html",
+   "title": "AmiMAIL - pudełkowa wersja programu | PPA.pl",
+   "date": "2026-12-13T13:24Z",
+   "summary": "W ofercie sklepu APC&TCP dostępna jest fizyczna wersja programu AmiMAIL. Jest to program pocztowy przeznaczony dla systemu AmigaOS 3.2. Stworzony został przez Andreasa Stuermera z wykorzystaniem...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/warphub.html",
+   "title": "WarpHub | PPA.pl",
+   "date": "2026-12-13T13:18Z",
+   "summary": "WarpHub to nowy program, który pozwala na wygodne przeglądanie, instalowanie oraz aktualizację portów gier oraz aplikacji publikowanych na GitHub. Projekt jest skierowany przede wszystkim do...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/ghouls-n-ghosts-cfou-also-sets-out-to.html",
+   "title": "Ghouls 'n Ghosts - CFou! also sets out to improve an Amiga port of an Arcade classic {WIP}",
+   "date": "2026-12-13T12:22Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.indieretronews.com/2026/12/220-rather-cool-browser-based-homage-to.html",
+   "title": "220 - A rather cool browser based homage to the Amiga racer Jaguar XJ220",
+   "date": "2026-12-13T11:49Z",
+   "summary": "",
+   "source": "IndieRetroNews (UK)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/iris-1-59.html",
+   "title": "Iris 1.59 | PPA.pl",
+   "date": "2026-12-13T10:23Z",
+   "summary": "Jacek Piszczek przygotował aktualizację programu do obsługi poczty elektronicznej Iris. Zawiera obejmują wprowadzenie okresowego odświeżania kalendarzy dostępnych na serwerze oraz sprawdzanie czy w...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/dopus-4-21.html",
+   "title": "Dopus 4.21 | PPA.pl",
+   "date": "2026-12-13T10:14Z",
+   "summary": "Dla AmigaOS 3 dostępna jest nowa wersja słynnego programu do zarządzania plikami Directory Opus 4. Spiidy wprowadził w niej głównie poprawki, które niepostrzeżenie wkradły się do ostatniej wersji....",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107539",
+   "title": "Ant Fugue (Bits Lab)",
+   "date": "2026-12-13T08:49Z",
+   "summary": "8k / JavaScript",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Ant Fugue",
+   "group": "Bits Lab",
+   "type": "8k",
+   "platform": "JavaScript",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107539.png",
+   "video": "XQFBNTE0Bsw",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107538",
+   "title": "Esti Mise (Kaszi75)",
+   "date": "2026-12-13T07:57Z",
+   "summary": "demo / ZX Spectrum",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Esti Mise",
+   "group": "Kaszi75",
+   "type": "demo",
+   "platform": "ZX Spectrum",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107538.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00092-EN.html",
+   "title": "Aminet uploads until 12.12.2026",
+   "date": "2026-12-13T07:14Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00091-EN.html",
+   "title": "OS4Depot uploads until 12.12.2026",
+   "date": "2026-12-13T07:14Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00090-EN.html",
+   "title": "AROS Archives uploads until 12.12.2026",
+   "date": "2026-12-13T07:14Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107537",
+   "title": "Astra (Night Shift)",
+   "date": "2026-12-13T05:34Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Astra",
+   "group": "Night Shift",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107537.png",
+   "video": "Tsfdoa9aPBg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107536",
+   "title": "I STARED INTO THE EYE OF EVERYTHING (United Force)",
+   "date": "2026-12-12T23:03Z",
+   "summary": "64k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "I STARED INTO THE EYE OF EVERYTHING",
+   "group": "United Force",
+   "type": "64k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107536.jpg",
+   "video": "QZOJbtuLi80",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=25685&rss",
+   "title": "Steveboy left Blazon",
+   "date": "2026-12-12T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
+  },
+  {
+   "url": "https://scenesat.com/show/4669",
+   "title": "SoS8 Release Show part 2",
+   "date": "2026-12-12T20:29Z",
+   "summary": "In the second part of this evening, Ziphoid, Firefox and ALPA will give you another batch of tracks from the compilation and at the same time trying out parts of the new tooling developed to give you...",
+   "source": "SceneSat",
+   "kind": "news"
+  },
+  {
+   "url": "https://scenesat.com/show/4668",
+   "title": "SoS8 Release Show part 1",
+   "date": "2026-12-12T18:05Z",
+   "summary": "Steph and Kevman are here to give you a first taste of the new compilation, playing an assorted selection to feed your eagerness for new music.",
+   "source": "SceneSat",
+   "kind": "news"
+  },
   {
    "url": "https://news.scene.org/news/839/demoscene-report-12-december-2026",
    "title": "Demoscene Report 12 December 2026",
@@ -1603,46 +1840,6 @@
    "date": "2020-03-11T13:55Z",
    "summary": "Le coronavirus (Covid-19) a eu raison d’un nouvel évènement : l’équipe de la demoparty Revision, évènement majeur de la demoscene, annonce son annulation. Une situation à haut risque En effet, le...",
    "source": "3DVF",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ctrl-alt-test.fr/2019/new-release-i-probe/",
-   "title": "New release: I – Probe",
-   "date": "2019-12-28T23:25Z",
-   "summary": "We released I – Probe in early November, at Alchimie. We wanted to see if we would be able to make something decent within a just two or three weekends. The post New release: I – Probe appeared first...",
-   "source": "Ctrl-Alt-Test",
-   "kind": "news"
-  },
-  {
-   "url": "https://3dvf.com/siggraph-2019-la-demoscene-a-lhonneur/",
-   "title": "SIGGRAPH 2019 : la demoscene à l’honneur",
-   "date": "2019-08-13T06:01Z",
-   "summary": "Dans le cadre du programme Birds of a Feather du SIGGRAPH, une session centrée sur la demoscene était proposée. Au menu, des créateurs et codeurs qui partagent leurs expériences respectives, astuces...",
-   "source": "3DVF",
-   "kind": "news"
-  },
-  {
-   "url": "https://3dvf.com/actualite-25964-revision-2019-decouvrez-demos-primees-html/",
-   "title": "Revision 2019 : découvrez les démos primées",
-   "date": "2019-05-20T13:48Z",
-   "summary": "Fin avril se tenait en Allemagne l’édition 2019 de Revision, un des plus gros évènements mondiaux de la demoscene. Au cours de cette demoparty, les spécialistes du genre ont rivalisé de créativité...",
-   "source": "3DVF",
-   "kind": "news"
-  },
-  {
-   "url": "https://3dvf.com/actualite-23110-revision-2018-decouvrez-derniers-projets-demoscene-html/",
-   "title": "Revision 2018 : découvrez les derniers projets de la demoscene",
-   "date": "2018-04-13T15:16Z",
-   "summary": "Du 30 mars au 2 avril se tenait en Allemagne l’édition 2018 de Revision, évènement international majeur de la demoscène. Des participants de plus de 30 pays avaient fait le déplacement pour créer des...",
-   "source": "3DVF",
-   "kind": "news"
-  },
-  {
-   "url": "https://trsac.dk/hello-world/",
-   "title": "Hello world!",
-   "date": "2014-08-06T19:44Z",
-   "summary": "Welcome to WordPress. This is your first post. Edit or delete it, then start blogging!",
-   "source": "TRSAC (DK)",
    "kind": "news"
   }
  ]
