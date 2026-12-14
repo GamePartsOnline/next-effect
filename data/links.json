@@ -149,6 +149,18 @@
      "url": "https://sceneworld.org",
      "fr": "Diskmag Commodore 64 actif et podcast d'entretiens avec des figures de la scène.",
      "en": "Active Commodore 64 diskmag and podcast featuring scene interviews."
+    },
+    {
+     "name": "executable.graphics",
+     "url": "https://executable.graphics/",
+     "fr": "Vitrine et archive dédiées aux graphismes exécutables (4k ExeGFX).",
+     "en": "Showcase and archive dedicated to executable graphics (4k ExeGFX)."
+    },
+    {
+     "name": "scene.org Curio",
+     "url": "https://curio.scene.org/",
+     "fr": "Sélections éditoriales et curiosités issues des archives de scene.org.",
+     "en": "Curated selections and curiosities from the scene.org archive."
     }
    ]
   },
@@ -249,7 +261,7 @@
     },
     {
      "name": "GrafX2",
-     "url": "http://pulkomandy.tk/projects/GrafX2",
+     "url": "https://gitlab.com/GrafX2/grafX2",
      "fr": "Éditeur de pixel art en 256 couleurs issu de la démoscène, inspiré de Deluxe Paint.",
      "en": "256-colour pixel art editor born out of the demoscene, inspired by Deluxe Paint."
     },
@@ -386,6 +398,24 @@
      "url": "https://www.julien-nevo.com/arkostracker/",
      "fr": "Tracker de référence pour Amstrad CPC, MSX et Atari ST, créé par Targhan.",
      "en": "Reference tracker for Amstrad CPC, MSX and Atari ST, created by Targhan."
+    },
+    {
+     "name": "ProTracker 2 clone",
+     "url": "https://16-bits.org/pt2.php",
+     "fr": "Clone libre et multiplateforme du tracker Amiga ProTracker 2.",
+     "en": "Open-source cross-platform clone of the Amiga ProTracker 2."
+    },
+    {
+     "name": "FastTracker II clone",
+     "url": "https://16-bits.org/ft2.php",
+     "fr": "Clone libre et multiplateforme du tracker PC FastTracker II (.xm).",
+     "en": "Open-source cross-platform clone of the PC FastTracker II (.xm)."
+    },
+    {
+     "name": "GoatTracker",
+     "url": "https://cadaver.github.io/tools.html",
+     "fr": "Tracker de référence pour composer de la musique sur puce SID (Commodore 64).",
+     "en": "Reference tracker for composing music on the Commodore 64 SID chip."
     }
    ]
   },
@@ -594,6 +624,13 @@
      "cc": "FR"
     },
     {
+     "name": "Benediction",
+     "url": "http://benediction.cpcscene.net",
+     "fr": "Groupe français Amstrad CPC actif depuis 1995 (démos, assembleur BASM).",
+     "en": "French Amstrad CPC group active since 1995 (demos, BASM assembler).",
+     "cc": "FR"
+    },
+    {
      "name": "Cookie Collective",
      "url": "https://cookie.paris",
      "fr": "Collectif et demoparty à Paris.",
@@ -798,6 +835,20 @@
      "cc": "ES",
      "fr": "Espagne : actualités de la scène Commodore 8 bits.",
      "en": "Spain: 8-bit Commodore scene news."
+    },
+    {
+     "name": "Norsk Demopartyforening",
+     "url": "https://demoparty.no/en/",
+     "cc": "NO",
+     "fr": "Norvège : association nationale pour la préservation et la promotion des demoparties.",
+     "en": "Norway: national association preserving and promoting demoparties."
+    },
+    {
+     "name": "Compocrew ry",
+     "url": "https://compocrew.fi/",
+     "cc": "FI",
+     "fr": "Finlande : association organisatrice de compétitions et d'événements démoscène.",
+     "en": "Finland: association organising demoscene competitions and events."
     }
    ]
   },

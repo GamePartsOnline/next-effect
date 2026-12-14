@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T22:31Z",
+ "checked": "2026-12-14T22:43Z",
  "errors": [],
  "warnings": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "file": "links.json",
-   "id": "http://pulkomandy.tk/projects/GrafX2",
-   "rule": "http-only",
-   "detail": "Lien en HTTP non chiffré"
-  },
-  {
-   "file": "links.json",
    "id": "https://milkytracker.org",
    "rule": "unique-url",
    "detail": "URL en double"
+  },
+  {
+   "file": "links.json",
+   "id": "http://benediction.cpcscene.net",
+   "rule": "http-only",
+   "detail": "Lien en HTTP non chiffré"
   },
   {
    "file": "links.json",
