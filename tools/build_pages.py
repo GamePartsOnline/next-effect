@@ -43,7 +43,6 @@ PAGES = [
         "desc": "Annuaire de plus de 80 sites de la démoscène vérifiés, classés de A à Z : archives, outils pour apprendre, musique, radios, demoparties, scène française, groupes, articles et sources.",
         "schema": "CollectionPage",
         "script": "js/annuaire.js",
-        "extra_scripts": ["js/recherche.js"],
     },
     {
         "file": "categories.html",
