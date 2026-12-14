@@ -93,6 +93,14 @@ PAGES = [
         "schema": "CollectionPage",
         "script": "js/fx.js",
     },
+    {
+        "file": "newbies.html",
+        "title_fr": "Débuter dans la démoscène (Newbies) : pourquoi et comment participer | Next Effect",
+        "title_en": "Getting started in the demoscene (Newbies): why and how to join | Next Effect",
+        "desc": "Guide pour débuter dans la démoscène : pourquoi participer, outils par discipline (code, graphisme, musique) et étapes pour sa première demoparty.",
+        "schema": "CollectionPage",
+        "script": "",
+    },
 ]
 
 HEAD = """<!DOCTYPE html>
