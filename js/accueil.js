@@ -111,12 +111,14 @@
             var item = slice[i];
             var body = cards[i].querySelector('.p-3');
             if (!body || !item) continue;
+            var card = cards[i].querySelector('.demo-card');
+            if (card) card.classList.add('position-relative');
             body.textContent = '';
             body.appendChild(el('h3', 'h5 fw-bold mb-1', item.name));
             var plat = SITE.lang() === 'fr' ? (item.platform_fr || item.platform_en) : (item.platform_en || item.platform_fr);
             var meta = [item.group, plat, item.party ? item.party + ' ' + item.year : item.year].filter(Boolean).join(' · ');
             body.appendChild(el('p', 'small mb-2', meta));
-            var a = el('a', 'small', SITE.t('Fiche sur pouet.net', 'Entry on pouet.net'));
+            var a = el('a', 'small stretched-link', SITE.t('Fiche sur pouet.net', 'Entry on pouet.net'));
             a.href = safeHttps(item.url) || '#';
             a.rel = 'noopener';
             body.appendChild(a);

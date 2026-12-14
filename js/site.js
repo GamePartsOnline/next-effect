@@ -56,5 +56,15 @@
         }
         openTarget();
         window.addEventListener('hashchange', openTarget);
+        /* Tous les liens externes ouvrent directement le site cible dans un nouvel onglet */
+        document.addEventListener('click', function (e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+            if (!a || a.target) return;
+            var href = a.getAttribute('href') || '';
+            if (/^https?:\/\//i.test(href) && a.hostname && a.hostname !== location.hostname) {
+                a.target = '_blank';
+                a.rel = a.rel ? (a.rel.indexOf('noopener') === -1 ? a.rel + ' noopener' : a.rel) : 'noopener';
+            }
+        });
     });
 })();
