@@ -1175,6 +1175,58 @@
    "paid": false,
    "fr": "Lumière, rendu volumétrique, raymarching et architecture d'une intro 64 Ko gagnante à Revision.",
    "en": "Lighting, volumetric rendering, raymarching and architecture of a Revision-winning 64k intro."
+  },
+  {
+   "type": "paper",
+   "source": "Conspiracy",
+   "author": "Gargaj (Conspiracy)",
+   "title": "Creating a Tiny Windows Executable",
+   "t_fr": "Créer un exécutable Windows minuscule",
+   "date": "2019",
+   "lang": "en",
+   "url": "https://conspiracy.hu/articles/11-creating-a-tiny-windows-executable/",
+   "paid": false,
+   "fr": "Guide technique pour réduire la taille d'un binaire Windows au minimum pour les intros 4 Ko et 64 Ko.",
+   "en": "Technical guide to shrinking a Windows binary to the bare minimum for 4k and 64k intros."
+  },
+  {
+   "type": "paper",
+   "source": "Conspiracy",
+   "author": "Conspiracy",
+   "title": "GPU-based Texture Synthesis",
+   "t_fr": "Synthèse de textures sur GPU",
+   "date": "2016",
+   "lang": "en",
+   "url": "https://conspiracy.hu/articles/9-gpu-based-texture-synthesis/",
+   "paid": false,
+   "fr": "Génération procédurale de textures directement sur carte graphique pour les productions temps réel.",
+   "en": "Procedural texture generation directly on the GPU for real-time productions."
+  },
+  {
+   "type": "paper",
+   "source": "Conspiracy",
+   "author": "Conspiracy",
+   "title": "Behind the Magic: Generating 3D Worlds from Scratch",
+   "t_fr": "Générer des mondes 3D à partir de zéro",
+   "date": "2008",
+   "lang": "en",
+   "url": "https://conspiracy.hu/articles/2-behind-the-magic-generating-3d-worlds-from-scratch/",
+   "paid": false,
+   "fr": "Architecture procédurale des mondes 3D dans les intros 64 Ko de Conspiracy.",
+   "en": "Procedural 3D world architecture inside Conspiracy's 64k intros."
+  },
+  {
+   "type": "paper",
+   "source": "Conspiracy",
+   "author": "Conspiracy",
+   "title": "Generating Textures for 64k Intros",
+   "t_fr": "Générer des textures pour les intros 64 Ko",
+   "date": "2006",
+   "lang": "en",
+   "url": "https://conspiracy.hu/articles/1-generating-textures-for-64k-intros/",
+   "paid": false,
+   "fr": "Article fondateur sur les générateurs de textures procédurales dans les intros de 64 Ko.",
+   "en": "Foundational article on procedural texture generators in 64k intros."
   }
  ]
 }

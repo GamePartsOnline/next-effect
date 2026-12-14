@@ -295,6 +295,12 @@
      "url": "https://blog.demofox.org/",
      "fr": "Blog technique sur les shaders, le rendu temps réel, la lumière et les mathématiques.",
      "en": "Technical blog on shaders, real-time rendering, lighting and mathematics."
+    },
+    {
+     "name": "64k-scene",
+     "url": "https://64k-scene.github.io/",
+     "fr": "Portail communautaire et ressources dédiées au développement d'intros 64 Ko.",
+     "en": "Community portal and resources dedicated to 64k intro development."
     }
    ]
   },
