@@ -1,137 +1,241 @@
 {
- "checked": "2026-12-14T22:59Z",
+ "checked": "2026-12-14T23:04Z",
  "explored_count": 10,
  "explored": [
   {
-   "name": "Gargaj",
-   "url": "https://gargaj.umlaut.hu"
+   "name": "IRCnet : #pouet.net (webchat)",
+   "url": "https://webchat.ircnet.net/?channels=%23pouet.net&uio=OT10cnVlde"
   },
   {
-   "name": "Resistance",
-   "url": "https://www.resistance.no"
+   "name": "scene.org Curio",
+   "url": "https://curio.scene.org/"
   },
   {
-   "name": "AMP",
-   "url": "https://amp.dascene.net"
+   "name": "The Telnet BBS Guide",
+   "url": "https://www.telnetbbsguide.com"
   },
   {
-   "name": "16colo.rs",
-   "url": "https://16colo.rs"
+   "name": "SceneSat",
+   "url": "https://scenesat.com"
   },
   {
-   "name": "Bytebeat (Demozoo)",
-   "url": "https://bytebeat.demozoo.org"
+   "name": "ZX-Art",
+   "url": "https://zxart.ee"
   },
   {
-   "name": "MSX Resource Center",
-   "url": "https://www.msx.org/"
+   "name": "Digitale Kultur e.V.",
+   "url": "https://www.digitalekultur.org"
   },
   {
-   "name": "Schism Tracker",
-   "url": "https://schismtracker.org"
+   "name": "Impulse (Inércia)",
+   "url": "https://impulse.inercia.pt"
   },
   {
-   "name": "C64.COM",
-   "url": "https://www.c64.com"
+   "name": "Compocrew ry",
+   "url": "https://compocrew.fi/"
   },
   {
-   "name": "Ministère de la Culture : reportage",
-   "url": "https://www.culture.gouv.fr/thematiques/patrimoine-culturel-immateriel/vivre-le-patrimoine-culturel-immateriel/reportages/la-demoscene-une-culture-libre-a-la-croisee-des-arts-et-de-la-technique"
+   "name": "Cookie Collective",
+   "url": "https://cookie.paris"
   },
   {
-   "name": "Evoke",
-   "url": "https://www.evoke.eu"
+   "name": "Scene World",
+   "url": "https://sceneworld.org"
   }
  ],
  "new_feeds": [
   {
-   "source": "16colo.rs",
-   "feed_url": "https://16colo.rs/rss/releases"
+   "source": "scene.org Curio",
+   "feed_url": "https://curio.scene.org/rss/"
   },
   {
-   "source": "16colo.rs",
-   "feed_url": "https://16colo.rs/rss/uploads"
+   "source": "The Telnet BBS Guide",
+   "feed_url": "https://www.telnetbbsguide.com/feed/"
   },
   {
-   "source": "MSX Resource Center",
-   "feed_url": "https://www.msx.org/rss.xml"
+   "source": "The Telnet BBS Guide",
+   "feed_url": "https://www.telnetbbsguide.com/comments/feed/"
+  },
+  {
+   "source": "SceneSat",
+   "feed_url": "https://scenesat.com/rss/itunes"
+  },
+  {
+   "source": "SceneSat",
+   "feed_url": "https://scenesat.com/rss/schedule"
+  },
+  {
+   "source": "SceneSat",
+   "feed_url": "https://scenesat.com/live/schedule.atom"
+  },
+  {
+   "source": "SceneSat",
+   "feed_url": "https://scenesat.com/rss/videoarchive"
+  },
+  {
+   "source": "ZX-Art",
+   "feed_url": "https://zxart.ee/rss/rus/"
+  },
+  {
+   "source": "Scene World",
+   "feed_url": "http://feeds.feedburner.com/sceneworldpodcast"
   }
  ],
  "candidate_sites": [
   {
-   "found_on": "Gargaj",
-   "url": "https://gargaj.tumblr.com/",
-   "title": "Gargaj Make Hax"
+   "found_on": "The Telnet BBS Guide",
+   "url": "http://gmpg.org/xfn/11",
+   "title": "XFN 1.1 profile"
   },
   {
-   "found_on": "16colo.rs",
-   "url": "https://forum.16colo.rs/",
-   "title": "16colo.rs - Sixteen Colors is an online ANSI and ASCII Art Gallery collecting all of the art packs released since the ea"
+   "found_on": "The Telnet BBS Guide",
+   "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css",
+   "title": ""
   },
   {
-   "found_on": "16colo.rs",
-   "url": "http://thenewordermag.com/tno/the-art-of-warez",
-   "title": "The Art of Warez — THE NEW ORDER /"
+   "found_on": "The Telnet BBS Guide",
+   "url": "https://use.fontawesome.com/releases/v7.3.1/css/all.css?wpfas=true",
+   "title": ""
   },
   {
-   "found_on": "16colo.rs",
-   "url": "https://www.ansilove.org/",
-   "title": "Ansilove - ANSi to PNG converter"
+   "found_on": "The Telnet BBS Guide",
+   "url": "http://www.dmine.com/",
+   "title": "The Diamond Mine Online System"
   },
   {
-   "found_on": "16colo.rs",
-   "url": "https://picoe.ca/products/pablodraw/",
-   "title": "PabloDraw | Picoe Software Solutions"
+   "found_on": "The Telnet BBS Guide",
+   "url": "https://statcounter.com/",
+   "title": "Web Analytics Made Easy - Statcounter"
   },
   {
-   "found_on": "16colo.rs",
-   "url": "https://blocktronics.github.io/moebius/",
-   "title": "Moebius ANSI Art Editor"
+   "found_on": "SceneSat",
+   "url": "https://starport.scenesat.com/assets/vendor/fontawesome/css/all.min.css",
+   "title": ""
   },
   {
-   "found_on": "MSX Resource Center",
-   "url": "https://msxitalia.org/en/monkey-island-sbarca-su-msxi-segreti-delle-conversioni-di-maggoo/",
-   "title": "MONKEY ISLAND SBARCA SU MSX: I SEGRETI DELLE CONVERSIONI DI MAGGOO | Associazione MSX Italia"
+   "found_on": "SceneSat",
+   "url": "https://sound.of.scenes.at/vol/8",
+   "title": "The Sound of SceneSat Volume 8"
   },
   {
-   "found_on": "MSX Resource Center",
-   "url": "https://www.timeextension.com/features/interview-konami-legend-miki-higashino-on-choosing-family-over-music-and-why-its-finally-time-to-make-a-comeback",
-   "title": "Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback | Time Extension"
+   "found_on": "SceneSat",
+   "url": "https://cosmodrome.scenesat.com",
+   "title": "Organizer workspace for SceneSat Events · SceneSat Cosmodrome"
   },
   {
-   "found_on": "MSX Resource Center",
-   "url": "https://www.msxdev.org/2026/11/29/msxdev26-sponsoring-prince-of-persia/",
-   "title": "MSXdev26 sponsoring – Prince Of Persia – MSXdev"
+   "found_on": "Digitale Kultur e.V.",
+   "url": "https://matomo.dkev.org",
+   "title": "Sign in - Matomo"
   },
   {
-   "found_on": "MSX Resource Center",
-   "url": "https://www.retromagazine.net/retromagazine-world-54-eng-aug-2026/",
-   "title": "RetroMagazine World #54 - Eng - Aug 2026 - Retromagazine World"
+   "found_on": "Digitale Kultur e.V.",
+   "url": "https://social.cologne/@digitalekultur",
+   "title": "digitale kultur e.V. (@digitalekultur@social.cologne) - Mastodon"
   },
   {
-   "found_on": "Schism Tracker",
-   "url": "https://www.libsdl.org/",
-   "title": "Simple DirectMedia Layer - Homepage"
+   "found_on": "Compocrew ry",
+   "url": "https://cdnjs.cloudflare.com/ajax/libs/bootswatch/5.3.3/lux/bootstrap.min.css",
+   "title": ""
   },
   {
-   "found_on": "Schism Tracker",
-   "url": "http://www.wiibrew.org/wiki/Schism_Tracker",
-   "title": "Schism Tracker - WiiBrew"
+   "found_on": "Scene World",
+   "url": "http://feeds.feedburner.com/sceneworldpodcast",
+   "title": "Scene World – The C64 NTSC/PAL Disk Magazine – Podcast"
   },
   {
-   "found_on": "Schism Tracker",
-   "url": "https://libera.chat",
-   "title": "Libera Chat | A next-generation IRC network for FOSS projects collaboration!"
+   "found_on": "Scene World",
+   "url": "https://social.sceneworld.org/@sceneworld",
+   "title": "Scene World Magazine :ve: (@sceneworld@social.sceneworld.org) - Scene World Magazine"
   },
   {
-   "found_on": "Ministère de la Culture : reportage",
-   "url": "https://infolettres.duministeredelaculture.fr/preferences/",
-   "title": "Centre d'abonnement aux infolettres"
+   "found_on": "Scene World",
+   "url": "https://activatejavascript.org/en/instructions",
+   "title": "How to activate & enable JavaScript in web & mobile web browsers"
   },
   {
-   "found_on": "Evoke",
-   "url": "https://abraum.social/@evoke",
-   "title": "evoke demoparty ☮️ (@evoke@abraum.social) - abraumstodon"
+   "found_on": "Scene World",
+   "url": "https://vice-emu.sourceforge.io",
+   "title": "VICE - the Versatile Commodore Emulator"
+  }
+ ],
+ "https_ready": [],
+ "new_articles": [
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "La dernière lettre à Saint Nicolas ?",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/11/25/la-derniere-lettre-a-saint-nicolas/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "FLOP 50 vidéoludique",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/11/03/flop-50-videoludique/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "Un autre mois d’Octobre",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/31/un-autre-mois-doctobre/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "In My Pistachio Era",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/30/in-my-pistachio-era/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "Anamorphose, le nouvel album de Charly",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/25/anamorphose-le-nouvel-album-de-charly/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "Ré-imagination de mes chansons des années 2000",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/21/re-imagination-de-mes-chansons-des-annees-2000/"
+  },
+  {
+   "source": "Fabien Sanglard",
+   "title": "My agent.md to improve LLM-assisted code quality",
+   "url": "https://fabiensanglard.net/agent.md/index.html"
+  },
+  {
+   "source": "Fabien Sanglard",
+   "title": "Quake Shareware, a CD-ROM just a little too full",
+   "url": "https://fabiensanglard.net/quake_shareware_cd/index.html"
+  },
+  {
+   "source": "Fabien Sanglard",
+   "title": "Jurassic Park computers in excruciating detail",
+   "url": "https://fabiensanglard.net/jurrasic_park_computers/index.html"
+  },
+  {
+   "source": "Fabien Sanglard",
+   "title": "A dock that finally wakes up reliably",
+   "url": "https://fabiensanglard.net/tb4/index.html"
+  },
+  {
+   "source": "Fabien Sanglard",
+   "title": "Don't you mean extinct?",
+   "url": "https://fabiensanglard.net/extinct/index.html"
+  },
+  {
+   "source": "Fabien Sanglard",
+   "title": "The art and engineering of Silpheed",
+   "url": "https://fabiensanglard.net/silpheed/index.html"
+  }
+ ],
+ "heritage_alerts": [
+  {
+   "source": "Art of Coding",
+   "title": "Norway recognizes the demoscene as national UNESCO cultural heritage",
+   "url": "https://demoscene-the-art-of-coding.net/2026/04/25/norway-recognizes-the-demoscene-as-national-unesco-cultural-heritage/"
+  },
+  {
+   "source": "Art of Coding",
+   "title": "French Minister of Culture presented French community certificate of recognition as France’s cultural heritage",
+   "url": "https://demoscene-the-art-of-coding.net/2026/01/08/certificate-of-recognition-as-frances-cultural-heritage/"
+  },
+  {
+   "source": "Art of Coding",
+   "title": "Demoscene became national UNESCO cultural heritage in France",
+   "url": "https://demoscene-the-art-of-coding.net/2025/04/15/demoscene-became-national-unesco-cultural-heritage-in-france/"
   }
  ],
  "new_seminars": []

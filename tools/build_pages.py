@@ -1,4 +1,4 @@
-"""Assemble journal.html, actualites.html, annuaire.html, categories.html, gfx.html, code.html, music.html, bibliotheque.html, glossaire.html et newbies.html à partir :
+"""Assemble journal.html, actualites.html, annuaire.html, categories.html, gfx.html, code.html, music.html, bibliotheque.html, glossaire.html, newbies.html et historique.html à partir :
 - de l'en-tête commun (HEAD ci-dessous),
 - du menu et du pied de page de index.html (tools/parts/nav.html, foot.html),
 - du contenu propre à chaque page (tools/pages/*.html).
@@ -98,6 +98,14 @@ PAGES = [
         "title_fr": "Débuter dans la démoscène (Newbies) : pourquoi et comment participer | Next Effect",
         "title_en": "Getting started in the demoscene (Newbies): why and how to join | Next Effect",
         "desc": "Guide pour débuter dans la démoscène : pourquoi participer, outils par discipline (code, graphisme, musique) et étapes pour sa première demoparty.",
+        "schema": "CollectionPage",
+        "script": "",
+    },
+    {
+        "file": "historique.html",
+        "title_fr": "Journal des ajouts | Next Effect",
+        "title_en": "Site changelog | Next Effect",
+        "desc": "Historique des rubriques, sources et améliorations publiées sur Next Effect.",
         "schema": "CollectionPage",
         "script": "",
     },
