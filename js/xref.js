@@ -52,7 +52,7 @@
 
     window.XREF = { decorateParty: decorateParty };
 
-    fetch('data/xref.json', { cache: 'no-store' })
+    fetch('data/xref.json', { cache: 'no-cache' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (json) {
             xref = json;

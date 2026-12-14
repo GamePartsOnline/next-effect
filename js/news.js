@@ -282,7 +282,7 @@
 
     SITE.onLang(function () { if (data) renderAll(); });
 
-    fetch('data/news.json', { cache: 'no-store' })
+    fetch('data/news.json', { cache: 'no-cache' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (json) { data = json; renderAll(); })
         .catch(function () {

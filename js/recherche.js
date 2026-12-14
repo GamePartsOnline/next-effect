@@ -89,7 +89,7 @@
     function loadAll(q) {
         if (loading) return;
         loading = true;
-        var get = function (u) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+        var get = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
         Promise.allSettled([
             get('data/parties.json'), get('data/news.json'), get('data/library.json'),
             get('data/links.json'), get('data/code.json'), get('data/music.json'), get('data/gfx.json')
