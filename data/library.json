@@ -823,6 +823,24 @@
   },
   {
    "type": "report",
+   "source": "Museovirasto (Agence finlandaise du patrimoine)",
+   "author": "",
+   "title": "Demoscene, musical saw playing and horsemanship of the Roma – 12 new elements inscribed on the National Inventory of Living Heritage",
+   "date": "2020-04-09",
+   "lang": "en",
+   "url": "https://www.museovirasto.fi/en/articles/demoskene-sahansoitto-ja-romanien-hevostaidot-elavan-perinnon-kansalliseen-luetteloon-12-uutta-kohdetta",
+   "paid": false,
+   "fr": "Communiqué officiel annonçant l'inscription de la démoscène à l'inventaire national finlandais du patrimoine vivant.",
+   "en": "Official announcement of the demoscene's inscription on Finland's National Inventory of Living Heritage.",
+   "t_fr": "Démoscène : 12 nouveaux éléments inscrits à l'inventaire national du patrimoine vivant",
+   "t_en": "Demoscene: 12 new elements inscribed on the National Inventory of Living Heritage",
+   "heritage": {
+    "cc": "FI",
+    "year": 2020
+   }
+  },
+  {
+   "type": "report",
    "source": "Commission allemande pour l'UNESCO",
    "author": "",
    "title": "Demoszene, Kultur der digitalen Echtzeit-Animationen",
