@@ -115,7 +115,7 @@ HEAD = """<!DOCTYPE html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/; style-src 'self' https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/ https://cdnjs.cloudflare.com; font-src https://cdnjs.cloudflare.com; img-src 'self' data: https://content.pouet.net https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/; style-src 'self' https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/ https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/; font-src https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/; img-src 'self' data: https://content.pouet.net https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>{title_fr}</title>
     <meta name="description" content="{desc}">
@@ -177,7 +177,7 @@ def render_links():
              "groups": "fa-people-group", "scenenet": "fa-terminal", "sources": "fa-book-open"}
     out = ['    <div id="cat-tiles" class="row g-2 mb-4" role="group" aria-label="Rubriques">']
     for cat in data["categories"]:
-        cid = cat["id"]
+        cid = esc(cat["id"])
         out.append(
             f'        <div class="col-6 col-sm-4 col-lg-3"><button type="button" class="btn w-100 h-100 text-start p-0 border-0 cat-tile cat-{cid}" data-cat="{cid}">'
             f'<span class="news-band d-flex align-items-center justify-content-between px-3 py-2 rounded">'
@@ -227,7 +227,7 @@ def main():
             "inLanguage": ["fr", "en"],
             "isPartOf": {"@type": "WebSite", "name": "Next Effect", "url": SITE},
             "author": {"@type": "Person", "name": "Callisto Arts", "url": "https://www.callistoarts.com"},
-        }, ensure_ascii=False)
+        }, ensure_ascii=False).replace("</", "<\\/")
         page_nav = nav.replace(f'<a class="nav-link" href="{p["file"]}">',
                                f'<a class="nav-link active" aria-current="page" href="{p["file"]}">')
         body = (ROOT / "tools" / "pages" / p["file"]).read_text(encoding="utf-8")
@@ -270,7 +270,7 @@ def main():
 </main>
 """.replace("{site}", SITE)
     page404 = (HEAD.format(url=SITE + "404.html", og_img=OG_IMG,
-                           jsonld=json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "404"}),
+                           jsonld=json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "404"}).replace("</", "<\\/"),
                            title_fr="Page introuvable | Next Effect", title_en="Page not found | Next Effect",
                            desc="Page introuvable.", ver=VER)
                + nav + body404 + foot.replace("{ver}", VER) + "</body>\n</html>\n")

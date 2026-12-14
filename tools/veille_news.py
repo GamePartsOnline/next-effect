@@ -31,7 +31,7 @@ EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
 def fetch(url):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as r:
-        raw = r.read()
+        raw = r.read(524288)
         cs = r.headers.get_content_charset()
         if not cs:
             m = re.search(br'encoding=["\']([^"\']+)["\']', raw[:200], re.I)
