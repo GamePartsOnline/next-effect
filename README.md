@@ -18,16 +18,26 @@ Le site est bilingue (bouton FR / EN) et propose un thème clair et un thème so
 
 | Page | Contenu |
 |---|---|
-| `index.html` | Accueil : manifeste, repères, quatre productions de référence vérifiées sur pouet.net, disciplines |
-| `journal.html` | Journal de bord de toutes les demoparties de 2026 et 2027, avec filtres et pagination |
-| `actualites.html` | Actualités de news.scene.org et dernières productions de pouet.net |
-| `annuaire.html` | Annuaire de plus de 80 sites vérifiés, classés par ordre alphabétique, avec filtres par rubrique et par lettre, et pagination |
+| `index.html` | Accueil : manifeste, repères, productions de référence en rotation, aperçus Code/Musique/GFX, recherche globale |
+| `journal.html` | Journal de bord des demoparties (15 prochains jours et calendrier complet), filtres et pagination |
+| `actualites.html` | Actualités de news.scene.org, flux RSS, vidéos des parties et dernières sorties de pouet.net |
+| `annuaire.html` | Annuaire de plus de 100 sites vérifiés, classés de A à Z, avec rubrique IRC, SceneNet & BBS |
+| `categories.html` | Explication des catégories de compétition (compos) et règle No-AI |
+| `code.html`, `music.html`, `gfx.html` | Galeries filtrées et paginées par discipline |
+| `bibliotheque.html` | Bibliothèque de plus de 90 références vérifiées (presse, thèses, séminaires, podcasts, rapports) |
+| `glossaire.html` | Histoire de la démoscène (1982-2026), glossaire, machines emblématiques et patrimoine |
+| `newbies.html` | Guide pour débuter dans la démoscène (pourquoi, comment, conseils et règles) |
+| `historique.html` | Journal discret des ajouts et évolutions du site (lien en pied de page) |
 
 Les effets visuels (plasma, tunnel, champ d'étoiles, barres de couleurs) sont calculés en direct par le navigateur. Seule exception : sur la page Actualités, les images des productions sont affichées depuis pouet.net (lien direct, sans copie), avec le nom de leur auteur et un lien vers leur fiche.
 
 ## Mise à jour automatique
 
-Une tâche GitHub Actions (`.github/workflows/veille.yml`) tourne chaque jour à 05:23 UTC. Elle relance la veille et enregistre `data/parties.json` et `data/news.json` s'ils ont changé. GitHub Pages republie ensuite le site.
+Deux tâches GitHub Actions tournent automatiquement sans aucune exécution locale :
+- `.github/workflows/veille.yml` chaque jour à 05:23 UTC : met à jour `data/parties.json`, `data/news.json`, `data/gfx.json`, `data/code.json`, `data/music.json`, `data/health.json`, `data/xref.json` et `feed.xml`.
+- `.github/workflows/recherche.yml` chaque dimanche à 06:15 UTC : explore de nouveaux sites/flux/séminaires et contrôle la santé des liens dans `data/research.json` et `data/links-health.json`.
+
+GitHub Pages republie ensuite automatiquement le site.
 
 ## Travailler en local
 
@@ -67,7 +77,7 @@ Live site: https://gamepartsonline.github.io/next-effect/
 
 ## The project
 
-Next Effect explains the demoscene: an international community of digital artists that emerged in the mid-1980s and creates demos, programs that generate images, animation and music in real time. The site is a training project made about the demoscene. It is not affiliated with scene.org, pouet.net, demoparty.net or the organisers of the parties mentioned.
+Next Effect explains the demoscene: an international community of digital artists that emerged in the mid-1980s and creates demos, programs that generate images, animation and music in real time. It is an independent, non-commercial entry point about the demoscene. It is not affiliated with scene.org, pouet.net, demoparty.net or the organisers of the parties mentioned.
 
 The site has no commercial purpose: it is made for sharing, with no ads and no data collection.
 
@@ -77,16 +87,26 @@ The site is bilingual (FR / EN switch) and offers a light and a dark theme.
 
 | Page | Content |
 |---|---|
-| `index.html` | Home: manifesto, milestones, four landmark productions checked on pouet.net, the crafts |
-| `journal.html` | Log of every demoparty in 2026 and 2027, with filters and pagination |
-| `actualites.html` | News from news.scene.org and the latest releases on pouet.net |
-| `annuaire.html` | Directory of over 80 verified websites, sorted A to Z, filterable by section and letter, paginated |
+| `index.html` | Home: manifesto, milestones, rotating landmark productions, Code/Music/GFX previews, global search |
+| `journal.html` | Demoparty log (next 15 days and full calendar), with filters and pagination |
+| `actualites.html` | News from news.scene.org, RSS feeds, party videos and latest releases on pouet.net |
+| `annuaire.html` | Directory of over 100 verified websites sorted A to Z, including IRC, SceneNet & BBS |
+| `categories.html` | Guide to competition categories (compos) and the No-AI rule |
+| `code.html`, `music.html`, `gfx.html` | Filtered and paginated galleries by discipline |
+| `bibliotheque.html` | Library of over 90 verified references (press, papers, seminars, podcasts, official reports) |
+| `glossaire.html` | History of the demoscene (1982-2026), glossary, iconic hardware and heritage |
+| `newbies.html` | Getting started guide (why join, how to start, practical tips and scene etiquette) |
+| `historique.html` | Discrete changelog of additions and updates (linked in the footer) |
 
 Visual effects (plasma, tunnel, starfield, raster bars) are computed live by the browser. One exception: on the News page, release images are shown from pouet.net (direct link, no copy), with their author's name and a link to their page.
 
 ## Automatic updates
 
-A GitHub Actions job (`.github/workflows/veille.yml`) runs every day at 05:23 UTC. It runs the watch scripts and commits `data/parties.json` and `data/news.json` when they change. GitHub Pages then republishes the site.
+Two GitHub Actions jobs run automatically without any local execution:
+- `.github/workflows/veille.yml` daily at 05:23 UTC: updates `data/parties.json`, `data/news.json`, `data/gfx.json`, `data/code.json`, `data/music.json`, `data/health.json`, `data/xref.json` and `feed.xml`.
+- `.github/workflows/recherche.yml` every Sunday at 06:15 UTC: discovers new sites/feeds/seminars and checks link health in `data/research.json` and `data/links-health.json`.
+
+GitHub Pages then republishes the site automatically.
 
 ## Local development
 
