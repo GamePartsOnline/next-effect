@@ -87,21 +87,35 @@ def pouet_gfx():
         time.sleep(0.5)
 
     found_ids = []
-    for q in ("graphics", "pixel", "ansi", "ascii", "4k"):
+    queries = (
+        "exegfx", "graphics", "pixel", "ansi", "ascii", "artpack",
+        "4k", "256b", "revision", "assembly", "evoke", "c64", "amiga", "zx",
+    )
+    for q in queries:
         try:
             data = json.loads(fetch(f"https://api.pouet.net/v1/search/prod/?q={q}"))
             res = data.get("results") or {}
             prods = res.values() if isinstance(res, dict) else res
-            for p in list(prods)[:40]:
+            for p in list(prods)[:80]:
                 if p.get("id") and is_gfx(p.get("types")):
                     found_ids.append(str(p["id"]))
         except Exception:
             pass
-        time.sleep(0.3)
+        time.sleep(0.25)
 
-    for pid in dict.fromkeys(found_ids):
-        if len(found_ids) and pid == "":
-            continue
+    known_with_shot = set()
+    if OUT.exists():
+        try:
+            for it in json.loads(OUT.read_text(encoding="utf-8")).get("items", []):
+                if it.get("screenshot"):
+                    m = re.search(r"which=(\d+)", it.get("url", ""))
+                    if m:
+                        known_with_shot.add(m.group(1))
+        except Exception:
+            pass
+
+    todo = [pid for pid in dict.fromkeys(found_ids) if pid not in known_with_shot][:80]
+    for pid in todo:
         try:
             p = json.loads(fetch(f"https://api.pouet.net/v1/prod/?id={pid}")).get("prod", {})
             item = prod_to_item(p)
@@ -109,7 +123,7 @@ def pouet_gfx():
                 yield item
         except Exception:
             pass
-        time.sleep(0.2)
+        time.sleep(0.15)
 
     if NEWS.exists():
         ndata = json.loads(NEWS.read_text(encoding="utf-8"))

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T22:24Z",
+ "checked": "2026-12-14T22:30Z",
  "items": [
   {
    "url": "https://www.pouet.net/prod.php?which=106905",
@@ -98,6 +98,18 @@
    "credit": "Image : iapafoto, via pouet.net"
   },
   {
+   "url": "https://www.pouet.net/prod.php?which=97613",
+   "name": "RTZX",
+   "group": "Virtual Vision Group",
+   "party": "Chaos Constructions",
+   "year": "2024",
+   "type": "1k, procedural graphics",
+   "date": "2024-08-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00097/00097613.png",
+   "source": "pouet.net",
+   "credit": "Image : Virtual Vision Group, via pouet.net"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=97146",
    "name": "hortus",
    "group": "",
@@ -120,6 +132,78 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00092/00092817.jpg",
    "source": "pouet.net",
    "credit": "Image : bitshifters collective, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=90240",
+   "name": "Evoke",
+   "group": "Team210",
+   "party": "inérciaDemoparty",
+   "year": "2021",
+   "type": "4k, procedural graphics",
+   "date": "2021-10-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00090/00090240.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Team210, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=79678",
+   "name": "tiny zx48 256b trans flag",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "256b, procedural graphics",
+   "date": "2018-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00079/00079678.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=78776",
+   "name": "Zx Tribute To Mona",
+   "group": "Joker",
+   "party": "speccy.pl party #2",
+   "year": "2018",
+   "type": "512b, procedural graphics",
+   "date": "2018-10-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00078/00078776.gif",
+   "source": "pouet.net",
+   "credit": "Image : Joker, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=68110",
+   "name": "Impure!Ascii 1940 #62 amiga ascii emag",
+   "group": "IMPURE 1940",
+   "party": "Riverwash",
+   "year": "2016",
+   "type": "artpack, diskmag, wild",
+   "date": "2016-09-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00068/00068110.png",
+   "source": "pouet.net",
+   "credit": "Image : IMPURE 1940, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=61471",
+   "name": "Digital Vandalism Artpack 2",
+   "group": "Nerve",
+   "party": "Flashback",
+   "year": "2013",
+   "type": "artpack",
+   "date": "2013-06-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00061/00061471.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Nerve, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=59802",
+   "name": "Nerve Artpack Number One",
+   "group": "Nerve",
+   "party": "",
+   "year": "2012",
+   "type": "artpack",
+   "date": "2012-08-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00059/00059802.png",
+   "source": "pouet.net",
+   "credit": "Image : Nerve, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=56443",
@@ -146,6 +230,90 @@
    "credit": "Image : Gert 3000, via pouet.net"
   },
   {
+   "url": "https://www.pouet.net/prod.php?which=20515",
+   "name": "Titan artpack 2",
+   "group": "Titan",
+   "party": "",
+   "year": "2005",
+   "type": "artpack",
+   "date": "2005-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00020/00020515.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Titan, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=16647",
+   "name": "Titan artpack 1",
+   "group": "Titan",
+   "party": "",
+   "year": "2005",
+   "type": "artpack",
+   "date": "2005-04-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00016/00016647.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Titan, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=13709",
+   "name": "remorse ascii artpack 55",
+   "group": "ANSI Creators in Demand",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "2004-09-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00013/00013709.jpg",
+   "source": "pouet.net",
+   "credit": "Image : ANSI Creators in Demand, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=13685",
+   "name": "Transgenic artpack #3: Afterparty",
+   "group": "Transgenic Crew",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "2004-09-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00013/00013685.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Transgenic Crew, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=13687",
+   "name": "Transgenic artpack #2: Grey",
+   "group": "Transgenic Crew",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "2004-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00013/00013687.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Transgenic Crew, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=12779",
+   "name": "Remorse ASCII Artpack 54",
+   "group": "ANSI Creators in Demand",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "2004-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00012/00012779.jpg",
+   "source": "pouet.net",
+   "credit": "Image : ANSI Creators in Demand, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=13686",
+   "name": "Transgenic artpack #1: Meditations",
+   "group": "Transgenic Crew",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "2004-06-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00013/00013686.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Transgenic Crew, via pouet.net"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=11957",
    "name": "Asciiance artpack #1",
    "group": "ASCiiANCE",
@@ -156,6 +324,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00011/00011957.jpg",
    "source": "pouet.net",
    "credit": "Image : ASCiiANCE, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=11289",
+   "name": "ACiD Acquisition Update 100: the final artpack",
+   "group": "ANSI Creators in Demand",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "2004-01-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00011/00011289.jpg",
+   "source": "pouet.net",
+   "credit": "Image : ANSI Creators in Demand, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=8993",
@@ -178,6 +358,78 @@
    "type": "artpack",
    "date": "2000-01-15",
    "screenshot": "https://content.pouet.net/files/screenshots/00057/00057878.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Breathe, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=57877",
+   "name": "AsciiPack #9",
+   "group": "Breathe",
+   "party": "",
+   "year": "1999",
+   "type": "artpack",
+   "date": "1999-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00057/00057877.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Breathe, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=57876",
+   "name": "AsciiPack #8",
+   "group": "Breathe",
+   "party": "",
+   "year": "1999",
+   "type": "artpack",
+   "date": "1999-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00057/00057876.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Breathe, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=57875",
+   "name": "AsciiPack #7",
+   "group": "Breathe",
+   "party": "",
+   "year": "1999",
+   "type": "artpack",
+   "date": "1999-11-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00057/00057875.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Breathe, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=57874",
+   "name": "AsciiPack #6",
+   "group": "Breathe",
+   "party": "Satellite",
+   "year": "1999",
+   "type": "artpack",
+   "date": "1999-11-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00057/00057874.png",
+   "source": "pouet.net",
+   "credit": "Image : Breathe, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=57873",
+   "name": "AsciiPack #5",
+   "group": "Breathe",
+   "party": "",
+   "year": "1999",
+   "type": "artpack",
+   "date": "1999-11-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00057/00057873.png",
+   "source": "pouet.net",
+   "credit": "Image : Breathe, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=57872",
+   "name": "AsciiPack #4",
+   "group": "Breathe",
+   "party": "",
+   "year": "1999",
+   "type": "artpack",
+   "date": "1999-10-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00057/00057872.png",
    "source": "pouet.net",
    "credit": "Image : Breathe, via pouet.net"
   },
@@ -264,6 +516,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00027/00027748.gif",
    "source": "pouet.net",
    "credit": "Image : Foorman, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=75959",
+   "name": "max artpack (07/1993)",
+   "group": "Masters Of The Art Experience",
+   "party": "",
+   "year": "0",
+   "type": "artpack",
+   "date": "1993-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00075/00075959.gif",
+   "source": "pouet.net",
+   "credit": "Image : Masters Of The Art Experience, via pouet.net"
   },
   {
    "url": "https://csdb.dk/release/?id=266605&rss",
@@ -447,7 +711,7 @@
   },
   {
    "url": "https://csdb.dk/release/?id=266622&rss",
-   "name": "Fast Karateka Lizs Copy (2026)",
+   "name": "Fast Karateka Lizs Copy by IceX (2026)",
    "group": "",
    "party": "",
    "year": "2026",
