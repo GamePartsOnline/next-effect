@@ -1,4 +1,4 @@
-/* Recherche globale : interroge parties.json, news.json, library.json et links.json à la demande.
+/* Recherche globale : interroge parties.json, news.json, library.json, links.json, code.json, music.json et gfx.json.
    Affiche au maximum 24 résultats, construits via textContent. */
 (function () {
     'use strict';
@@ -22,9 +22,10 @@
                 list.push({ kind: 'party', label: [ev.name, ev.city, ev.country, ev.start].filter(Boolean).join(' '), title: ev.name, sub: (ev.start || '') + (ev.city ? ' · ' + ev.city : ''), url: ev.url });
             });
         }
-        if (res[1].status === 'fulfilled') {
+        if (res[1].status === 'fulfilled' && res[1].value) {
             (res[1].value.items || []).forEach(function (it) {
-                list.push({ kind: it.kind || 'news', label: [it.title, it.group, it.platform, it.channel, it.summary].filter(Boolean).join(' '), title: it.title, sub: it.source || '', url: it.url });
+                var t = it.title || it.name || '';
+                list.push({ kind: it.kind || 'news', label: [t, it.group, it.platform, it.channel, it.summary].filter(Boolean).join(' '), title: t, sub: it.source || '', url: it.url });
             });
         }
         if (res[2].status === 'fulfilled') {
@@ -39,6 +40,19 @@
                 });
             });
         }
+        [4, 5, 6].forEach(function (idx) {
+            if (res[idx] && res[idx].status === 'fulfilled' && res[idx].value) {
+                (res[idx].value.items || []).forEach(function (it) {
+                    list.push({
+                        kind: 'prod',
+                        label: [it.name, it.group, it.type, it.party, it.year].filter(Boolean).join(' '),
+                        title: it.name || '',
+                        sub: [it.type, it.group, it.party ? it.party + (it.year ? ' ' + it.year : '') : ''].filter(Boolean).join(' · '),
+                        url: it.url
+                    });
+                });
+            }
+        });
         index = list;
     }
 
@@ -75,9 +89,11 @@
     function loadAll(q) {
         if (loading) return;
         loading = true;
-        var get = function (u) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }); };
-        Promise.allSettled([get('data/parties.json'), get('data/news.json'), get('data/library.json'), get('data/links.json')])
-            .then(function (res) { buildIndex(res); render(document.getElementById('gSearch').value.trim()); });
+        var get = function (u) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+        Promise.allSettled([
+            get('data/parties.json'), get('data/news.json'), get('data/library.json'),
+            get('data/links.json'), get('data/code.json'), get('data/music.json'), get('data/gfx.json')
+        ]).then(function (res) { buildIndex(res); render(document.getElementById('gSearch').value.trim()); });
     }
 
     document.addEventListener('DOMContentLoaded', function () {
