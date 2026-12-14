@@ -980,6 +980,71 @@
    "author": "",
    "fr": "Présentation de la démoscène et de ses productions temps réel lors de la conférence SIGGRAPH 2018.",
    "en": "Presentation of the demoscene and real-time productions at the SIGGRAPH 2018 conference."
+  },
+  {
+   "type": "paper",
+   "source": "Fabien Sanglard",
+   "author": "Fabien Sanglard",
+   "title": "Second Reality Code Review",
+   "t_fr": "Analyse du code source de Second Reality",
+   "date": "2013-08-05",
+   "lang": "en",
+   "url": "https://fabiensanglard.net/second_reality/index.php",
+   "paid": false,
+   "fr": "Décorticage technique du code source de Second Reality (Future Crew, Assembly 1993) en assembleur, C et Pascal.",
+   "en": "Technical breakdown of the Second Reality (Future Crew, Assembly 1993) source code in Assembly, C and Pascal."
+  },
+  {
+   "type": "paper",
+   "source": "Inigo Quilez",
+   "author": "Inigo Quilez (iq / Rgba)",
+   "title": "Distance Functions",
+   "t_fr": "Fonctions de distance (SDF) et raymarching",
+   "date": "2008",
+   "lang": "en",
+   "url": "https://iquilezles.org/articles/distfunctions/",
+   "paid": false,
+   "fr": "Article technique de référence sur le raymarching et les fonctions de distance signées, à la base des intros 4 Ko modernes.",
+   "en": "Reference technical article on raymarching and signed distance functions, foundational to modern 4k intros."
+  },
+  {
+   "type": "audio",
+   "source": "Scene World",
+   "author": "",
+   "title": "Scene World Podcast",
+   "t_fr": "Podcast Scene World (entretiens démoscène et C64)",
+   "date": "2024",
+   "lang": "en",
+   "url": "https://sceneworld.org/podcast/",
+   "paid": false,
+   "fr": "Entretiens audio avec des codeurs, musiciens et figures historiques de la démoscène et du Commodore 64.",
+   "en": "Audio interviews with coders, musicians and historical figures of the demoscene and Commodore 64."
+  },
+  {
+   "type": "audio",
+   "source": "AmigaImpact",
+   "author": "",
+   "title": "Le(s) podcast(s) d'AmigaImpact.org",
+   "t_en": "AmigaImpact.org Podcast",
+   "date": "2024",
+   "lang": "fr",
+   "url": "https://amigaimpact.lepodcast.fr/",
+   "paid": false,
+   "fr": "Émissions francophones consacrées à l'actualité de l'Amiga et de sa démoscène.",
+   "en": "French-language shows covering Amiga news and its demoscene."
+  },
+  {
+   "type": "audio",
+   "source": "ZINE",
+   "author": "",
+   "title": "ZINE: The Radio Show",
+   "t_fr": "ZINE : l'émission radio sur la démoscène",
+   "date": "2024",
+   "lang": "en",
+   "url": "https://creators.spotify.com/pod/profile/zinetheradioshow/",
+   "paid": false,
+   "fr": "Émission audio dédiée à l'histoire, aux créateurs et à la culture de la démoscène.",
+   "en": "Audio show dedicated to the history, creators and culture of the demoscene."
   }
  ]
 }
