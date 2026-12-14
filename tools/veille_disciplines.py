@@ -23,8 +23,9 @@ EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u26FF\u2700-\u27BF]")
 SHOT = re.compile(r"^https://content\.pouet\.net/files/screenshots/\d+\/\d+\.(gif|png|jpe?g)$")
 
 CODE_TYPES = {
-    "demo", "64k", "4k", "1k", "8k", "16k", "32k", "512b", "256b", "128b", "64b", "32b",
+    "demo", "64k", "4k", "1k", "8k", "16k", "32k", "40k", "512b", "256b", "128b", "64b", "32b",
     "intro", "cracktro", "bbstro", "dentro", "invitation", "demopack", "fastdemo", "wild",
+    "procedural graphics", "shader", "live-coding",
 }
 MUSIC_KEYS = ("music", "chip", "sound", "audio", "synth", "tracker")
 
@@ -121,6 +122,32 @@ def collect_pouet():
         time.sleep(0.3)
 
     for pid in list(dict.fromkeys(music_ids))[:25]:
+        if pid in seen_ids:
+            continue
+        try:
+            d = json.loads(fetch(f"https://api.pouet.net/v1/prod/?id={pid}"))
+            if d.get("prod"):
+                handle_prod(d["prod"])
+        except Exception:
+            pass
+        time.sleep(0.2)
+
+    # Recherche ciblee pour inclure des productions shaders / GLSL / live coding avec captures
+    shader_ids = []
+    for q in ("shader", "showdown", "glsl"):
+        try:
+            data = json.loads(fetch(f"https://api.pouet.net/v1/search/prod/?q={q}"))
+            res = data.get("results") or {}
+            prods = res.values() if isinstance(res, dict) else res
+            for p in list(prods)[:40]:
+                is_c, _ = classify(p.get("types"))
+                if is_c and p.get("id"):
+                    shader_ids.append(str(p["id"]))
+        except Exception:
+            pass
+        time.sleep(0.3)
+
+    for pid in list(dict.fromkeys(shader_ids))[:25]:
         if pid in seen_ids:
             continue
         try:

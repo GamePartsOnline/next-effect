@@ -248,12 +248,6 @@
      "en": "Real-time graphics authoring tool born out of the demoscene."
     },
     {
-     "name": "Bonzomatic",
-     "url": "https://github.com/Gargaj/Bonzomatic",
-     "fr": "Éditeur de shaders en direct utilisé lors des épreuves de Shader Showdown en demoparty.",
-     "en": "Live shader coding tool used in Shader Showdown battles at demoparties."
-    },
-    {
      "name": "GrafX2",
      "url": "http://pulkomandy.tk/projects/GrafX2",
      "fr": "Éditeur de pixel art en 256 couleurs issu de la démoscène, inspiré de Deluxe Paint.",
