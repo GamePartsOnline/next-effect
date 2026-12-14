@@ -75,7 +75,7 @@
     function loadAll(q) {
         if (loading) return;
         loading = true;
-        var get = function (u) { return fetch(u, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }); };
+        var get = function (u) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }); };
         Promise.allSettled([get('data/parties.json'), get('data/news.json'), get('data/library.json'), get('data/links.json')])
             .then(function (res) { buildIndex(res); render(document.getElementById('gSearch').value.trim()); });
     }

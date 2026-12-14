@@ -198,8 +198,17 @@
     fillPeriods();
     window.addEventListener('nexteffect:xref', function () { if (data) render(); });
     SITE.onLang(function () { fillPeriods(); if (data) { fillCountries(); checked(); renderSoon(); render(); } });
+    document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState !== 'visible' || !data) return;
+        var now = new Date().toLocaleDateString('sv');
+        if (now !== today) {
+            today = now;
+            renderSoon();
+            render();
+        }
+    });
 
-    fetch('data/parties.json', { cache: 'no-cache' })
+    fetch('data/parties.json', { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (json) {
             data = json;

@@ -181,7 +181,7 @@
     }
 
     function loadJson(url, signal) {
-        return fetch(url, { cache: 'no-cache', signal: signal }).then(function (r) {
+        return fetch(url, { cache: 'no-store', signal: signal }).then(function (r) {
             if (!r.ok) throw new Error(r.status);
             return r.json();
         });

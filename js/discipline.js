@@ -108,7 +108,7 @@
     ['fType', 'fParty'].forEach(function (id) { $(id).addEventListener('change', function () { page = 1; render(); }); });
     SITE.onLang(function () { if (data) { fillFilters(); checked(); render(); } });
 
-    fetch(jsonPath, { cache: 'no-cache' })
+    fetch(jsonPath, { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (json) { data = json; fillFilters(); checked(); render(); })
         .catch(function () {

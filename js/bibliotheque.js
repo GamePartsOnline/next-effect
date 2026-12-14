@@ -164,7 +164,7 @@
     $('fSearch').addEventListener('input', function () { page = 1; render(); });
     SITE.onLang(function () { if (data) { fillFilters(); renderHeritage(); render(); } });
 
-    fetch('data/library.json', { cache: 'no-cache' })
+    fetch('data/library.json', { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (json) { data = json; fillFilters(); renderHeritage(); render(); })
         .catch(function () {

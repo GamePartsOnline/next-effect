@@ -16,6 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PARTS = ROOT / "tools" / "parts"
 SITE = "https://gamepartsonline.github.io/next-effect/"
 OG_IMG = SITE + "img/og-demoscene.png"
+VER = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d%H%M")
 
 PAGES = [
     {
@@ -123,8 +124,8 @@ HEAD = """<!DOCTYPE html>
     <link rel="alternate" type="application/atom+xml" title="Next Effect" href="feed.xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous">
-    <link rel="stylesheet" href="css/style.css?v=2026121217">
-    <script src="js/init.js?v=2026121217"></script>
+    <link rel="stylesheet" href="css/style.css?v={ver}">
+    <script src="js/init.js?v={ver}"></script>
     <script type="application/ld+json">
     {jsonld}
     </script>
@@ -220,13 +221,21 @@ def main():
             body = body.replace("{{LINKS}}", links).replace("{{CHECKED_FR}}", fr_date).replace("{{CHECKED_EN}}", en_date)
         scripts = foot
         for extra in p.get("extra_scripts", []):
-            scripts += f'<script src="{extra}?v=2026121217" defer></script>\n'
+            scripts += f'<script src="{extra}?v={VER}" defer></script>\n'
         if p["script"]:
-            scripts += f'<script src="{p["script"]}?v=2026121217" defer></script>\n'
-        html = (HEAD.format(url=url, og_img=OG_IMG, jsonld=jsonld, **{k: p[k] for k in ("title_fr", "title_en", "desc")})
+            scripts += f'<script src="{p["script"]}?v={VER}" defer></script>\n'
+        html = (HEAD.format(url=url, og_img=OG_IMG, jsonld=jsonld, ver=VER, **{k: p[k] for k in ("title_fr", "title_en", "desc")})
                 + page_nav + body + scripts + "</body>\n</html>\n")
         (ROOT / p["file"]).write_text(html, encoding="utf-8")
         print("écrit :", p["file"])
+
+    idx_path = ROOT / "index.html"
+    if idx_path.exists():
+        idx_html = idx_path.read_text(encoding="utf-8")
+        idx_new = re.sub(r"\?v=\d+", f"?v={VER}", idx_html)
+        if idx_new != idx_html:
+            idx_path.write_text(idx_new, encoding="utf-8")
+            print("mis à jour : index.html (?v=" + VER + ")")
 
     # Plan du site pour les moteurs de recherche
     today = dt.date.today().isoformat()
