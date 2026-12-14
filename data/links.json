@@ -935,6 +935,44 @@
    ]
   },
   {
+   "id": "scenenet",
+   "fr": "IRC, SceneNet & BBS",
+   "en": "IRC, SceneNet & BBS",
+   "links": [
+    {
+     "name": "IRCnet : #pouet.net (webchat)",
+     "url": "https://webchat.ircnet.net/?channels=%23pouet.net&uio=OT10cnVlde",
+     "fr": "Accès webchat officiel vers #pouet.net sur IRCnet (réseau des canaux #demoscene, #coders, #pixel, #sizecoding, #revision).",
+     "en": "Official webchat to #pouet.net on IRCnet (home to #demoscene, #coders, #pixel, #sizecoding, #revision).",
+     "name_en": "IRCnet: #pouet.net (webchat)"
+    },
+    {
+     "name": "The Telnet BBS Guide",
+     "url": "https://www.telnetbbsguide.com",
+     "fr": "Annuaire actif de plus de 1 000 BBS accessibles par Telnet/SSH, filtrable par logiciel (RBBS-PC, Mystic) et thème rétro/artscene.",
+     "en": "Active directory of over 1,000 Telnet/SSH BBSes, filterable by software (RBBS-PC, Mystic) and retro/artscene theme."
+    },
+    {
+     "name": "BBS Scene",
+     "url": "https://bbsscene.com",
+     "fr": "Portail consacré à la culture BBS actuelle, aux nœuds actifs et aux sorties.",
+     "en": "Portal dedicated to contemporary BBS culture, active nodes and releases."
+    },
+    {
+     "name": "The BBS Corner",
+     "url": "https://bbscorner.com",
+     "fr": "Portail historique sur les BBS, l'histoire de RBBS-PC et les guides de connexion.",
+     "en": "Historical portal on BBSes, RBBS-PC history and connection guides."
+    },
+    {
+     "name": "SyncTerm",
+     "url": "https://syncterm.bbsdev.net",
+     "fr": "Terminal libre multiplateforme conçu pour afficher les graphismes ANSI, ASCII et PETSCII des BBS.",
+     "en": "Open-source cross-platform terminal built to display ANSI, ASCII and PETSCII BBS graphics."
+    }
+   ]
+  },
+  {
    "id": "sources",
    "fr": "Articles et sources",
    "en": "Articles and sources",
