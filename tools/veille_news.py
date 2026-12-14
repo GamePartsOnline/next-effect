@@ -96,45 +96,63 @@ RSS_NEWS = {
     "SceneSat": "https://scenesat.com/rss/archive",
 }
 
+RSS_FILTERED = {
+    "MO5.COM Le Mag (FR)": (
+        "https://mag.mo5.com/feed/",
+        ("demoscene", "démoscène", "demoparty", "cracktro", "chipmusic", "chiptune", "pouet.net", "scene.org"),
+    ),
+}
+
+
+def parse_rss_source(source, url, limit=4, keywords=None):
+    try:
+        root = ET.fromstring(fetch(url))
+    except Exception:
+        return
+    entries = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
+    for it in entries[:limit]:
+        is_atom = it.tag.endswith("entry")
+        if is_atom:
+            title = clean_str(it.findtext("{http://www.w3.org/2005/Atom}title"))
+            lk = it.find("{http://www.w3.org/2005/Atom}link")
+            link = (lk.attrib.get("href") if lk is not None else "") or ""
+            pub = (it.findtext("{http://www.w3.org/2005/Atom}updated") or it.findtext("{http://www.w3.org/2005/Atom}published") or "").strip()
+            raw_desc = it.findtext("{http://www.w3.org/2005/Atom}summary") or it.findtext("{http://www.w3.org/2005/Atom}content") or ""
+        else:
+            title = clean_str(it.findtext("title"))
+            link = (it.findtext("link") or "").strip()
+            pub = (it.findtext("pubDate") or "").strip()
+            raw_desc = it.findtext("description") or ""
+        if not (title and link.startswith("http") and pub):
+            continue
+        try:
+            if is_atom:
+                d_iso = dt.datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+            else:
+                d_iso = iso(pub)
+        except Exception:
+            continue
+        summary = text(raw_desc)
+        if keywords:
+            haystack = (title + " " + summary).lower()
+            if not any(k in haystack for k in keywords):
+                continue
+        yield {
+            "url": link,
+            "title": title,
+            "date": d_iso,
+            "summary": summary,
+            "source": source,
+            "kind": "news",
+        }
+
 
 def rss_news():
     for source, url in RSS_NEWS.items():
-        try:
-            root = ET.fromstring(fetch(url))
-        except Exception:
-            continue
-        entries = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
-        for it in entries[:4]:
-            is_atom = it.tag.endswith("entry")
-            if is_atom:
-                title = clean_str(it.findtext("{http://www.w3.org/2005/Atom}title"))
-                lk = it.find("{http://www.w3.org/2005/Atom}link")
-                link = (lk.attrib.get("href") if lk is not None else "") or ""
-                pub = (it.findtext("{http://www.w3.org/2005/Atom}updated") or it.findtext("{http://www.w3.org/2005/Atom}published") or "").strip()
-                raw_desc = it.findtext("{http://www.w3.org/2005/Atom}summary") or it.findtext("{http://www.w3.org/2005/Atom}content") or ""
-            else:
-                title = clean_str(it.findtext("title"))
-                link = (it.findtext("link") or "").strip()
-                pub = (it.findtext("pubDate") or "").strip()
-                raw_desc = it.findtext("description") or ""
-            if not (title and link.startswith("http") and pub):
-                continue
-            try:
-                if is_atom:
-                    d_iso = dt.datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-                else:
-                    d_iso = iso(pub)
-            except Exception:
-                continue
-            summary = text(raw_desc)
-            yield {
-                "url": link,
-                "title": title,
-                "date": d_iso,
-                "summary": summary,
-                "source": source,
-                "kind": "news",
-            }
+        yield from parse_rss_source(source, url, limit=4)
+        time.sleep(0.4)
+    for source, (url, keywords) in RSS_FILTERED.items():
+        yield from parse_rss_source(source, url, limit=20, keywords=keywords)
         time.sleep(0.4)
 
 
