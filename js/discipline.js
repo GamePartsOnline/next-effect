@@ -1,11 +1,17 @@
-/* Graphismes (GFX) : lit data/gfx.json, filtre par type et par partie, pagine (12 par page).
-   Vignettes uniquement depuis content.pouet.net avec credit obligatoire et lien vers la fiche. */
+/* Galerie par discipline (GFX, Code, Musique) : lit le JSON configure sur #main[data-json],
+   filtre par type et par partie, pagine (12 par page). Vignettes depuis content.pouet.net avec credit. */
 (function () {
     'use strict';
     var PER_PAGE = 12, data = null, page = 1;
     var $ = function (id) { return document.getElementById(id); };
     var SAFE_URL = /^https:\/\/(www\.pouet\.net|16colo\.rs|zxart\.ee|csdb\.dk)\//;
     var SAFE_SHOT = /^https:\/\/content\.pouet\.net\/files\/screenshots\/\d+\/\d+\.(gif|png|jpe?g)$/;
+    var root = $('main');
+    var jsonPath = (root && root.getAttribute('data-json')) || 'data/gfx.json';
+    var unitFr = (root && root.getAttribute('data-unit-fr')) || 'création|créations';
+    var unitEn = (root && root.getAttribute('data-unit-en')) || 'work|works';
+    var emptyFr = (root && root.getAttribute('data-empty-fr')) || 'Aucun élément ne correspond.';
+    var emptyEn = (root && root.getAttribute('data-empty-en')) || 'No matching item.';
 
     function el(tag, cls, text) {
         var e = document.createElement(tag);
@@ -15,7 +21,7 @@
     }
 
     function fillFilters() {
-        var ft = $('fGfxType'), fp = $('fGfxParty');
+        var ft = $('fType'), fp = $('fParty');
         var kt = ft.value, kp = fp.value, types = {}, parties = {};
         data.items.forEach(function (i) {
             if (i.type) types[i.type] = 1;
@@ -30,7 +36,7 @@
     }
 
     function render() {
-        var t = $('fGfxType').value, p = $('fGfxParty').value;
+        var t = $('fType').value, p = $('fParty').value;
         var items = data.items.filter(function (i) {
             if (t && i.type !== t) return false;
             if (p && i.party !== p) return false;
@@ -38,10 +44,11 @@
         });
         var pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
         if (page > pages) page = pages;
-        var list = $('gfx');
+        var list = $('gallery');
         list.textContent = '';
-        $('count').textContent = items.length + ' ' + SITE.t(items.length > 1 ? 'graphismes' : 'graphisme', items.length > 1 ? 'works' : 'work');
-        if (!items.length) list.appendChild(el('li', 'col-12 text-body-secondary', SITE.t('Aucun graphisme ne correspond.', 'No matching work.')));
+        var uFr = unitFr.split('|'), uEn = unitEn.split('|');
+        $('count').textContent = items.length + ' ' + SITE.t(items.length > 1 ? uFr[1] : uFr[0], items.length > 1 ? uEn[1] : uEn[0]);
+        if (!items.length) list.appendChild(el('li', 'col-12 text-body-secondary', SITE.t(emptyFr, emptyEn)));
 
         items.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (i) {
             var li = el('li', 'col-md-6 col-lg-4');
@@ -51,7 +58,7 @@
                 var wrap = el('div', 'ratio ratio-16x9 bg-dark overflow-hidden');
                 var img = el('img', 'w-100 h-100 object-fit-cover');
                 img.src = i.screenshot;
-                img.alt = (i.name || 'GFX') + (i.group ? ' - ' + i.group : '');
+                img.alt = (i.name || 'Production') + (i.group ? ' - ' + i.group : '');
                 img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
                 img.onerror = function () { fig.remove(); };
                 wrap.appendChild(img);
@@ -84,7 +91,7 @@
             b.setAttribute('aria-label', 'Page ' + n);
             if (n === page) b.setAttribute('aria-current', 'page');
             b.addEventListener('click', (function (k) { return function () {
-                page = k; render(); var h2 = $('gfx-title'); h2.setAttribute('tabindex', '-1'); h2.focus(); h2.scrollIntoView();
+                page = k; render(); var h2 = $('gallery-title'); h2.setAttribute('tabindex', '-1'); h2.focus(); h2.scrollIntoView();
             }; })(n));
             nav.appendChild(b);
         }
@@ -96,14 +103,14 @@
             { dateStyle: 'long', timeStyle: 'short', timeZone: 'UTC' }).format(d) + ' UTC';
     }
 
-    ['fGfxType', 'fGfxParty'].forEach(function (id) { $(id).addEventListener('change', function () { page = 1; render(); }); });
+    ['fType', 'fParty'].forEach(function (id) { $(id).addEventListener('change', function () { page = 1; render(); }); });
     SITE.onLang(function () { if (data) { fillFilters(); checked(); render(); } });
 
-    fetch('data/gfx.json', { cache: 'no-cache' })
+    fetch(jsonPath, { cache: 'no-cache' })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (json) { data = json; fillFilters(); checked(); render(); })
         .catch(function () {
-            $('gfx').textContent = '';
-            $('gfx').appendChild(el('li', 'col-12 text-danger', SITE.t('La galerie GFX n\'a pas pu être chargée.', 'The GFX gallery could not be loaded.')));
+            $('gallery').textContent = '';
+            $('gallery').appendChild(el('li', 'col-12 text-danger', SITE.t('La galerie n\'a pas pu être chargée.', 'The gallery could not be loaded.')));
         });
 })();

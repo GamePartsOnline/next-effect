@@ -1,0 +1,182 @@
+{
+  "checked": "2026-12-14",
+  "source": "pouet.net",
+  "items": [
+    {
+      "id": 63,
+      "name": "Second Reality",
+      "group": "Future Crew",
+      "platform_fr": "PC (MS-DOS)",
+      "platform_en": "PC (MS-DOS)",
+      "party": "Assembly",
+      "year": 1993,
+      "fx": "tunnel",
+      "url": "https://www.pouet.net/prod.php?which=63"
+    },
+    {
+      "id": 99,
+      "name": "State of the Art",
+      "group": "Spaceballs",
+      "platform_fr": "Amiga",
+      "platform_en": "Amiga",
+      "party": "The Party",
+      "year": 1992,
+      "fx": "rasterbars",
+      "url": "https://www.pouet.net/prod.php?which=99"
+    },
+    {
+      "id": 51983,
+      "name": "Edge of Disgrace",
+      "group": "Booze Design",
+      "platform_fr": "Commodore 64",
+      "platform_en": "Commodore 64",
+      "party": "X",
+      "year": 2008,
+      "fx": "rotozoom",
+      "url": "https://www.pouet.net/prod.php?which=51983"
+    },
+    {
+      "id": 52938,
+      "name": "Elevated",
+      "group": "Rgba & TBC",
+      "platform_fr": "Windows, 4 Ko",
+      "platform_en": "Windows, 4 KB",
+      "party": "Breakpoint",
+      "year": 2009,
+      "fx": "plasma",
+      "url": "https://www.pouet.net/prod.php?which=52938"
+    },
+    {
+      "id": 1221,
+      "name": "fr-08: .the .product",
+      "group": "Farbrausch",
+      "platform_fr": "Windows, 64 Ko",
+      "platform_en": "Windows, 64 KB",
+      "party": "The Party",
+      "year": 2000,
+      "fx": "tunnel",
+      "url": "https://www.pouet.net/prod.php?which=1221"
+    },
+    {
+      "id": 25778,
+      "name": "Starstruck",
+      "group": "The Black Lotus",
+      "platform_fr": "Amiga AGA",
+      "platform_en": "Amiga AGA",
+      "party": "Assembly",
+      "year": 2006,
+      "fx": "rasterbars",
+      "url": "https://www.pouet.net/prod.php?which=25778"
+    },
+    {
+      "id": 1483,
+      "name": "Desert Dream",
+      "group": "Kefrens",
+      "platform_fr": "Amiga OCS/ECS",
+      "platform_en": "Amiga OCS/ECS",
+      "party": "The Gathering",
+      "year": 1993,
+      "fx": "rotozoom",
+      "url": "https://www.pouet.net/prod.php?which=1483"
+    },
+    {
+      "id": 67113,
+      "name": "fermi paradox",
+      "group": "Mercury",
+      "platform_fr": "Windows, 64 Ko",
+      "platform_en": "Windows, 64 KB",
+      "party": "Revision",
+      "year": 2016,
+      "fx": "plasma",
+      "url": "https://www.pouet.net/prod.php?which=67113"
+    },
+    {
+      "id": 30244,
+      "name": "fr-041: debris.",
+      "group": "Farbrausch",
+      "platform_fr": "Windows",
+      "platform_en": "Windows",
+      "party": "Breakpoint",
+      "year": 2007,
+      "fx": "tunnel",
+      "url": "https://www.pouet.net/prod.php?which=30244"
+    },
+    {
+      "id": 462,
+      "name": "Crystal Dream 2",
+      "group": "Triton",
+      "platform_fr": "PC (MS-DOS)",
+      "platform_en": "PC (MS-DOS)",
+      "party": "The Computer Crossroad",
+      "year": 1993,
+      "fx": "rasterbars",
+      "url": "https://www.pouet.net/prod.php?which=462"
+    },
+    {
+      "id": 54603,
+      "name": "Agenda Circling Forth",
+      "group": "Fairlight, Carillon & Cyberiad",
+      "platform_fr": "Windows",
+      "platform_en": "Windows",
+      "party": "Breakpoint",
+      "year": 2010,
+      "fx": "rotozoom",
+      "url": "https://www.pouet.net/prod.php?which=54603"
+    },
+    {
+      "id": 62935,
+      "name": "the timeless",
+      "group": "Mercury",
+      "platform_fr": "Windows, 64 Ko",
+      "platform_en": "Windows, 64 KB",
+      "party": "Revision",
+      "year": 2014,
+      "fx": "plasma",
+      "url": "https://www.pouet.net/prod.php?which=62935"
+    },
+    {
+      "id": 31571,
+      "name": "Lifeforce",
+      "group": "Andromeda Software Development",
+      "platform_fr": "Windows",
+      "platform_en": "Windows",
+      "party": "Assembly",
+      "year": 2007,
+      "fx": "tunnel",
+      "url": "https://www.pouet.net/prod.php?which=31571"
+    },
+    {
+      "id": 1274,
+      "name": "Unreal",
+      "group": "Future Crew",
+      "platform_fr": "PC (MS-DOS)",
+      "platform_en": "PC (MS-DOS)",
+      "party": "Assembly",
+      "year": 1992,
+      "fx": "rasterbars",
+      "url": "https://www.pouet.net/prod.php?which=1274"
+    },
+    {
+      "id": 13,
+      "name": "Squeezed",
+      "group": "Nomad, Bomb",
+      "platform_fr": "PC (MS-DOS), Windows",
+      "platform_en": "PC (MS-DOS), Windows",
+      "party": "Lucky & Tigrou Party",
+      "year": 1998,
+      "fx": "rotozoom",
+      "url": "https://www.pouet.net/prod.php?which=13"
+    },
+    {
+      "id": 5569,
+      "name": "fr-019: poemtoahorse",
+      "group": "Farbrausch",
+      "platform_fr": "Windows, 64 Ko",
+      "platform_en": "Windows, 64 KB",
+      "party": "Mekka & Symposium",
+      "year": 2002,
+      "fx": "plasma",
+      "url": "https://www.pouet.net/prod.php?which=5569"
+    }
+  ]
+}

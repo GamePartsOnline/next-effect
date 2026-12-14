@@ -162,17 +162,36 @@
                 <h2 id="accueil-gfx-title" class="fw-bold mb-0 text-accent"><span lang="fr">GRAPHISMES DES PARTIES (GFX)</span><span lang="en">PARTY GRAPHICS (GFX)</span></h2>
                 <a class="btn btn-sm btn-outline-secondary" href="gfx.html"><span lang="fr">Voir toute la galerie GFX</span><span lang="en">Open full GFX gallery</span></a>
             </div>
-            <div id="home-gfx" class="row g-3">
+            <div id="home-gfx" class="row g-3 mb-5">
                 <div class="col-12"><a class="btn btn-accent" href="gfx.html"><span lang="fr">Découvrir les graphismes</span><span lang="en">Explore graphics</span></a></div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                <h2 id="accueil-code-title" class="fw-bold mb-0 text-accent"><span lang="fr">CODE &amp; DÉMOS</span><span lang="en">CODE &amp; DEMOS</span></h2>
+                <a class="btn btn-sm btn-outline-secondary" href="code.html"><span lang="fr">Voir toute la galerie Code</span><span lang="en">Open full Code gallery</span></a>
+            </div>
+            <div id="home-code" class="row g-3 mb-5">
+                <div class="col-12"><a class="btn btn-accent" href="code.html"><span lang="fr">Découvrir les démos</span><span lang="en">Explore demos</span></a></div>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                <h2 id="accueil-music-title" class="fw-bold mb-0 text-accent"><span lang="fr">MUSIQUE DES PARTIES</span><span lang="en">PARTY MUSIC</span></h2>
+                <a class="btn btn-sm btn-outline-secondary" href="music.html"><span lang="fr">Voir toute la galerie Musique</span><span lang="en">Open full Music gallery</span></a>
+            </div>
+            <div id="home-music" class="row g-3">
+                <div class="col-12"><a class="btn btn-accent" href="music.html"><span lang="fr">Découvrir les musiques</span><span lang="en">Explore music</span></a></div>
             </div>
         </div>
     </section>
 
     <section id="prods" class="py-5 bg-section" aria-labelledby="prods-title">
         <div class="container py-3">
-            <h2 id="prods-title" class="fw-bold mb-2 text-accent text-center"><span lang="fr">PRODUCTIONS DE RÉFÉRENCE</span><span lang="en">LANDMARK PRODUCTIONS</span></h2>
-            <p class="text-center text-body-secondary small mb-4"><span lang="fr">Toutes ont gagné leur compétition. Les animations ci-dessous sont des effets d'illustration calculés en direct par votre navigateur, pas des captures des démos.</span><span lang="en">Each one won its competition. The animations below are illustrative effects computed live by your browser, not footage of the demos.</span></p>
-            <div class="row g-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <h2 id="prods-title" class="fw-bold mb-0 text-accent"><span lang="fr">PRODUCTIONS DE RÉFÉRENCE</span><span lang="en">LANDMARK PRODUCTIONS</span></h2>
+                <button type="button" id="btn-more-prods" class="btn btn-sm btn-outline-secondary"><span lang="fr">Autres démos</span><span lang="en">More demos</span></button>
+            </div>
+            <p class="text-body-secondary small mb-4"><span lang="fr">Toutes ont gagné leur compétition. Les animations ci-dessous sont des effets d'illustration calculés en direct par votre navigateur, pas des captures des démos.</span><span lang="en">Each one won its competition. The animations below are illustrative effects computed live by your browser, not footage of the demos.</span></p>
+            <div id="prods-grid" class="row g-4">
                 <article class="col-sm-6 col-lg-3"><div class="demo-card h-100">
                     <canvas class="demo-fx" data-fx="tunnel" width="160" height="120" role="img" aria-label="Effet de tunnel calculé en temps réel" data-label-fr="Effet de tunnel calculé en temps réel" data-label-en="Tunnel effect computed in real time"></canvas>
                     <div class="p-3"><h3 class="h5 fw-bold mb-1">Second Reality</h3>
@@ -209,11 +228,13 @@
                     <canvas class="pixel-avatar mb-3" data-sprite="coder" width="12" height="12" role="img" aria-label="Pixel art : écran de terminal" data-label-fr="Pixel art : écran de terminal" data-label-en="Pixel art: terminal screen"></canvas>
                     <h3 class="h5 fw-bold"><span lang="fr">Code</span><span lang="en">Code</span></h3>
                     <p class="small text-body-secondary px-3"><span lang="fr">Assembleur, C ou shaders : le codeur gagne des cycles processeur là où personne n'en voit.</span><span lang="en">Assembly, C or shaders: the coder saves CPU cycles where nobody else sees any.</span></p>
+                    <a class="btn btn-sm btn-outline-secondary mt-2" href="code.html"><span lang="fr">Voir la galerie Code</span><span lang="en">Open Code gallery</span></a>
                 </div>
                 <div class="col-md-4">
                     <canvas class="pixel-avatar mb-3" data-sprite="music" width="12" height="12" role="img" aria-label="Pixel art : double croche" data-label-fr="Pixel art : double croche" data-label-en="Pixel art: musical note"></canvas>
                     <h3 class="h5 fw-bold"><span lang="fr">Musique</span><span lang="en">Music</span></h3>
                     <p class="small text-body-secondary px-3"><span lang="fr">Composée avec des trackers, des logiciels où la musique s'écrit en colonnes de notes, parfois sur les 3 voix de la puce SID du Commodore 64.</span><span lang="en">Written in trackers, programs where music is entered as columns of notes, sometimes on the 3 voices of the Commodore 64 SID chip.</span></p>
+                    <a class="btn btn-sm btn-outline-secondary mt-2" href="music.html"><span lang="fr">Voir la galerie Musique</span><span lang="en">Open Music gallery</span></a>
                 </div>
                 <div class="col-md-4">
                     <canvas class="pixel-avatar mb-3" data-sprite="artist" width="12" height="12" role="img" aria-label="Pixel art : palette de peintre" data-label-fr="Pixel art : palette de peintre" data-label-en="Pixel art: painter's palette"></canvas>

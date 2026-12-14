@@ -109,20 +109,21 @@ def main():
                 for k in ("name", "name_en", "fr", "en"):
                     check_text(it.get(k, ""), "links.json", url, errors)
 
-    # 5. gfx.json
-    g_path = DATA / "gfx.json"
-    if g_path.exists():
-        gdata = json.loads(g_path.read_text(encoding="utf-8"))
-        seen_urls = set()
-        for it in gdata.get("items", []):
-            url = it.get("url", "")
-            if url in seen_urls:
-                errors.append({"file": "gfx.json", "id": url, "rule": "unique-url", "detail": "URL en double"})
-            seen_urls.add(url)
-            if not it.get("credit"):
-                errors.append({"file": "gfx.json", "id": url, "rule": "missing-credit", "detail": "Credit manquant"})
-            for k in ("name", "group", "party", "credit"):
-                check_text(it.get(k, ""), "gfx.json", url, errors)
+    # 5. gfx.json, code.json, music.json
+    for fname in ("gfx.json", "code.json", "music.json"):
+        g_path = DATA / fname
+        if g_path.exists():
+            gdata = json.loads(g_path.read_text(encoding="utf-8"))
+            seen_urls = set()
+            for it in gdata.get("items", []):
+                url = it.get("url", "")
+                if url in seen_urls:
+                    errors.append({"file": fname, "id": url, "rule": "unique-url", "detail": "URL en double"})
+                seen_urls.add(url)
+                if not it.get("credit"):
+                    errors.append({"file": fname, "id": url, "rule": "missing-credit", "detail": "Credit manquant"})
+                for k in ("name", "group", "party", "credit"):
+                    check_text(it.get(k, ""), fname, url, errors)
 
     health = {
         "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),

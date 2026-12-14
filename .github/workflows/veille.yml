@@ -30,6 +30,8 @@ jobs:
         run: python tools/veille_news.py
       - name: Graphismes (pouet.net, 16colo.rs)
         run: python tools/veille_gfx.py
+      - name: Code et Musique (pouet.net)
+        run: python tools/veille_disciplines.py
       - name: Contrôle qualité des données
         run: python tools/check_data.py
       - name: Liens croisés
@@ -38,7 +40,7 @@ jobs:
         run: |
           git config user.name "veille-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/parties.json data/news.json data/gfx.json data/health.json data/xref.json feed.xml img/flags
+          git add data/parties.json data/news.json data/gfx.json data/code.json data/music.json data/health.json data/xref.json feed.xml img/flags
           if git diff --cached --quiet; then
             echo "Aucun changement."
           else

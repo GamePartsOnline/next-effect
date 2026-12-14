@@ -7,19 +7,19 @@
     </div>
 </header>
 
-<main id="main" class="container py-5">
+<main id="main" class="container py-5" data-json="data/gfx.json" data-unit-fr="graphisme|graphismes" data-unit-en="work|works" data-empty-fr="Aucun graphisme ne correspond." data-empty-en="No matching work.">
     <p class="justify col-lg-9"><span lang="fr">Sélection des créations graphiques publiées sur <a href="https://www.pouet.net" rel="noopener">pouet.net</a>, <a href="https://16colo.rs" rel="noopener">16colo.rs</a>, <a href="https://zxart.ee" rel="noopener">ZX-Art</a> et <a href="https://csdb.dk" rel="noopener">CSDb</a> : graphismes exécutables (4k ExeGFX), pixel art, C64, ZX Spectrum, ASCII et art ANSI. Les captures de pouet.net sont affichées par lien direct avec crédit et renvoi vers la fiche d'origine, sans copie sur ce site.</span><span lang="en">Selection of graphic releases published on <a href="https://www.pouet.net" rel="noopener">pouet.net</a>, <a href="https://16colo.rs" rel="noopener">16colo.rs</a>, <a href="https://zxart.ee" rel="noopener">ZX-Art</a> and <a href="https://csdb.dk" rel="noopener">CSDb</a>: executable graphics (4k ExeGFX), pixel art, C64, ZX Spectrum, ASCII and ANSI art. Captures from pouet.net are shown via direct link with credit and link to the original entry, with no local copy.</span></p>
     <p class="small text-body-secondary mb-4"><span lang="fr">Dernière vérification :</span><span lang="en">Last checked:</span> <span id="checked">...</span></p>
 
     <div class="filters my-4" role="search">
-        <label class="visually-hidden" for="fGfxType"><span lang="fr">Type</span><span lang="en">Type</span></label>
-        <select id="fGfxType" class="form-select w-auto"></select>
-        <label class="visually-hidden" for="fGfxParty"><span lang="fr">Demoparty</span><span lang="en">Demoparty</span></label>
-        <select id="fGfxParty" class="form-select w-auto"></select>
+        <label class="visually-hidden" for="fType"><span lang="fr">Type</span><span lang="en">Type</span></label>
+        <select id="fType" class="form-select w-auto"></select>
+        <label class="visually-hidden" for="fParty"><span lang="fr">Demoparty</span><span lang="en">Demoparty</span></label>
+        <select id="fParty" class="form-select w-auto"></select>
         <span id="count" class="small text-body-secondary" aria-live="polite"></span>
     </div>
 
-    <h2 id="gfx-title" class="visually-hidden"><span lang="fr">Galerie graphique</span><span lang="en">Graphics gallery</span></h2>
-    <ol id="gfx" class="list-unstyled row g-4"><li class="col-12 text-body-secondary"><span lang="fr">Chargement...</span><span lang="en">Loading...</span></li></ol>
+    <h2 id="gallery-title" class="visually-hidden"><span lang="fr">Galerie graphique</span><span lang="en">Graphics gallery</span></h2>
+    <ol id="gallery" class="list-unstyled row g-4"><li class="col-12 text-body-secondary"><span lang="fr">Chargement...</span><span lang="en">Loading...</span></li></ol>
     <nav class="pager mt-4" id="pager" aria-label="Pagination"></nav>
 </main>
