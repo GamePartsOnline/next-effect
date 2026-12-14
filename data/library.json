@@ -1227,6 +1227,23 @@
    "paid": false,
    "fr": "Article fondateur sur les générateurs de textures procédurales dans les intros de 64 Ko.",
    "en": "Foundational article on procedural texture generators in 64k intros."
+  },
+  {
+   "type": "report",
+   "source": "Art of Coding",
+   "author": "",
+   "title": "Certificate of recognition as France's cultural heritage",
+   "t_fr": "Remise du certificat de reconnaissance au patrimoine culturel en France",
+   "date": "2026-01-08",
+   "lang": "en",
+   "url": "https://demoscene-the-art-of-coding.net/2026/01/08/certificate-of-recognition-as-frances-cultural-heritage/",
+   "paid": false,
+   "fr": "Compte-rendu de la remise officielle du certificat par le ministère de la Culture à la communauté démoscène française.",
+   "en": "Report on the official presentation of the cultural heritage certificate by the French Ministry of Culture.",
+   "heritage": {
+    "cc": "FR",
+    "year": 2025
+   }
   }
  ]
 }

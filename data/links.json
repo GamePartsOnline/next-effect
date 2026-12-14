@@ -308,6 +308,34 @@
      "fr": "Émulateur libre de référence pour exécuter les démos Commodore 64, 128 et VIC-20.",
      "en": "Open-source reference emulator for running Commodore 64, 128 and VIC-20 demos.",
      "name_en": "VICE (Commodore emulator)"
+    },
+    {
+     "name": "FS-UAE (émulateur Amiga)",
+     "url": "https://fs-uae.net/",
+     "fr": "Émulateur Amiga libre et multiplateforme (Windows, macOS, Linux) pour lancer les démos OCS/AGA.",
+     "en": "Open-source cross-platform Amiga emulator (Windows, macOS, Linux) for OCS/AGA demos.",
+     "name_en": "FS-UAE (Amiga emulator)"
+    },
+    {
+     "name": "WinUAE (émulateur Amiga)",
+     "url": "https://www.winuae.net/",
+     "fr": "Émulateur Amiga de référence sous Windows, utilisé notamment en compétition.",
+     "en": "Reference Amiga emulator for Windows, widely used in demo competitions.",
+     "name_en": "WinUAE (Amiga emulator)"
+    },
+    {
+     "name": "Hatari (émulateur Atari ST)",
+     "url": "https://hatari.tuxfamily.org/",
+     "fr": "Émulateur libre pour Atari ST, STE, TT et Falcon, fidèle aux effets d'overscan.",
+     "en": "Open-source Atari ST, STE, TT and Falcon emulator with accurate overscan support.",
+     "name_en": "Hatari (Atari ST emulator)"
+    },
+    {
+     "name": "Fuse (émulateur ZX Spectrum)",
+     "url": "https://fuse-emulator.sourceforge.net/",
+     "fr": "Émulateur libre du Sinclair ZX Spectrum pour exécuter les démos Z80.",
+     "en": "Open-source Sinclair ZX Spectrum emulator for running Z80 demos.",
+     "name_en": "Fuse (ZX Spectrum emulator)"
     }
    ]
   },
