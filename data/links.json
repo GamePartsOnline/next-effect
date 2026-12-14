@@ -266,12 +266,6 @@
      "en": "256-colour pixel art editor born out of the demoscene, inspired by Deluxe Paint."
     },
     {
-     "name": "MilkyTracker",
-     "url": "https://milkytracker.org",
-     "fr": "Tracker audio libre et multiplateforme compatible avec le format FastTracker II (.xm).",
-     "en": "Open-source cross-platform audio tracker compatible with FastTracker II (.xm)."
-    },
-    {
      "name": "Shader Minifier",
      "url": "https://github.com/laurentlb/shader-minifier",
      "fr": "Compresseur de code GLSL et HLSL de référence pour les intros 4 Ko et 64 Ko (par Ctrl-Alt-Test).",
@@ -295,12 +289,6 @@
      "url": "https://blog.demofox.org/",
      "fr": "Blog technique sur les shaders, le rendu temps réel, la lumière et les mathématiques.",
      "en": "Technical blog on shaders, real-time rendering, lighting and mathematics."
-    },
-    {
-     "name": "64k-scene",
-     "url": "https://64k-scene.github.io/",
-     "fr": "Portail communautaire et ressources dédiées au développement d'intros 64 Ko.",
-     "en": "Community portal and resources dedicated to 64k intro development."
     }
    ]
   },
@@ -453,12 +441,6 @@
      "url": "https://github.com/hzdgopher/4klang",
      "fr": "Synthétiseur logiciel modulaire conçu pour générer la musique des intros de 4 Ko.",
      "en": "Modular softsynth built to generate music inside 4k intros."
-    },
-    {
-     "name": "OpenMPT",
-     "url": "https://openmpt.org/",
-     "fr": "Tracker audio libre et moderne pour Windows supportant MOD, XM, S3M et IT.",
-     "en": "Modern open-source audio tracker for Windows supporting MOD, XM, S3M and IT."
     }
    ]
   },

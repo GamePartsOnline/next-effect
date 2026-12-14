@@ -1,4 +1,4 @@
-"""Assemble journal.html, actualites.html, annuaire.html, categories.html, gfx.html, code.html, music.html et bibliotheque.html à partir :
+"""Assemble journal.html, actualites.html, annuaire.html, categories.html, gfx.html, code.html, music.html, bibliotheque.html, glossaire.html et newbies.html à partir :
 - de l'en-tête commun (HEAD ci-dessous),
 - du menu et du pied de page de index.html (tools/parts/nav.html, foot.html),
 - du contenu propre à chaque page (tools/pages/*.html).
@@ -91,7 +91,7 @@ PAGES = [
         "title_en": "Demoscene history, glossary and hardware | Next Effect",
         "desc": "Histoire de la démoscène des années 1980 à aujourd'hui, vocabulaire essentiel, machines emblématiques et reconnaissance au patrimoine immatériel.",
         "schema": "CollectionPage",
-        "script": "js/fx.js",
+        "script": "",
     },
     {
         "file": "newbies.html",
@@ -266,7 +266,7 @@ def main():
                            jsonld=json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "404"}),
                            title_fr="Page introuvable | Next Effect", title_en="Page not found | Next Effect",
                            desc="Page introuvable.", ver=VER)
-               + nav + body404 + foot + "</body>\n</html>\n")
+               + nav + body404 + foot.replace("{ver}", VER) + "</body>\n</html>\n")
     page404 = page404.replace('href="css/', 'href="' + SITE + 'css/').replace('src="js/', 'src="' + SITE + 'js/') \
         .replace('href="favicon', 'href="' + SITE + 'favicon')
     for f in ["index.html"] + [p["file"] for p in PAGES]:

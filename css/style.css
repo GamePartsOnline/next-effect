@@ -156,7 +156,6 @@ details.cat > div { padding: .5rem 1rem 1rem; }
 .add-source { border: 1px dashed var(--accent); background: var(--section); }
 
 .pager .btn { min-width: 44px; }
-.hero-section { position: relative; }
 
 /* Vidéos : miniature cliquable, lecteur créé au clic */
 .video-box { background: #000; }

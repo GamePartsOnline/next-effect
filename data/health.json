@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T22:53Z",
+ "checked": "2026-12-14T22:56Z",
  "errors": [],
  "warnings": [
   {
@@ -7,12 +7,6 @@
    "id": "http://www.sizecoding.org",
    "rule": "http-only",
    "detail": "Lien en HTTP non chiffré"
-  },
-  {
-   "file": "links.json",
-   "id": "https://milkytracker.org",
-   "rule": "unique-url",
-   "detail": "URL en double"
   },
   {
    "file": "links.json",
