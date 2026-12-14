@@ -47,7 +47,7 @@
         var list = $('gallery');
         list.textContent = '';
         var uFr = unitFr.split('|'), uEn = unitEn.split('|');
-        $('count').textContent = items.length + ' ' + SITE.t(items.length > 1 ? uFr[1] : uFr[0], items.length > 1 ? uEn[1] : uEn[0]);
+        $('count').textContent = items.length + ' ' + SITE.t(items.length > 1 ? uFr[1] : uFr[0], items.length !== 1 ? uEn[1] : uEn[0]);
         if (!items.length) list.appendChild(el('li', 'col-12 text-body-secondary', SITE.t(emptyFr, emptyEn)));
 
         items.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (i) {
@@ -98,7 +98,9 @@
     }
 
     function checked() {
+        if (!data || !data.checked) return;
         var d = new Date(data.checked.replace('Z', ':00Z'));
+        if (isNaN(d.getTime())) return;
         $('checked').textContent = new Intl.DateTimeFormat(SITE.lang() === 'fr' ? 'fr-FR' : 'en-GB',
             { dateStyle: 'long', timeStyle: 'short', timeZone: 'UTC' }).format(d) + ' UTC';
     }

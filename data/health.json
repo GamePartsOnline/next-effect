@@ -1,16 +1,10 @@
 {
- "checked": "2026-12-14T22:16Z",
+ "checked": "2026-12-14T22:24Z",
  "errors": [],
  "warnings": [
   {
    "file": "links.json",
    "id": "http://www.sizecoding.org",
-   "rule": "http-only",
-   "detail": "Lien en HTTP non chiffré"
-  },
-  {
-   "file": "links.json",
-   "id": "http://crinkler.net",
    "rule": "http-only",
    "detail": "Lien en HTTP non chiffré"
   },

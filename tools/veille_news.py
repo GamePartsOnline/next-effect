@@ -92,7 +92,7 @@ RSS_NEWS = {
     "TRSAC (DK)": "https://trsac.dk/feed/",
     "Birdie (SE)": "https://www.birdie.org/feed/",
     "Transmission64": "https://transmission64.com/feed/",
-    "Slengpung": "http://www.slengpung.com/news/slengpung.rss.php",
+    "Slengpung": "https://www.slengpung.com/news/slengpung.rss.php",
     "SceneSat": "https://scenesat.com/rss/archive",
 }
 
@@ -239,24 +239,27 @@ FILTERED = {"AssemblyTV"}
 
 def youtube_videos():
     for channel, cid in YT_CHANNELS.items():
-        root = ET.fromstring(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
-        entries = root.findall(ATOM + "entry")
-        if channel in FILTERED:
-            entries = [e for e in entries if SCENE_WORDS.search(e.findtext(ATOM + "title") or "")]
-        for e in entries[:8]:
-            vid = e.findtext(YT + "videoId") or ""
-            if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
-                continue
-            yield {
-                "url": f"https://www.youtube.com/watch?v={vid}",
-                "title": clean_str(e.findtext(ATOM + "title")),
-                "date": dt.datetime.fromisoformat(e.findtext(ATOM + "published")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-                "summary": "",
-                "source": "YouTube, " + channel,
-                "kind": "video",
-                "video": vid,
-                "channel": channel,
-            }
+        try:
+            root = ET.fromstring(fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
+            entries = root.findall(ATOM + "entry")
+            if channel in FILTERED:
+                entries = [e for e in entries if SCENE_WORDS.search(e.findtext(ATOM + "title") or "")]
+            for e in entries[:8]:
+                vid = e.findtext(YT + "videoId") or ""
+                if not re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+                    continue
+                yield {
+                    "url": f"https://www.youtube.com/watch?v={vid}",
+                    "title": clean_str(e.findtext(ATOM + "title")),
+                    "date": dt.datetime.fromisoformat(e.findtext(ATOM + "published")).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                    "summary": "",
+                    "source": "YouTube, " + channel,
+                    "kind": "video",
+                    "video": vid,
+                    "channel": channel,
+                }
+        except Exception:
+            pass
         time.sleep(1)
 
 

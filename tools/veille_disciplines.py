@@ -57,6 +57,11 @@ def prod_to_item(p):
     party = party_obj.get("name") or ""
     year = str(p.get("party_year") or (placings[0].get("year") if placings else "") or (p.get("releaseDate") or "")[:4] or "")
     shot = p.get("screenshot") or ""
+    valid_shot = shot if SHOT.match(shot) else ""
+    if valid_shot:
+        credit = f"Image : {groups}, via pouet.net" if groups else "Image : auteur non précisé, via pouet.net"
+    else:
+        credit = "Source : pouet.net"
     return {
         "url": f"https://www.pouet.net/prod.php?which={pid}",
         "name": clean_str(p.get("name")),
@@ -65,9 +70,9 @@ def prod_to_item(p):
         "year": year,
         "type": ", ".join(clean_str(t) for t in types),
         "date": (p.get("releaseDate") or p.get("addedDate") or "")[:10],
-        "screenshot": shot if SHOT.match(shot) else "",
+        "screenshot": valid_shot,
         "source": "pouet.net",
-        "credit": (f"Image : {groups}, via pouet.net" if groups else "Image : pouet.net"),
+        "credit": credit,
     }
 
 

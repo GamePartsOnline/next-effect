@@ -143,6 +143,12 @@
      "url": "https://gury.atari8.info",
      "fr": "Portail et archive dédiés à l'Atari 8 bits.",
      "en": "Portal and archive dedicated to Atari 8-bit systems."
+    },
+    {
+     "name": "Scene World",
+     "url": "https://sceneworld.org",
+     "fr": "Diskmag Commodore 64 actif et podcast d'entretiens avec des figures de la scène.",
+     "en": "Active Commodore 64 diskmag and podcast featuring scene interviews."
     }
    ]
   },
@@ -219,7 +225,7 @@
     },
     {
      "name": "Crinkler",
-     "url": "http://crinkler.net",
+     "url": "https://crinkler.net",
      "fr": "Compresseur et éditeur de liens de référence pour les intros Windows de 1 Ko, 4 Ko et 64 Ko.",
      "en": "Reference compressor and linker for Windows 1k, 4k and 64k intros."
     },
@@ -350,6 +356,24 @@
      "cc": "PL",
      "fr": "Pologne : portail historique de musique tracker.",
      "en": "Poland: long-running tracker music portal."
+    },
+    {
+     "name": "ASMA (Atari SAP Music Archive)",
+     "url": "https://asma.atari.org",
+     "fr": "Archive musicale de référence pour Atari 8 bits (format SAP).",
+     "en": "Reference music archive for Atari 8-bit computers (SAP format)."
+    },
+    {
+     "name": "Furnace Tracker",
+     "url": "https://tildearrow.org/furnace/",
+     "fr": "Tracker chiptune libre et multi-systèmes utilisé sur la scène actuelle.",
+     "en": "Open-source multi-system chiptune tracker widely used in the current scene."
+    },
+    {
+     "name": "Arkos Tracker",
+     "url": "https://www.julien-nevo.com/arkostracker/",
+     "fr": "Tracker de référence pour Amstrad CPC, MSX et Atari ST, créé par Targhan.",
+     "en": "Reference tracker for Amstrad CPC, MSX and Atari ST, created by Targhan."
     }
    ]
   },
@@ -535,6 +559,13 @@
      "url": "https://transmission64.com",
      "fr": "En ligne : demoparty dédiée au Commodore 64.",
      "en": "Online: demoparty dedicated to the Commodore 64."
+    },
+    {
+     "name": "Nordlicht",
+     "url": "https://nordlicht.demoparty.info",
+     "cc": "DE",
+     "fr": "Allemagne : demoparty multi-plateforme en plein air près de Brême.",
+     "en": "Germany: open-air multi-platform demoparty near Bremen."
     }
    ]
   },
@@ -643,6 +674,13 @@
      "cc": "FR",
      "fr": "Rassemblement et demoparty multi-plateforme en Ardèche (France).",
      "en": "Multi-platform gathering and demoparty in Ardèche, France."
+    },
+    {
+     "name": "AmigaImpact",
+     "url": "https://www.amigaimpact.org",
+     "cc": "FR",
+     "fr": "Portail communautaire francophone dédié à l'Amiga et à ses productions.",
+     "en": "French-speaking community portal dedicated to the Amiga and its releases."
     }
    ]
   },

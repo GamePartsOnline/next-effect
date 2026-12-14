@@ -1,4 +1,4 @@
-"""Assemble journal.html, actualites.html et annuaire.html à partir :
+"""Assemble journal.html, actualites.html, annuaire.html, categories.html, gfx.html, code.html, music.html et bibliotheque.html à partir :
 - de l'en-tête commun (HEAD ci-dessous),
 - du menu et du pied de page de index.html (tools/parts/nav.html, foot.html),
 - du contenu propre à chaque page (tools/pages/*.html).
