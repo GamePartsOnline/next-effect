@@ -1244,6 +1244,45 @@
     "cc": "FR",
     "year": 2025
    }
+  },
+  {
+   "type": "video",
+   "source": "Vakondok / Moleman",
+   "author": "Szilárd Matusik",
+   "title": "Moleman 2 - Demoscene: The Art of the Algorithms",
+   "t_fr": "Moleman 2 : le documentaire sur l'art des algorithmes",
+   "date": "2012",
+   "lang": "en",
+   "url": "https://www.youtube.com/watch?v=iRkZcTg1JWU",
+   "paid": false,
+   "fr": "Documentaire de référence sur l'histoire de la démoscène, ses codeurs, graphistes, musiciens et demoparties.",
+   "en": "Landmark documentary on the history of the demoscene, its coders, graphic artists, musicians and demoparties."
+  },
+  {
+   "type": "paper",
+   "source": "Christian Bauer",
+   "author": "Christian Bauer",
+   "title": "The MOS 6567/6569 Video Interface Controller (VIC-II)",
+   "t_fr": "Spécification matérielle de la puce graphique VIC-II (Commodore 64)",
+   "date": "1996",
+   "lang": "en",
+   "url": "http://www.cebix.net/VIC-Article.txt",
+   "paid": false,
+   "fr": "Document technique de référence expliquant le fonctionnement interne du VIC-II, les badlines et l'ouverture des bordures sur C64.",
+   "en": "Reference technical document explaining the internal workings of the C64 VIC-II chip, badlines and border opening."
+  },
+  {
+   "type": "paper",
+   "source": "SizeCoding Wiki",
+   "author": "HellMood (DESiRE)",
+   "title": "Memories (256-byte intro breakdown)",
+   "t_fr": "Analyse technique de Memories (intro de 256 octets)",
+   "date": "2020",
+   "lang": "en",
+   "url": "http://www.sizecoding.org/wiki/Memories",
+   "paid": false,
+   "fr": "Décorticage ligne par ligne d'une intro PC de 256 octets combinant huit effets visuels et de la musique.",
+   "en": "Line-by-line breakdown of a 256-byte PC intro combining eight visual effects and music."
   }
  ]
 }
