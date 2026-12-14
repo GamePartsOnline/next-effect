@@ -100,17 +100,31 @@ def collect_pouet():
             pass
         time.sleep(0.5)
 
-    # Recherche ciblee pour garantir des sorties musicales si le front-page en a peu
+    # Recherche ciblee pour garantir des sorties musicales avec captures
+    music_ids = []
     for q in ("music", "soundtrack", "chiptune", "sid"):
         try:
             data = json.loads(fetch(f"https://api.pouet.net/v1/search/prod/?q={q}"))
             res = data.get("results") or {}
             prods = res.values() if isinstance(res, dict) else res
-            for p in list(prods)[:100]:
-                handle_prod(p)
+            for p in list(prods)[:40]:
+                _, is_m = classify(p.get("types"))
+                if is_m and p.get("id"):
+                    music_ids.append(str(p["id"]))
         except Exception:
             pass
-        time.sleep(0.5)
+        time.sleep(0.3)
+
+    for pid in list(dict.fromkeys(music_ids))[:25]:
+        if pid in seen_ids:
+            continue
+        try:
+            d = json.loads(fetch(f"https://api.pouet.net/v1/prod/?id={pid}"))
+            if d.get("prod"):
+                handle_prod(d["prod"])
+        except Exception:
+            pass
+        time.sleep(0.2)
 
     if NEWS.exists():
         try:
@@ -146,7 +160,7 @@ def merge_and_save(out_path, fresh_items):
         u = it.get("url")
         if u and it.get("name"):
             by_url[u] = it
-    merged = sorted(by_url.values(), key=lambda i: i.get("date") or "", reverse=True)[:MAX_ITEMS]
+    merged = sorted(by_url.values(), key=lambda i: (bool(i.get("screenshot")), i.get("date") or ""), reverse=True)[:MAX_ITEMS]
     out_path.write_text(
         json.dumps(
             {

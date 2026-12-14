@@ -81,6 +81,31 @@ def pouet_gfx():
             pass
         time.sleep(0.5)
 
+    found_ids = []
+    for q in ("graphics", "pixel", "ansi", "ascii", "4k"):
+        try:
+            data = json.loads(fetch(f"https://api.pouet.net/v1/search/prod/?q={q}"))
+            res = data.get("results") or {}
+            prods = res.values() if isinstance(res, dict) else res
+            for p in list(prods)[:40]:
+                if p.get("id") and is_gfx(p.get("types")):
+                    found_ids.append(str(p["id"]))
+        except Exception:
+            pass
+        time.sleep(0.3)
+
+    for pid in dict.fromkeys(found_ids):
+        if len(found_ids) and pid == "":
+            continue
+        try:
+            p = json.loads(fetch(f"https://api.pouet.net/v1/prod/?id={pid}")).get("prod", {})
+            item = prod_to_item(p)
+            if item and item.get("screenshot"):
+                yield item
+        except Exception:
+            pass
+        time.sleep(0.2)
+
     if NEWS.exists():
         ndata = json.loads(NEWS.read_text(encoding="utf-8"))
         for it in ndata.get("items", []):
@@ -174,6 +199,8 @@ def csdb_gfx():
         desc = clean_str(it.findtext("description"))
         if not (title and link.startswith("https://csdb.dk/")):
             continue
+        if "[2sid]" in title.lower() or "[sid]" in title.lower():
+            continue
         if not any(k in (title + " " + desc).lower() for k in ("gfx", "graphics", "petscii", "hires", "multicolor", "koala", "fli")):
             continue
         date = ""
@@ -202,7 +229,7 @@ def main():
     for src in (pouet_gfx, sixteen_colors, zxart_gfx, csdb_gfx):
         for item in src():
             old[item["url"]] = item
-    items = sorted(old.values(), key=lambda i: (i.get("date", ""), i.get("name", "")), reverse=True)[:MAX_ITEMS]
+    items = sorted(old.values(), key=lambda i: (bool(i.get("screenshot")), i.get("date", ""), i.get("name", "")), reverse=True)[:MAX_ITEMS]
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({
         "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
