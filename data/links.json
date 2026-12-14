@@ -161,6 +161,12 @@
      "url": "https://curio.scene.org/",
      "fr": "Sélections éditoriales et curiosités issues des archives de scene.org.",
      "en": "Curated selections and curiosities from the scene.org archive."
+    },
+    {
+     "name": "MSX Resource Center",
+     "url": "https://www.msx.org/",
+     "fr": "Portail communautaire et archive de référence pour la scène MSX.",
+     "en": "Community portal and reference archive for the MSX scene."
     }
    ]
   },
@@ -289,6 +295,12 @@
      "url": "https://blog.demofox.org/",
      "fr": "Blog technique sur les shaders, le rendu temps réel, la lumière et les mathématiques.",
      "en": "Technical blog on shaders, real-time rendering, lighting and mathematics."
+    },
+    {
+     "name": "GNU Rocket",
+     "url": "https://github.com/rocket/rocket",
+     "fr": "Outil de synchronisation temporelle entre code et musique utilisé dans les démos.",
+     "en": "Time-sync tracker tool for syncing demo visuals with music."
     }
    ]
   },
@@ -633,6 +645,13 @@
      "cc": "DE",
      "fr": "Allemagne : demoparty multi-plateforme en plein air près de Brême.",
      "en": "Germany: open-air multi-platform demoparty near Bremen."
+    },
+    {
+     "name": "X (C64 Demoparty)",
+     "url": "https://xparty.net",
+     "cc": "NL",
+     "fr": "Pays-Bas : grande demoparty bisannuelle dédiée au Commodore 64.",
+     "en": "Netherlands: major biennial Commodore 64 demoparty."
     }
    ]
   },
@@ -755,6 +774,13 @@
      "cc": "FR",
      "fr": "Portail communautaire francophone dédié à l'Amiga et à ses productions.",
      "en": "French-speaking community portal dedicated to the Amiga and its releases."
+    },
+    {
+     "name": "Brutal Deluxe",
+     "url": "https://www.brutaldeluxe.fr/",
+     "cc": "FR",
+     "fr": "Groupe français historique et très actif sur Apple II et Apple IIgs.",
+     "en": "Long-running French demogroup active on Apple II and Apple IIgs."
     }
    ]
   },
@@ -874,6 +900,13 @@
      "cc": "FI",
      "fr": "Finlande : association organisatrice de compétitions et d'événements démoscène.",
      "en": "Finland: association organising demoscene competitions and events."
+    },
+    {
+     "name": "Kronika Polskiej Demosceny",
+     "url": "https://kskpd.pl",
+     "cc": "PL",
+     "fr": "Pologne : chronique et comité porteur de la reconnaissance patrimoniale de la démoscène polonaise.",
+     "en": "Poland: chronicle and committee supporting Poland's demoscene heritage recognition."
     }
    ]
   },
