@@ -87,9 +87,9 @@ PAGES = [
     },
     {
         "file": "glossaire.html",
-        "title_fr": "Glossaire de la démoscène, machines et patrimoine | Next Effect",
-        "title_en": "Demoscene glossary, hardware and heritage | Next Effect",
-        "desc": "Vocabulaire essentiel de la démoscène, machines emblématiques (C64, Amiga, Atari, PC) et reconnaissance au patrimoine culturel immatériel.",
+        "title_fr": "Histoire de la démoscène, glossaire et machines | Next Effect",
+        "title_en": "Demoscene history, glossary and hardware | Next Effect",
+        "desc": "Histoire de la démoscène des années 1980 à aujourd'hui, vocabulaire essentiel, machines emblématiques et reconnaissance au patrimoine immatériel.",
         "schema": "CollectionPage",
         "script": "js/fx.js",
     },
