@@ -1045,6 +1045,71 @@
    "paid": false,
    "fr": "Émission audio dédiée à l'histoire, aux créateurs et à la culture de la démoscène.",
    "en": "Audio show dedicated to the history, creators and culture of the demoscene."
+  },
+  {
+   "type": "video",
+   "source": "media.ccc.de (37C3)",
+   "author": "",
+   "title": "Demoscene now and then",
+   "t_fr": "La démoscène d'hier à aujourd'hui (37C3)",
+   "date": "2023-12-28",
+   "lang": "en",
+   "url": "https://media.ccc.de/v/37c3-11846-demoscene_now_and_then",
+   "paid": false,
+   "fr": "Conférence au 37e Chaos Communication Congress retraçant l'évolution de la démoscène des origines à nos jours.",
+   "en": "Talk at the 37th Chaos Communication Congress tracing the evolution of the demoscene from its origins to today."
+  },
+  {
+   "type": "video",
+   "source": "media.ccc.de (EMF 2022)",
+   "author": "",
+   "title": "Introduction to the Demoscene",
+   "t_fr": "Introduction à la démoscène (Electromagnetic Field)",
+   "date": "2024-01-06",
+   "lang": "en",
+   "url": "https://media.ccc.de/v/emf2022-227-introduction-to-the-demoscene",
+   "paid": false,
+   "fr": "Présentation complète de la culture démoscène, de ses formats et de ses contraintes techniques.",
+   "en": "Accessible talk introducing demoscene culture, its formats and technical constraints."
+  },
+  {
+   "type": "video",
+   "source": "media.ccc.de (CCCamp 2023)",
+   "author": "",
+   "title": "A spontaneous introduction to the demoscene",
+   "t_fr": "Introduction spontanée à la démoscène (CCCamp 2023)",
+   "date": "2023-10-01",
+   "lang": "en",
+   "url": "https://media.ccc.de/v/camp2023-57783-a_spontaneous_introduction_to_the_demoscene",
+   "paid": false,
+   "fr": "Session filmée au Chaos Communication Camp 2023 présentant l'esprit des demoparties et des productions temps réel.",
+   "en": "Recorded session at Chaos Communication Camp 2023 presenting demoparty culture and real-time productions."
+  },
+  {
+   "type": "video",
+   "source": "media.ccc.de (GPN24)",
+   "author": "",
+   "title": "Demoszene Nachlese (GPN24)",
+   "t_fr": "Rétrospective démoscène à la GPN24",
+   "date": "2026-06-07",
+   "lang": "de",
+   "url": "https://media.ccc.de/v/gpn24-406-demoszene-nachlese",
+   "paid": false,
+   "fr": "Séminaire rétrospectif de la Gulaschprogrammiernacht présentant et commentant les sorties marquantes de l'année.",
+   "en": "GPN24 review seminar showcasing and commenting on standout demoscene releases of the year."
+  },
+  {
+   "type": "video",
+   "source": "media.ccc.de",
+   "author": "",
+   "title": "Die Demoszene - Programmieren als Weltkulturerbe",
+   "t_fr": "La démoscène, programmer comme patrimoine culturel",
+   "date": "2022-03-07",
+   "lang": "de",
+   "url": "https://media.ccc.de/v/dgwk2022-4139-die-demoszene-programmiere",
+   "paid": false,
+   "fr": "Conférence sur la reconnaissance de la démoscène comme patrimoine culturel immatériel.",
+   "en": "Talk on the recognition of the demoscene as intangible cultural heritage."
   }
  ]
 }

@@ -159,7 +159,7 @@ def render_links():
     entries.sort(key=lambda e: sort_key(e[1]["name"]))
     icons = {"archives": "fa-box-archive", "learn": "fa-graduation-cap", "music": "fa-music",
              "parties": "fa-users", "france": "fa-location-dot", "world": "fa-earth-europe",
-             "groups": "fa-people-group", "sources": "fa-book-open"}
+             "groups": "fa-people-group", "scenenet": "fa-terminal", "sources": "fa-book-open"}
     out = ['    <div id="cat-tiles" class="row g-2 mb-4" role="group" aria-label="Rubriques">']
     for cat in data["categories"]:
         cid = cat["id"]
@@ -219,7 +219,7 @@ def main():
         if "{{LINKS}}" in body:
             links, fr_date, en_date = render_links()
             body = body.replace("{{LINKS}}", links).replace("{{CHECKED_FR}}", fr_date).replace("{{CHECKED_EN}}", en_date)
-        scripts = foot
+        scripts = foot.replace("{ver}", VER)
         for extra in p.get("extra_scripts", []):
             scripts += f'<script src="{extra}?v={VER}" defer></script>\n'
         if p["script"]:
