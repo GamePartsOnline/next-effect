@@ -257,7 +257,7 @@ def main():
     page404 = (HEAD.format(url=SITE + "404.html", og_img=OG_IMG,
                            jsonld=json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": "404"}),
                            title_fr="Page introuvable | Next Effect", title_en="Page not found | Next Effect",
-                           desc="Page introuvable.")
+                           desc="Page introuvable.", ver=VER)
                + nav + body404 + foot + "</body>\n</html>\n")
     page404 = page404.replace('href="css/', 'href="' + SITE + 'css/').replace('src="js/', 'src="' + SITE + 'js/') \
         .replace('href="favicon', 'href="' + SITE + 'favicon')
