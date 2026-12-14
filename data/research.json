@@ -1,0 +1,138 @@
+{
+ "checked": "2026-12-14T22:59Z",
+ "explored_count": 10,
+ "explored": [
+  {
+   "name": "Gargaj",
+   "url": "https://gargaj.umlaut.hu"
+  },
+  {
+   "name": "Resistance",
+   "url": "https://www.resistance.no"
+  },
+  {
+   "name": "AMP",
+   "url": "https://amp.dascene.net"
+  },
+  {
+   "name": "16colo.rs",
+   "url": "https://16colo.rs"
+  },
+  {
+   "name": "Bytebeat (Demozoo)",
+   "url": "https://bytebeat.demozoo.org"
+  },
+  {
+   "name": "MSX Resource Center",
+   "url": "https://www.msx.org/"
+  },
+  {
+   "name": "Schism Tracker",
+   "url": "https://schismtracker.org"
+  },
+  {
+   "name": "C64.COM",
+   "url": "https://www.c64.com"
+  },
+  {
+   "name": "Ministère de la Culture : reportage",
+   "url": "https://www.culture.gouv.fr/thematiques/patrimoine-culturel-immateriel/vivre-le-patrimoine-culturel-immateriel/reportages/la-demoscene-une-culture-libre-a-la-croisee-des-arts-et-de-la-technique"
+  },
+  {
+   "name": "Evoke",
+   "url": "https://www.evoke.eu"
+  }
+ ],
+ "new_feeds": [
+  {
+   "source": "16colo.rs",
+   "feed_url": "https://16colo.rs/rss/releases"
+  },
+  {
+   "source": "16colo.rs",
+   "feed_url": "https://16colo.rs/rss/uploads"
+  },
+  {
+   "source": "MSX Resource Center",
+   "feed_url": "https://www.msx.org/rss.xml"
+  }
+ ],
+ "candidate_sites": [
+  {
+   "found_on": "Gargaj",
+   "url": "https://gargaj.tumblr.com/",
+   "title": "Gargaj Make Hax"
+  },
+  {
+   "found_on": "16colo.rs",
+   "url": "https://forum.16colo.rs/",
+   "title": "16colo.rs - Sixteen Colors is an online ANSI and ASCII Art Gallery collecting all of the art packs released since the ea"
+  },
+  {
+   "found_on": "16colo.rs",
+   "url": "http://thenewordermag.com/tno/the-art-of-warez",
+   "title": "The Art of Warez — THE NEW ORDER /"
+  },
+  {
+   "found_on": "16colo.rs",
+   "url": "https://www.ansilove.org/",
+   "title": "Ansilove - ANSi to PNG converter"
+  },
+  {
+   "found_on": "16colo.rs",
+   "url": "https://picoe.ca/products/pablodraw/",
+   "title": "PabloDraw | Picoe Software Solutions"
+  },
+  {
+   "found_on": "16colo.rs",
+   "url": "https://blocktronics.github.io/moebius/",
+   "title": "Moebius ANSI Art Editor"
+  },
+  {
+   "found_on": "MSX Resource Center",
+   "url": "https://msxitalia.org/en/monkey-island-sbarca-su-msxi-segreti-delle-conversioni-di-maggoo/",
+   "title": "MONKEY ISLAND SBARCA SU MSX: I SEGRETI DELLE CONVERSIONI DI MAGGOO | Associazione MSX Italia"
+  },
+  {
+   "found_on": "MSX Resource Center",
+   "url": "https://www.timeextension.com/features/interview-konami-legend-miki-higashino-on-choosing-family-over-music-and-why-its-finally-time-to-make-a-comeback",
+   "title": "Konami Legend Miki Higashino on Choosing Family over Music & Why It's Finally Time to Make a Comeback | Time Extension"
+  },
+  {
+   "found_on": "MSX Resource Center",
+   "url": "https://www.msxdev.org/2026/11/29/msxdev26-sponsoring-prince-of-persia/",
+   "title": "MSXdev26 sponsoring – Prince Of Persia – MSXdev"
+  },
+  {
+   "found_on": "MSX Resource Center",
+   "url": "https://www.retromagazine.net/retromagazine-world-54-eng-aug-2026/",
+   "title": "RetroMagazine World #54 - Eng - Aug 2026 - Retromagazine World"
+  },
+  {
+   "found_on": "Schism Tracker",
+   "url": "https://www.libsdl.org/",
+   "title": "Simple DirectMedia Layer - Homepage"
+  },
+  {
+   "found_on": "Schism Tracker",
+   "url": "http://www.wiibrew.org/wiki/Schism_Tracker",
+   "title": "Schism Tracker - WiiBrew"
+  },
+  {
+   "found_on": "Schism Tracker",
+   "url": "https://libera.chat",
+   "title": "Libera Chat | A next-generation IRC network for FOSS projects collaboration!"
+  },
+  {
+   "found_on": "Ministère de la Culture : reportage",
+   "url": "https://infolettres.duministeredelaculture.fr/preferences/",
+   "title": "Centre d'abonnement aux infolettres"
+  },
+  {
+   "found_on": "Evoke",
+   "url": "https://abraum.social/@evoke",
+   "title": "evoke demoparty ☮️ (@evoke@abraum.social) - abraumstodon"
+  }
+ ],
+ "new_seminars": []
+}
