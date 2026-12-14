@@ -246,6 +246,24 @@
      "url": "https://www.notch.one",
      "fr": "Outil de création graphique temps réel issu de la démoscène.",
      "en": "Real-time graphics authoring tool born out of the demoscene."
+    },
+    {
+     "name": "Bonzomatic",
+     "url": "https://github.com/Gargaj/Bonzomatic",
+     "fr": "Éditeur de shaders en direct utilisé lors des épreuves de Shader Showdown en demoparty.",
+     "en": "Live shader coding tool used in Shader Showdown battles at demoparties."
+    },
+    {
+     "name": "GrafX2",
+     "url": "http://pulkomandy.tk/projects/GrafX2",
+     "fr": "Éditeur de pixel art en 256 couleurs issu de la démoscène, inspiré de Deluxe Paint.",
+     "en": "256-colour pixel art editor born out of the demoscene, inspired by Deluxe Paint."
+    },
+    {
+     "name": "MilkyTracker",
+     "url": "https://milkytracker.org",
+     "fr": "Tracker audio libre et multiplateforme compatible avec le format FastTracker II (.xm).",
+     "en": "Open-source cross-platform audio tracker compatible with FastTracker II (.xm)."
     }
    ]
   },

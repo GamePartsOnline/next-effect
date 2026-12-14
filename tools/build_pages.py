@@ -84,6 +84,14 @@ PAGES = [
         "schema": "CollectionPage",
         "script": "js/bibliotheque.js",
     },
+    {
+        "file": "glossaire.html",
+        "title_fr": "Glossaire de la démoscène, machines et patrimoine | Next Effect",
+        "title_en": "Demoscene glossary, hardware and heritage | Next Effect",
+        "desc": "Vocabulaire essentiel de la démoscène, machines emblématiques (C64, Amiga, Atari, PC) et reconnaissance au patrimoine culturel immatériel.",
+        "schema": "CollectionPage",
+        "script": "js/fx.js",
+    },
 ]
 
 HEAD = """<!DOCTYPE html>
