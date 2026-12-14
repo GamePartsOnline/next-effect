@@ -30,6 +30,7 @@ IGNORE_HOSTS = {
     "linkedin.com", "youtube.com", "youtu.be", "discord.gg", "discord.com",
     "twitch.tv", "github.com", "bsky.app", "mastodon.social", "fonts.googleapis.com",
     "wordpress.org", "w3.org", "creativecommons.org", "en.wikipedia.org",
+    "gmpg.org", "statcounter.com", "activatejavascript.org", "feeds.feedburner.com",
 }
 TECH_BLOGS = {
     "Ctrl-Alt-Test": "https://www.ctrl-alt-test.fr/feed/",
@@ -188,8 +189,10 @@ def main():
                 seen_feeds.add(f_url)
                 found_feeds.append({"source": name, "feed_url": f_url})
 
-        for raw_u in re.findall(r"href=[\"'](https?://[^\"'#\s]+)[\"']", body, re.I):
+        for raw_u in re.findall(r"<a[^>]+href=[\"'](https?://[^\"'#\s]+)[\"']", body, re.I):
             u = html.unescape(raw_u.strip())
+            if re.search(r"\.(css|js|ico|png|jpe?g|gif|svg|xml|rss)(\?|$)", u, re.I):
+                continue
             h = urlparse(u).netloc.lower().lstrip("www.")
             if not h or h == base_host or h in known_hosts or h in IGNORE_HOSTS or h in seen_candidates:
                 continue

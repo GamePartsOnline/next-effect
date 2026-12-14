@@ -94,6 +94,7 @@ RSS_NEWS = {
     "Transmission64": "https://transmission64.com/feed/",
     "Slengpung": "https://www.slengpung.com/news/slengpung.rss.php",
     "SceneSat": "https://scenesat.com/rss/archive",
+    "scene.org Curio": "https://curio.scene.org/rss/",
 }
 
 RSS_FILTERED = {

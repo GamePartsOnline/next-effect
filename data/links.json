@@ -301,6 +301,13 @@
      "url": "https://github.com/rocket/rocket",
      "fr": "Outil de synchronisation temporelle entre code et musique utilisé dans les démos.",
      "en": "Time-sync tracker tool for syncing demo visuals with music."
+    },
+    {
+     "name": "VICE (émulateur Commodore)",
+     "url": "https://vice-emu.sourceforge.io",
+     "fr": "Émulateur libre de référence pour exécuter les démos Commodore 64, 128 et VIC-20.",
+     "en": "Open-source reference emulator for running Commodore 64, 128 and VIC-20 demos.",
+     "name_en": "VICE (Commodore emulator)"
     }
    ]
   },
