@@ -1110,6 +1110,71 @@
    "paid": false,
    "fr": "Conférence sur la reconnaissance de la démoscène comme patrimoine culturel immatériel.",
    "en": "Talk on the recognition of the demoscene as intangible cultural heritage."
+  },
+  {
+   "type": "paper",
+   "source": "Ctrl-Alt-Test",
+   "author": "Laurent Le Brun (LLB / Ctrl-Alt-Test)",
+   "title": "15 Years of Shader Minification",
+   "t_fr": "15 ans de minification de shaders",
+   "date": "2025-05-09",
+   "lang": "en",
+   "url": "https://www.ctrl-alt-test.fr/2025/15-years-of-shader-minification/",
+   "paid": false,
+   "fr": "Rétrospective technique sur Shader Minifier et la compression de code GLSL pour les intros 4 Ko et 64 Ko.",
+   "en": "Technical retrospective on Shader Minifier and GLSL code compression for 4k and 64k intros."
+  },
+  {
+   "type": "paper",
+   "source": "Ctrl-Alt-Test",
+   "author": "Ctrl-Alt-Test",
+   "title": "How we made an animated movie in 8kB",
+   "t_fr": "Comment nous avons réalisé un film d'animation en 8 Ko",
+   "date": "2024-01-23",
+   "lang": "en",
+   "url": "https://www.ctrl-alt-test.fr/2024/how-we-made-an-animated-movie-in-8kb/",
+   "paid": false,
+   "fr": "Making-of détaillé d'une production animée complète tenant dans 8 kilo-octets.",
+   "en": "Detailed making-of of a complete animated production fitting into 8 kilobytes."
+  },
+  {
+   "type": "paper",
+   "source": "Ctrl-Alt-Test",
+   "author": "Ctrl-Alt-Test",
+   "title": "Procedural 3D mesh generation in a 64kB intro",
+   "t_fr": "Génération procédurale de maillages 3D dans une intro 64 Ko",
+   "date": "2023-03-21",
+   "lang": "en",
+   "url": "https://www.ctrl-alt-test.fr/2023/procedural-3d-mesh-generation-in-a-64kb-intro/",
+   "paid": false,
+   "fr": "Explication des techniques de modélisation 3D procédurale utilisées dans les intros 64 Ko.",
+   "en": "Explanation of procedural 3D modelling techniques used in 64k intros."
+  },
+  {
+   "type": "paper",
+   "source": "Ctrl-Alt-Test",
+   "author": "Ctrl-Alt-Test",
+   "title": "Texturing in a 64kB intro",
+   "t_fr": "Le texturing procédural dans une intro 64 Ko",
+   "date": "2018-06-15",
+   "lang": "en",
+   "url": "https://www.ctrl-alt-test.fr/2018/texturing-in-a-64kb-intro/",
+   "paid": false,
+   "fr": "Comment générer des textures complexes sans image stockée grâce aux graphes procéduraux.",
+   "en": "How to generate complex textures with zero stored images using procedural graphs."
+  },
+  {
+   "type": "paper",
+   "source": "Ctrl-Alt-Test",
+   "author": "Ctrl-Alt-Test",
+   "title": "A dive into the making of Immersion",
+   "t_fr": "Plongée dans la création d'Immersion (64 Ko)",
+   "date": "2018-03-18",
+   "lang": "en",
+   "url": "https://www.ctrl-alt-test.fr/2018/a-dive-into-the-making-of-immersion/",
+   "paid": false,
+   "fr": "Lumière, rendu volumétrique, raymarching et architecture d'une intro 64 Ko gagnante à Revision.",
+   "en": "Lighting, volumetric rendering, raymarching and architecture of a Revision-winning 64k intro."
   }
  ]
 }
