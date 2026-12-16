@@ -1,7 +1,62 @@
 {
- "checked": "2026-12-16T01:25Z",
+ "checked": "2026-12-16T16:10Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.pouet.net/prod.php?which=107578",
+   "title": "KAY PIRINHA – XMAS & NEW YEAR DEMO (DEADDISK)",
+   "date": "2026-12-16T15:27Z",
+   "summary": "demo / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "KAY PIRINHA – XMAS & NEW YEAR DEMO",
+   "group": "DEADDISK",
+   "type": "demo",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107578.png",
+   "video": "2I3EeaszeJU",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://instanssi.org/2027#210",
+   "title": "Instanssi 2027 / Hae vapaaehtoiseksi!",
+   "date": "2026-12-16T14:15Z",
+   "summary": "Kuten sivujen yläpalkki osaa sen jo kertoa, Digitaalisen tekemisen festivaali Instanssi tulee taas 4.3.-7.3.2027 ! Paikkana on jo viimevuodelta tuttu Jyväskylän Normaalikoulun yläaste ja lukio ....",
+   "source": "Instanssi (FI)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00116-EN.html",
+   "title": "Tennis against the machines, through a wall of bricks: Deuce ex machina",
+   "date": "2026-12-16T11:13Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00115-EN.html",
+   "title": "AmigaOS 4 for PiStorm Amigas: AmiPi603",
+   "date": "2026-12-16T11:13Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00114-EN.html",
+   "title": "Wireless host stack for AmigaOS 3.2: Harald 0.1",
+   "date": "2026-12-16T11:12Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00113-EN.html",
+   "title": "AmiHID: Bluetooth LE and USB mice, trackballs and gamepads on the Amiga",
+   "date": "2026-12-16T11:12Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
   {
    "url": "https://www.ppa.pl/aktualnosci/lumiamp-0-6.html",
    "title": "LumiAMP 0.6 | PPA.pl",
@@ -27,6 +82,14 @@
    "kind": "video",
    "video": "nc2W2GJXAv0",
    "channel": "psenough"
+  },
+  {
+   "url": "https://news.scene.org/news/843/versus-torch-is-lit-and-it-s-being-passed-on",
+   "title": "Versus torch is lit and it’s being passed on",
+   "date": "2026-12-15T15:19Z",
+   "summary": "by Browallia^Nukleus and Puni^Void “By keeping what has been working and people have enjoyed, we can continue...",
+   "source": "news.scene.org",
+   "kind": "news"
   },
   {
    "url": "https://www.ppa.pl/aktualnosci/nie-zyje-hal-barwood.html",
@@ -81,6 +144,14 @@
    "date": "2026-12-15T11:49Z",
    "summary": "",
    "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/842/major-sdl-1-2-atari-update",
+   "title": "Major SDL 1.2 Atari Update",
+   "date": "2026-12-15T07:50Z",
+   "summary": "This has been on my backlog for a while but every time I tried to make the announcement, I found some bugs to fix. :) As you are probably aware, SDL 1.2.15 was released in...",
+   "source": "news.scene.org",
    "kind": "news"
   },
   {
@@ -455,6 +526,14 @@
    "kind": "video",
    "video": "FrCNoadktJM",
    "channel": "psenough"
+  },
+  {
+   "url": "https://news.scene.org/news/838/cecconoid-released-for-atari-ste",
+   "title": "Cecconoid released for Atari STe",
+   "date": "2026-12-12T13:48Z",
+   "summary": "Cecconoid was released on the PC back in 2019 and later ported to the Amiga by h0ffman. Some days ago it was released for the Atari STe, porting done by Junosix (of...",
+   "source": "news.scene.org",
+   "kind": "news"
   },
   {
    "url": "https://www.indieretronews.com/2026/12/dig-dug-namcos-1982-classic-comes-to.html",
@@ -1865,70 +1944,6 @@
    "date": "2024-03-10T00:00Z",
    "summary": "",
    "source": "Cookie Collective (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ctrl-alt-test.fr/2024/how-we-made-an-animated-movie-in-8kb/",
-   "title": "How we made an animated movie in 8kB",
-   "date": "2024-01-23T21:32Z",
-   "summary": "In November 2022, we set ourselves a challenge: make a real-time animation that looks like a standard short animated movie, with the constraint that it should fit in 8 kilobytes. The goal was to have...",
-   "source": "Ctrl-Alt-Test",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ctrl-alt-test.fr/2023/procedural-3d-mesh-generation-in-a-64kb-intro/",
-   "title": "Procedural 3D mesh generation in a 64kB intro",
-   "date": "2023-03-21T22:18Z",
-   "summary": "This article is the sequel to our series on the making of H – Immersion (see the demo on YouTube). You can read the first and the second parts here: A dive into the making of Immersion ; Texturing a...",
-   "source": "Ctrl-Alt-Test",
-   "kind": "news"
-  },
-  {
-   "url": "https://gotpapers.scene.org/?p=4127",
-   "title": "Mixed Bag of Parties, Feb. 2023",
-   "date": "2023-02-26T17:47Z",
-   "summary": "Enjoy the Sunday while browsing demoparty-related materials: flyers, wristbands, votekeys, posters etc. from over three decades! The oldest object is from 1992, the latest is just one day old (from...",
-   "source": "Got Papers?",
-   "kind": "news"
-  },
-  {
-   "url": "https://gotpapers.scene.org/?p=4062",
-   "title": "HBH Collection: Lost Mag from 1988",
-   "date": "2023-02-13T22:25Z",
-   "summary": "Not only are we back, but we also have exciting news: HBH, a Norwegian C64 scener active in the late 1980s and early 1990s, sent us a full box of letters and flyers. The treasure trove is currently...",
-   "source": "Got Papers?",
-   "kind": "news"
-  },
-  {
-   "url": "https://gotpapers.scene.org/?p=3997",
-   "title": "Buenzli/Demodays special",
-   "date": "2022-12-27T03:12Z",
-   "summary": "We’re back with materials donated by Unlock, main organiser of the Swiss demoparty called Buenzli until 2010 and Demodays between 2011 and 2014. Included are flyers, visitor brochures, and – a most...",
-   "source": "Got Papers?",
-   "kind": "news"
-  },
-  {
-   "url": "https://skrolli.fi/2022/10/skrolli-party-2023-mika-juttu/",
-   "title": "Skrolli Party 2023 – Mikä juttu?",
-   "date": "2022-10-26T14:30Z",
-   "summary": "Skrolli on järjestänyt vuosina 2017–2019 kolme Skrolli Party -demojuhlaa. Jos haluat tietää mistä on kyse tai olet peräti halukas tekemään tai kokemaan neljättä, aloita tästä. The post Skrolli Party...",
-   "source": "Skrolli (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://skrolli.fi/2022/10/etsintakuulutus-illuminatus/",
-   "title": "Etsintäkuulutus: Illuminatus",
-   "date": "2022-10-26T08:30Z",
-   "summary": "Julkaisimme kansainvälisen etsintäkuulutuksen Illuminatus-avaruuspelistä! The post Etsintäkuulutus: Illuminatus appeared first on Skrolli - Tasavallan tietokonelehti .",
-   "source": "Skrolli (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://skrolli.fi/2022/10/vehmerin-nuorisotilan-retropeli-iltamat/",
-   "title": "Vehmerin nuorisotilan retropeli-iltamat",
-   "date": "2022-10-25T06:00Z",
-   "summary": "Vehmerin uudella nuorisotilalla järjestettiin hiljattain nuorille retropeli-iltamat. The post Vehmerin nuorisotilan retropeli-iltamat appeared first on Skrolli - Tasavallan tietokonelehti .",
-   "source": "Skrolli (FI)",
    "kind": "news"
   }
  ]

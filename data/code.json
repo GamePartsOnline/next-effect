@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-16T01:26Z",
- "count": 239,
+ "checked": "2026-12-16T16:12Z",
+ "count": 240,
  "items": [
   {
    "url": "https://www.pouet.net/prod.php?which=107549",
@@ -289,6 +289,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107497.jpg",
    "source": "pouet.net",
    "credit": "Image : Eldorado, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107578",
+   "name": "KAY PIRINHA – XMAS & NEW YEAR DEMO",
+   "group": "DEADDISK",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107578.png",
+   "source": "pouet.net",
+   "credit": "Image : DEADDISK, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -647,6 +659,18 @@
    "type": "demo",
    "date": "2022-07-15",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107570.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107579",
+   "name": "Cracked Nuts",
+   "group": "",
+   "party": "Edison",
+   "year": "2022",
+   "type": "wild",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107579.jpg",
    "source": "pouet.net",
    "credit": "Image : auteur non précisé, via pouet.net"
   },
@@ -1097,7 +1121,7 @@
   {
    "url": "https://www.pouet.net/prod.php?which=107567",
    "name": "$1.250.000",
-   "group": "",
+   "group": "The Jokerz",
    "party": "Edison",
    "year": "2023",
    "type": "demo",
@@ -2850,18 +2874,6 @@
    "url": "https://www.pouet.net/prod.php?which=20007",
    "name": "Mikie Soundtrack",
    "group": "Active Cracking Crew",
-   "party": "",
-   "year": "1986",
-   "type": "demo",
-   "date": "1986-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=40132",
-   "name": "Soundtrack of Miami Vice",
-   "group": "Megaforce",
    "party": "",
    "year": "1986",
    "type": "demo",
