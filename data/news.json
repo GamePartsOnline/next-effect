@@ -1,7 +1,206 @@
 {
- "checked": "2026-12-13T20:08Z",
+ "checked": "2026-12-16T01:25Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.ppa.pl/aktualnosci/lumiamp-0-6.html",
+   "title": "LumiAMP 0.6 | PPA.pl",
+   "date": "2026-12-15T23:15Z",
+   "summary": "LumiAMP to odtwarzacz muzyczny przeznaczony dla AmigaOS 3.x z możliwością działania w trybie commodity. Program obsługuje praktycznie wszystkie popularne formaty plików (MP3, AAC, FLAC, Ogg Vorbis)...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/ap68060.html",
+   "title": "AP68060 | PPA.pl",
+   "date": "2026-12-15T22:18Z",
+   "summary": "AP68060 to całkowicie otwarty i darmowy projekt procesora Motorola 68060 autorstwa Adama Polkośnika, stworzony z myślą o współczesnych komputerach opartych o układy FPGA (takich jak popularny MiSTer...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=nc2W2GJXAv0",
+   "title": "Vlog | What's up December 2026",
+   "date": "2026-12-15T16:42Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "nc2W2GJXAv0",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/nie-zyje-hal-barwood.html",
+   "title": "Nie żyje Hal Barwood | PPA.pl",
+   "date": "2026-12-15T12:54Z",
+   "summary": "7 grudnia 2026 w wieku 86 lat zmarł Hal Barwood, scenarzysta i producent współpracujący z Georgem Lucasem i Stevenem Spielbergiem. Od poczatku lat 90. aż do 2003 roku był mocno związany z firmą...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107569",
+   "title": "Will Sand Love You (Tesco Gazdaságos Demócsapat)",
+   "date": "2026-12-15T12:19Z",
+   "summary": "96k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Will Sand Love You",
+   "group": "Tesco Gazdaságos Demócsapat",
+   "type": "96k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107569.jpg",
+   "video": "3EPKwwZrnx4",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00110-EN.html",
+   "title": "Computer history: Jeff Bruette, Jack Tramiel & the miniature boss inside the PET",
+   "date": "2026-12-15T12:17Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00109-EN.html",
+   "title": "Obituary: LucasArts legend Hal Barwood has died",
+   "date": "2026-12-15T12:01Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00108-EN.html",
+   "title": "Print magazine: Boing #12 (French/English)",
+   "date": "2026-12-15T11:53Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00107-EN.html",
+   "title": "PDF magazine: Pitstop Retro, issue 6",
+   "date": "2026-12-15T11:49Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amelinium-2-x.html",
+   "title": "Amelinium 2.x | PPA.pl",
+   "date": "2026-12-14T23:01Z",
+   "summary": "Przeglądarka internetowa Amelinium oraz program pocztowy Emalinium awansowały do wersji 2.0 (a nawet już 2.0.1). Wprowadzone elementy, na które warto zwrócić uwagę to funkcja możliwości dobrania...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107549",
+   "title": "I STARED INTO THE EYE OF EVERYTHING demo edition (United Force)",
+   "date": "2026-12-14T21:19Z",
+   "summary": "demo / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "I STARED INTO THE EYE OF EVERYTHING demo edition",
+   "group": "United Force",
+   "type": "demo",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107549.jpg",
+   "video": "QZOJbtuLi80",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.demoparty.net/dream210/dream210-2026/news/1939-compo-rules-online.html",
+   "title": "Dream210 2026: Compo rules online!",
+   "date": "2026-12-14T17:27Z",
+   "summary": "Good news, sea dwellers: Our compo rules have emerged from the depth of the oceans! Dive into your favorite platform, let your creative currents flow and support the great vibes of our party with...",
+   "source": "demoparty.net",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107547",
+   "title": "Glitch Factory #5 (Condense)",
+   "date": "2026-12-14T16:14Z",
+   "summary": "diskmag / Amstrad CPC",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Glitch Factory #5",
+   "group": "Condense",
+   "type": "diskmag",
+   "platform": "Amstrad CPC",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107547.gif",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/840/dream210-compo-rules-online",
+   "title": "Dream210: Compo Rules online!",
+   "date": "2026-12-14T16:02Z",
+   "summary": "Good news, sea dwellers: Our compo rules have emerged from the depth of the oceans! Dive into your favorite platform, let your creative currents flow and support the great vibes of our party with...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YsPWd140RJQ",
+   "title": "Enough Records Radio Show #133",
+   "date": "2026-12-14T15:10Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "YsPWd140RJQ",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107546",
+   "title": "sorry for the borders (Praline)",
+   "date": "2026-12-14T14:02Z",
+   "summary": "32k / Amstrad Plus",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "sorry for the borders",
+   "group": "Praline",
+   "type": "32k",
+   "platform": "Amstrad Plus",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107546.jpg",
+   "video": "iRO1SSTEluQ",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=fGlyR8ZNnM0",
+   "title": "Hexcells Infinite - Hard seed: 14122026",
+   "date": "2026-12-14T00:49Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "fGlyR8ZNnM0",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107545",
+   "title": "Z80 in our DNA",
+   "date": "2026-12-13T23:34Z",
+   "summary": "intro / ZX Spectrum",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Z80 in our DNA",
+   "group": "",
+   "type": "intro",
+   "platform": "ZX Spectrum",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107545.png",
+   "video": "1AfNvSY3CaQ",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107544",
+   "title": "benediction coding party #6 pack",
+   "date": "2026-12-13T21:44Z",
+   "summary": "demopack / Amstrad CPC",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "benediction coding party #6 pack",
+   "group": "",
+   "type": "demopack",
+   "platform": "Amstrad CPC",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107544.png",
+   "video": "pwz8TowFK9Y",
+   "pouet_checked": true
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107543",
    "title": "Colors By Deluxe (Brutal Deluxe)",
@@ -1445,36 +1644,6 @@
    "channel": "Echtzeit / Buenzli"
   },
   {
-   "url": "https://www.youtube.com/watch?v=TXcM6lLKpJM",
-   "title": "Assembly Summer 2026 - ARTtech Seminars: Pixel Art – Practical Tricks & Troubleshooting",
-   "date": "2026-08-02T08:21Z",
-   "summary": "",
-   "source": "YouTube, AssemblyTV",
-   "kind": "video",
-   "video": "TXcM6lLKpJM",
-   "channel": "AssemblyTV"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=qZNajpgL3GI",
-   "title": "The slope average (bisector of two lines through the origin) #maths #education #math #mathematics",
-   "date": "2026-07-30T18:18Z",
-   "summary": "",
-   "source": "YouTube, Inigo Quilez",
-   "kind": "video",
-   "video": "qZNajpgL3GI",
-   "channel": "Inigo Quilez"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=BN2nOPabcho",
-   "title": "Camaradas - Impulsos",
-   "date": "2026-07-18T15:20Z",
-   "summary": "",
-   "source": "YouTube, Inércia",
-   "kind": "video",
-   "video": "BN2nOPabcho",
-   "channel": "Inércia"
-  },
-  {
    "url": "https://gotpapers.scene.org/?p=4301",
    "title": "HBH Letters Collection Vol. 1",
    "date": "2026-05-22T14:41Z",
@@ -1760,86 +1929,6 @@
    "date": "2022-10-25T06:00Z",
    "summary": "Vehmerin uudella nuorisotilalla järjestettiin hiljattain nuorille retropeli-iltamat. The post Vehmerin nuorisotilan retropeli-iltamat appeared first on Skrolli - Tasavallan tietokonelehti .",
    "source": "Skrolli (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://gotpapers.scene.org/?p=3986",
-   "title": "Jugger Collection Vol. 2",
-   "date": "2021-07-24T22:02Z",
-   "summary": "After a long pause, here we go with another update. We did not run out of materials, not at all – only out of time. Anyway, today we bring you the second batch (see first batch here) from the...",
-   "source": "Got Papers?",
-   "kind": "news"
-  },
-  {
-   "url": "https://3dvf.com/demoscene-les-coulisses-dun-art-atypique-par-florine-fouquart-alias-flopine/",
-   "title": "Demoscene : les coulisses d’un art atypique par Florine Fouquart alias Flopine",
-   "date": "2021-04-26T07:21Z",
-   "summary": "Florine Fouquart, doctorante à l’université Paris 8 (équipe INRéV), a plongé en 2016 dans l’univers de la demoscene, art créatif reposant sur la création d’oeuvres temps réel. Elle a depuis rejoint...",
-   "source": "3DVF",
-   "kind": "news"
-  },
-  {
-   "url": "https://3dvf.com/demoscene-les-meilleurs-artistes-se-sont-affrontes-durant-revision-online-2021/",
-   "title": "Demoscene : les meilleurs artistes se sont affrontés durant Revision Online 2021",
-   "date": "2021-04-12T07:04Z",
-   "summary": "Pandémie oblige, la demoparty Revision se déroulait en ligne cette année. Cet évènement incontournable de la demoscene fut une fois de plus l’occasion pour des artistes et spécialistes du bidouillage...",
-   "source": "3DVF",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ctrl-alt-test.fr/2021/artwork-for-the-tokyo-demo-fest-lightning-talks/",
-   "title": "Artwork for the Tokyo Demo Fest lightning talks",
-   "date": "2021-02-03T01:03Z",
-   "summary": "This is the poster that yogib33r and I (Zavie) made at the end of last year for the upcoming event organized by the Tokyo Demo Fest team. Tokyo Demo Fest is a Japanese demoscene party held in Tokyo....",
-   "source": "Ctrl-Alt-Test",
-   "kind": "news"
-  },
-  {
-   "url": "http://www.slengpung.com/",
-   "title": "PSA: Housekeeping happened",
-   "date": "2020-12-24T00:00Z",
-   "summary": "Just a quick news item while we're all suffering from IRL-party-withdrawal: We've finally finished a major server move - thanks D.Fox for hosting us for a few years, and thanks to Fnord and Ziphoid...",
-   "source": "Slengpung",
-   "kind": "news"
-  },
-  {
-   "url": "http://www.slengpung.com/index.php?eventid=730",
-   "title": "Our very first pictures from Vortex, ever",
-   "date": "2020-08-26T00:00Z",
-   "summary": "tFt and Teo sent us some very first pictures from the madness that is a Finnish demoparty. Behold, Vortex 2019",
-   "source": "Slengpung",
-   "kind": "news"
-  },
-  {
-   "url": "http://www.slengpung.com/index.php?eventid=729",
-   "title": "Rsync 2020",
-   "date": "2020-08-13T00:00Z",
-   "summary": "Amidst all this madness, it's good to have a bit of normality. tFt added some pictures from rsync 2020",
-   "source": "Slengpung",
-   "kind": "news"
-  },
-  {
-   "url": "http://www.slengpung.com/index.php?eventid=723",
-   "title": "Deadline 2018 + Many 2019 pics",
-   "date": "2020-08-01T00:00Z",
-   "summary": "noep))) provided some nice pictures from Deadline 2018 and Nordlicht 2019, enjoy! My own pictures from Revision 2019 are now on the site as well, starting from page 5, and my Outline 2019 pictures...",
-   "source": "Slengpung",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ctrl-alt-test.fr/2020/a-new-e-sport-live-coding-competitions/",
-   "title": "A new e-sport: live coding competitions",
-   "date": "2020-04-26T16:00Z",
-   "summary": "Earlier this month, the large demoscene Easter meeting, Revision, took place with all its range of events and competitions, despite a new online format due to the pandemic situation. One of those...",
-   "source": "Ctrl-Alt-Test",
-   "kind": "news"
-  },
-  {
-   "url": "https://3dvf.com/demoscene-annulee-revision-ne-savoue-pas-vaincue/",
-   "title": "Demoscene : annulée, Revision ne s’avoue pas vaincue",
-   "date": "2020-03-11T13:55Z",
-   "summary": "Le coronavirus (Covid-19) a eu raison d’un nouvel évènement : l’équipe de la demoparty Revision, évènement majeur de la demoscene, annonce son annulation. Une situation à haut risque En effet, le...",
-   "source": "3DVF",
    "kind": "news"
   }
  ]

@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-14T22:31Z",
- "count": 218,
+ "checked": "2026-12-16T01:26Z",
+ "count": 239,
  "items": [
   {
    "url": "https://www.pouet.net/prod.php?which=107549",
@@ -315,6 +315,54 @@
    "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
+   "url": "https://www.pouet.net/prod.php?which=107556",
+   "name": "Painful Productions",
+   "group": "",
+   "party": "Edison",
+   "year": "2026",
+   "type": "wild",
+   "date": "2026-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107556.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107555",
+   "name": "Everybody in the Place",
+   "group": "",
+   "party": "Edison",
+   "year": "2026",
+   "type": "demo",
+   "date": "2026-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107555.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107554",
+   "name": "ed26techpreview",
+   "group": "woorlic",
+   "party": "Edison",
+   "year": "2026",
+   "type": "demo",
+   "date": "2026-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107554.jpg",
+   "source": "pouet.net",
+   "credit": "Image : woorlic, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107553",
+   "name": "Rainbow Fields",
+   "group": "",
+   "party": "Edison",
+   "year": "2026",
+   "type": "demo",
+   "date": "2026-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107553.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=105998",
    "name": "shaderland :: swizzle's journey",
    "group": "",
@@ -337,6 +385,66 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00105/00105177.jpg",
    "source": "pouet.net",
    "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107562",
+   "name": "Wherefore Art Thou Edison?",
+   "group": "",
+   "party": "Edison",
+   "year": "2025",
+   "type": "wild",
+   "date": "2025-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107562.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107561",
+   "name": "Sailing to Edison",
+   "group": "",
+   "party": "Edison",
+   "year": "2025",
+   "type": "wild",
+   "date": "2025-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107561.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107560",
+   "name": "Craptro25",
+   "group": "",
+   "party": "Edison",
+   "year": "2025",
+   "type": "1k",
+   "date": "2025-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107560.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107559",
+   "name": "Monster",
+   "group": "woorlic",
+   "party": "Edison",
+   "year": "2025",
+   "type": "demo",
+   "date": "2025-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107559.jpg",
+   "source": "pouet.net",
+   "credit": "Image : woorlic, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107558",
+   "name": "Botox",
+   "group": "FEE1DEAD",
+   "party": "Edison",
+   "year": "2025",
+   "type": "4k",
+   "date": "2025-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107558.jpg",
+   "source": "pouet.net",
+   "credit": "Image : FEE1DEAD, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=102924",
@@ -435,6 +543,30 @@
    "credit": "Image : Abaddon, via pouet.net"
   },
   {
+   "url": "https://www.pouet.net/prod.php?which=107568",
+   "name": "Jurassic Retreat 2023",
+   "group": "",
+   "party": "Edison",
+   "year": "2023",
+   "type": "demo, invitation",
+   "date": "2023-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107568.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107566",
+   "name": "Fishyson",
+   "group": "",
+   "party": "Edison",
+   "year": "2023",
+   "type": "demo",
+   "date": "2023-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107566.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=94135",
    "name": "0b5vr GLSL Techno Live Set",
    "group": "0b5vr",
@@ -445,6 +577,78 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00094/00094135.jpg",
    "source": "pouet.net",
    "credit": "Image : 0b5vr, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107577",
+   "name": "Test",
+   "group": "",
+   "party": "Edison",
+   "year": "2022",
+   "type": "wild",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107577.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107576",
+   "name": "Slow Move Down Town",
+   "group": "FCK",
+   "party": "Edison",
+   "year": "2022",
+   "type": "wild",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107576.jpg",
+   "source": "pouet.net",
+   "credit": "Image : FCK, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107575",
+   "name": "Latin Gods Demo (CoolPHat's Late Birthday Demo)",
+   "group": "CoolPHat",
+   "party": "Edison",
+   "year": "2022",
+   "type": "demo",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107575.jpg",
+   "source": "pouet.net",
+   "credit": "Image : CoolPHat, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107574",
+   "name": "Rasta Bars",
+   "group": "Sys5",
+   "party": "Edison",
+   "year": "2022",
+   "type": "256b",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107574.png",
+   "source": "pouet.net",
+   "credit": "Image : Sys5, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107573",
+   "name": "Predison Datamys 2022",
+   "group": "",
+   "party": "Edison",
+   "year": "2022",
+   "type": "demo",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107573.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107570",
+   "name": "A Monkey Tale",
+   "group": "",
+   "party": "Edison",
+   "year": "2022",
+   "type": "demo",
+   "date": "2022-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107570.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=88196",
@@ -891,6 +1095,30 @@
    "credit": "Source : pouet.net"
   },
   {
+   "url": "https://www.pouet.net/prod.php?which=107567",
+   "name": "$1.250.000",
+   "group": "",
+   "party": "Edison",
+   "year": "2023",
+   "type": "demo",
+   "date": "2023-07-15",
+   "screenshot": "",
+   "source": "pouet.net",
+   "credit": "Source : pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107565",
+   "name": "Star Dance",
+   "group": "",
+   "party": "Edison",
+   "year": "2023",
+   "type": "demo",
+   "date": "2023-07-15",
+   "screenshot": "",
+   "source": "pouet.net",
+   "credit": "Source : pouet.net"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=93728",
    "name": "68k Inside Announcement",
    "group": "Dekadence, Dead Hackers Society, Lamers",
@@ -982,6 +1210,30 @@
    "year": "0",
    "type": "invitation",
    "date": "2022-11-15",
+   "screenshot": "",
+   "source": "pouet.net",
+   "credit": "Source : pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107572",
+   "name": "Valfritt",
+   "group": "DuckLight",
+   "party": "Edison",
+   "year": "2022",
+   "type": "demo",
+   "date": "2022-07-15",
+   "screenshot": "",
+   "source": "pouet.net",
+   "credit": "Source : pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107571",
+   "name": "BB 2022 Invitro",
+   "group": "Brown Birdie Crew",
+   "party": "Edison",
+   "year": "2022",
+   "type": "demo, invitation",
+   "date": "2022-07-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

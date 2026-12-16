@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T22:31Z",
+ "checked": "2026-12-16T01:26Z",
  "count": 112,
  "items": [
   {
@@ -195,6 +195,18 @@
    "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
+   "url": "https://www.pouet.net/prod.php?which=11908",
+   "name": "A little music demo",
+   "group": "Inner Circle, Sonic Projects",
+   "party": "16 Bit Show",
+   "year": "1991",
+   "type": "musicdisk",
+   "date": "1991-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00011/00011908.gif",
+   "source": "pouet.net",
+   "credit": "Image : Inner Circle, Sonic Projects, via pouet.net"
+  },
+  {
    "url": "https://www.pouet.net/prod.php?which=13139",
    "name": "86 Musics",
    "group": "Analog",
@@ -217,6 +229,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00068/00068819.png",
    "source": "pouet.net",
    "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=51416",
+   "name": "A Dream Of Music",
+   "group": "Ralf-Thomas Quack",
+   "party": "",
+   "year": "0",
+   "type": "musicdisk",
+   "date": "1991-00-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00051/00051416.png",
+   "source": "pouet.net",
+   "credit": "Image : Ralf-Thomas Quack, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=33707",
@@ -1071,18 +1095,6 @@
    "credit": "Source : pouet.net"
   },
   {
-   "url": "https://www.pouet.net/prod.php?which=11908",
-   "name": "A little music demo",
-   "group": "Inner Circle, Sonic Projects",
-   "party": "16 Bit Show",
-   "year": "1991",
-   "type": "musicdisk",
-   "date": "1991-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=80852",
    "name": "Amega Party Music Competition",
    "group": "Dexion",
@@ -1102,18 +1114,6 @@
    "year": "0",
    "type": "musicdisk",
    "date": "1991-01-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=51416",
-   "name": "A Dream Of Music",
-   "group": "Ralf-Thomas Quack",
-   "party": "",
-   "year": "0",
-   "type": "musicdisk",
-   "date": "1991-00-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"
