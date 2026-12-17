@@ -1,7 +1,47 @@
 {
- "checked": "2026-12-16T16:10Z",
+ "checked": "2026-12-17T11:49Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.ppa.pl/aktualnosci/nowa-gra-rpg-zapowiedziana-na-2028-rok.html",
+   "title": "Nowa gra RPG zapowiedziana na 2028 rok | PPA.pl",
+   "date": "2026-12-17T10:31Z",
+   "summary": "\"Dungeon Myths: The Sewers of Stonehaven\" to nowa gra RPG, która ma zadebiutować w 2028 roku. Rozgrywka będzie toczyć się w czasie rzeczywistym, z perspektywy pierwszej osoby, osadzając gracza w roli...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amipi603-czyli-amigaos-4-na-amidze-1200-z-karta-pistorm.html",
+   "title": "AmiPi603, czyli AmigaOS 4 na Amidze 1200 z kartą PiStorm | PPA.pl",
+   "date": "2026-12-17T07:21Z",
+   "summary": "AmiPi603 to projekt, która pozwala uruchomić AmigaOS 4.1 FE (wersja Classic) na Amidze 1200 wyposażonej w kartę PiStorm32-lite oraz Raspberry Pi 4. Jego firmware bazuje na Emu68 Michała Schulza i...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amiga-addict-46.html",
+   "title": "Amiga Addict #46 | PPA.pl",
+   "date": "2026-12-17T06:54Z",
+   "summary": "Uruchomiona została możliwość składania zamówień na 46. numer magazynu Amiga Addict. Tematem numeru jest debiutująca konsola TheA1200, w nawiązaniu do której można przeczytać recenzję sprzętu oraz...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amihid.html",
+   "title": "AmiHID | PPA.pl",
+   "date": "2026-12-17T05:39Z",
+   "summary": "Dimitri Hilverda opracował urządzenie AmiHID, które jest niewielkich rozmiarów adapterem wpinanym w 9-pinowy port myszy/joysticka. Dzięki niemu w dowolnej Amidze można korzystać z myszek i...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1797439875&ucat=1&ct=nowinki",
+   "title": "Robin Hood w naszym lesie!",
+   "date": "2026-12-16T16:51Z",
+   "summary": "Robin Hood to postać banity z brytyjskich średniowiecznych legend. Ponoć świetny łucznik, który ukrywał się w lesie Sherwood, stał po stronie uciśnionych, walczył z szeryfem z Nottingham i miał...",
+   "source": "AtariOnline.pl (PL)",
+   "kind": "news"
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107578",
    "title": "KAY PIRINHA – XMAS & NEW YEAR DEMO (DEADDISK)",
@@ -256,6 +296,14 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107545.png",
    "video": "1AfNvSY3CaQ",
    "pouet_checked": true
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=3631&rss",
+   "title": "Jedi joined Hoodlum as Coder and Logo Graphician",
+   "date": "2026-12-13T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107544",
@@ -1896,54 +1944,6 @@
    "date": "2025-08-30T17:58Z",
    "summary": "Here is an update to my Shifter Inside project, fixing various issues in the previous version. The changes are: Removed the horizontal extension on STE medium resolution, because it does not work on...",
    "source": "Zerkman (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://zerkman.sector1.fr/index.php?post/2025/08/11/Shifter-Inside-v1.0",
-   "title": "Shifter Inside v1.0",
-   "date": "2025-08-11T20:32Z",
-   "summary": "I am releasing Shifter Inside, a program for the Atari ST/STe which uses classical demoscene-style top and bottom border removal techniques to extend the screen size of the standard graphical...",
-   "source": "Zerkman (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://cookie.paris/posts/2025-06-06-algorave-gz/",
-   "title": "Photos",
-   "date": "2025-06-06T00:00Z",
-   "summary": "",
-   "source": "Cookie Collective (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://zerkman.sector1.fr/index.php?post/2020/10/09/Building-an-Atari-ST",
-   "title": "Building an Atari ST",
-   "date": "2025-05-26T10:24Z",
-   "summary": "This is the first article of a series I am writing about a home project I started in late 2019 : implementing an Atari ST on a FPGA board. Edit: The following articles on this project are on the...",
-   "source": "Zerkman (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ctrl-alt-test.fr/2025/15-years-of-shader-minification/",
-   "title": "15 Years of Shader Minification",
-   "date": "2025-05-09T15:48Z",
-   "summary": "How do demosceners create complex computer animations in just a few kilobytes? One of our secret weapons is Shader Minifier, a tool that minifies GLSL code. Over the years, it has evolved to pack...",
-   "source": "Ctrl-Alt-Test",
-   "kind": "news"
-  },
-  {
-   "url": "https://cookie.paris/posts/2024-08-15-atl-ctrl-play/",
-   "title": "Photos",
-   "date": "2024-08-15T00:00Z",
-   "summary": "",
-   "source": "Cookie Collective (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://cookie.paris/posts/2024-03-10-collisions-hivernales/",
-   "title": "Photos",
-   "date": "2024-03-10T00:00Z",
-   "summary": "",
-   "source": "Cookie Collective (FR)",
    "kind": "news"
   }
  ]

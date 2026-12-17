@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-16T16:12Z",
- "count": 112,
+ "checked": "2026-12-17T11:50Z",
+ "count": 113,
  "items": [
   {
    "url": "https://www.pouet.net/prod.php?which=95621",
@@ -13,6 +13,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00095/00095621.png",
    "source": "pouet.net",
    "credit": "Image : Caroline Software Inc., via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107597",
+   "name": "Becoming Danko",
+   "group": "Triad",
+   "party": "Edison",
+   "year": "2020",
+   "type": "musicdisk",
+   "date": "2020-07-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107597.png",
+   "source": "pouet.net",
+   "credit": "Image : Triad, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=78551",
