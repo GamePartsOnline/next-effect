@@ -1,7 +1,86 @@
 {
- "checked": "2026-12-17T11:49Z",
+ "checked": "2026-12-18T11:30Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.pouet.net/prod.php?which=107621",
+   "title": "Structural Changes (Musk)",
+   "date": "2026-12-18T11:04Z",
+   "summary": "4k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Structural Changes",
+   "group": "Musk",
+   "type": "4k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107621.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107620",
+   "title": "The Night River",
+   "date": "2026-12-18T08:43Z",
+   "summary": "4k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "The Night River",
+   "group": "",
+   "type": "4k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107620.jpg",
+   "video": "mjtmwwECoGM",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/lands-of-lore.html",
+   "title": "Lands of Lore | PPA.pl",
+   "date": "2026-12-18T05:22Z",
+   "summary": "Jardel \"CFOU!\" Bertrand przygotował dla AmigaOS 3 port gry \"Lands of Lore: The Throne of Chaos\". Jest to kultowy tytuł spod szyldu Westwood Studios. Port został rozszerzony o dodatkowe funkcje...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/zzap-amiga-30.html",
+   "title": "ZZap!Amiga #30 | PPA.pl",
+   "date": "2026-12-18T05:02Z",
+   "summary": "Dostępny jest do nabycia trzydziesty numer dwumiesięcznika ZZap! Amiga. W numerze można znaleźć recenzje gier \"Lin City\", \"Bio Menace\", \"Ecliptic\", \"Railblaze\", \"Astronaut Jet Pac\" oraz portów gier...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PYy9xKAoFN8",
+   "title": "Hexcells Infinite - Hard seed: 18122026",
+   "date": "2026-12-18T00:40Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "PYy9xKAoFN8",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/ultimate-xtreme-racing.html",
+   "title": "Ultimate XTreme Racing | PPA.pl",
+   "date": "2026-12-17T20:25Z",
+   "summary": "Ultimate XTreme Racing to projekt, który stanowi rekonstrukcję gry \"Xtreme Racing\" w języku C z wykorzystaniem biblioteki SDL, pozwalając uruchomić grę na kartach graficznych, z możliwością wskazania...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/betrayal-at-krondor-dla-amigaos.html",
+   "title": "Betrayal at Krondor dla AmigaOS | PPA.pl",
+   "date": "2026-12-17T19:11Z",
+   "summary": "Fibi przygotował dla AmigaOS port \"Betrayal at Krondor\" - gry RPG stworzonej przez Dynamix i wydanej przez Sierrę w 1993 roku dla MS-DOS, stanowiącej komputerową adaptację sagi o Krondorze nowelisty...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/845/dream210",
+   "title": "Dream210",
+   "date": "2026-12-17T13:48Z",
+   "summary": "28 Dec – 30 Dec 2026 Never stop dreaming! After the success of the first edition of our party, Team210 & Friends would once again like to invite you into the ocean depth beneath Karlsruhe to...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
   {
    "url": "https://www.ppa.pl/aktualnosci/nowa-gra-rpg-zapowiedziana-na-2028-rok.html",
    "title": "Nowa gra RPG zapowiedziana na 2028 rok | PPA.pl",
@@ -32,6 +111,14 @@
    "date": "2026-12-17T05:39Z",
    "summary": "Dimitri Hilverda opracował urządzenie AmiHID, które jest niewielkich rozmiarów adapterem wpinanym w 9-pinowy port myszy/joysticka. Dzięki niemu w dowolnej Amidze można korzystać z myszek i...",
    "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/844/looking-for-amiga-tracker-musician",
+   "title": "Looking for Amiga tracker musician",
+   "date": "2026-12-16T20:42Z",
+   "summary": "Have a new Amiga OCS oldskool style demo ready, need an experienced tracker musician to compose multi-part music in theme with the different parts of the demo.",
+   "source": "news.scene.org",
    "kind": "news"
   },
   {
@@ -1761,16 +1848,6 @@
    "channel": "Evoke"
   },
   {
-   "url": "https://www.youtube.com/watch?v=a_rwyU-JwgY",
-   "title": "Livestream von Echtzeit - Digitale Kultur",
-   "date": "2026-08-17T20:21Z",
-   "summary": "",
-   "source": "YouTube, Echtzeit / Buenzli",
-   "kind": "video",
-   "video": "a_rwyU-JwgY",
-   "channel": "Echtzeit / Buenzli"
-  },
-  {
    "url": "https://gotpapers.scene.org/?p=4301",
    "title": "HBH Letters Collection Vol. 1",
    "date": "2026-05-22T14:41Z",
@@ -1896,54 +1973,6 @@
    "date": "2025-12-01T02:39Z",
    "summary": "Thank you all for your amazing support at Transmission64, 2025. You can now enjoy the results here: CSDb DemoZoo scene.org Or rewatch the stream: The post Mommy, it’s over. appeared first on...",
    "source": "Transmission64",
-   "kind": "news"
-  },
-  {
-   "url": "https://transmission64.com/2025/11/22/submit-transmission64-2025/",
-   "title": "Be part of Transmission64 2025 with your entries!",
-   "date": "2025-11-22T10:36Z",
-   "summary": "Our party system is now live & available! Head over to vote.transmission64.com and register using your xparty account or with a vote key (follow intrusctions on how to retrieve a vote key). Once you...",
-   "source": "Transmission64",
-   "kind": "news"
-  },
-  {
-   "url": "https://transmission64.com/2025/10/06/transmission64-2025-invitation/",
-   "title": "Transmission64 2025 Invitation",
-   "date": "2025-10-06T03:44Z",
-   "summary": "And here it is finally, freshly downloaded via modem, our invitation intro for this year’s Transmission64 2025. Released this weekend at Deadline. Graphics & Idea: Alias MedronCode: Case, Aggressor,...",
-   "source": "Transmission64",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.scene.hu/2025/10/03/arok-nr-26/",
-   "title": "ÁROK Nr. 26.",
-   "date": "2025-10-02T22:18Z",
-   "summary": "Már 2 hónap is eltelt az Árok óta, de mivel nem akartunk interferálni a frissen debütáló T0AD kampányával, ezért ezek a sorok csak ilyen távlatban íródhattak meg. (Még véletlenül sem voltunk...",
-   "source": "Scene.hu (HU)",
-   "kind": "news"
-  },
-  {
-   "url": "https://zerkman.sector1.fr/index.php?post/2025/09/23/ZKBD-v1.4",
-   "title": "ZKBD v1.4",
-   "date": "2025-09-23T19:05Z",
-   "summary": "I am releasing a new version of ZKBD, my driver for PC keyboards on Atari ST. This new release includes a new keymap: Ergo-L . It will mostly benefit French enthusiasts for this modern and ergonomic...",
-   "source": "Zerkman (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://cookie.paris/posts/2025-09-18-algorave-montreuil/",
-   "title": "Photos",
-   "date": "2025-09-18T00:00Z",
-   "summary": "",
-   "source": "Cookie Collective (FR)",
-   "kind": "news"
-  },
-  {
-   "url": "https://zerkman.sector1.fr/index.php?post/2025/08/30/Shifter-Inside-v1.1",
-   "title": "Shifter Inside v1.1",
-   "date": "2025-08-30T17:58Z",
-   "summary": "Here is an update to my Shifter Inside project, fixing various issues in the previous version. The changes are: Removed the horizontal extension on STE medium resolution, because it does not work on...",
-   "source": "Zerkman (FR)",
    "kind": "news"
   }
  ]

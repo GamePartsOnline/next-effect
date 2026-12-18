@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T11:50Z",
+ "checked": "2026-12-18T11:32Z",
  "count": 240,
  "items": [
   {
@@ -301,6 +301,30 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107578.png",
    "source": "pouet.net",
    "credit": "Image : DEADDISK, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107621",
+   "name": "Structural Changes",
+   "group": "Musk",
+   "party": "Experience",
+   "year": "2026",
+   "type": "4k",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107621.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Musk, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107620",
+   "name": "The Night River",
+   "group": "",
+   "party": "Experience",
+   "year": "2026",
+   "type": "4k",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107620.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -2854,30 +2878,6 @@
    "year": "0",
    "type": "intro",
    "date": "1988-04-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=78470",
-   "name": "Soundtracker III Intro",
-   "group": "Doctor Mabuse Orgasm Crackings",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1988-03-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=44494",
-   "name": "Agent X 2 Music",
-   "group": "The Shadows",
-   "party": "",
-   "year": "1988",
-   "type": "demo",
-   "date": "1988-02-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

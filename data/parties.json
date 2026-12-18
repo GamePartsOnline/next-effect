@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-17T11:48Z",
+ "checked": "2026-12-18T11:29Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -822,7 +822,7 @@
    "city": "Seevetal",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/breakout-2026"
+   "url": "https://www.demoparty.net/breakout/breakout-2026"
   },
   {
    "id": "undefined-summer-2026",
@@ -1677,6 +1677,18 @@
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/silly-venture/silly-venture-2027-se"
+  },
+  {
+   "id": "breakout-2027",
+   "name": "BREAKOUT 2027",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "cc": "DE",
+   "country": "Germany",
+   "city": "Seevetal",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/breakout/breakout-2027"
   },
   {
    "id": "evoke-2027",
