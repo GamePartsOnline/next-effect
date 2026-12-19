@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T11:32Z",
+ "checked": "2026-12-19T10:56Z",
  "count": 240,
  "items": [
   {
@@ -308,7 +308,7 @@
    "group": "Musk",
    "party": "Experience",
    "year": "2026",
-   "type": "4k",
+   "type": "4k, procedural graphics",
    "date": "2026-12-15",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107621.jpg",
    "source": "pouet.net",
@@ -325,6 +325,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107620.jpg",
    "source": "pouet.net",
    "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107622",
+   "name": "Perpetuum",
+   "group": "XYNTEX",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107622.jpg",
+   "source": "pouet.net",
+   "credit": "Image : XYNTEX, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -1105,6 +1117,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00021/00021024.gif",
    "source": "pouet.net",
    "credit": "Image : Effect, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107623",
+   "name": "digital nexus BBS (2)",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "bbstro",
+   "date": "1995-05-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107623.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107532",
@@ -2854,30 +2878,6 @@
    "year": "0",
    "type": "cracktro",
    "date": "1988-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=10649",
-   "name": "Soundtracker IV Intro",
-   "group": "Doctor Mabuse Orgasm Crackings",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1988-04-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=78471",
-   "name": "Soundtracker VI Intro",
-   "group": "Doctor Mabuse Orgasm Crackings",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1988-04-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

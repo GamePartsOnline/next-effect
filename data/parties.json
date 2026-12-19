@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-18T11:29Z",
+ "checked": "2026-12-19T10:54Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1357,19 +1357,6 @@
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/experience/experience-2026"
-  },
-  {
-   "id": "vintage-computing-carinthia-42",
-   "name": "Vintage Computing Carinthia $42",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "cc": "AT",
-   "country": "Austria",
-   "city": "Klagenfurt am Wörthersee",
-   "online": false,
-   "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-42",
-   "website": "http://vcc.logiker.com/meetings.html#$42"
   },
   {
    "id": "dream210-2026",
