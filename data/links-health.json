@@ -1,0 +1,259 @@
+{
+ "checked": "2026-12-20T12:30Z",
+ "total_checked": 273,
+ "broken_count": 27,
+ "redirected_count": 10,
+ "broken": [
+  {
+   "file": "links.json",
+   "name": "Demozoo",
+   "url": "https://demozoo.org",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "links.json",
+   "name": "Dead Hackers Society (DHS)",
+   "url": "https://dhs.nu",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "links.json",
+   "name": "C64.COM",
+   "url": "https://www.c64.com",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "links.json",
+   "name": "Gury's Atari 8-bit Portal",
+   "url": "https://gury.atari8.info",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "links.json",
+   "name": "Scene World",
+   "url": "https://sceneworld.org",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "links.json",
+   "name": "Shadertoy",
+   "url": "https://www.shadertoy.com",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "links.json",
+   "name": "AMP",
+   "url": "https://amp.dascene.net",
+   "status": 401,
+   "error": "Unauthorized"
+  },
+  {
+   "file": "links.json",
+   "name": "modules.pl",
+   "url": "https://www.modules.pl",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "links.json",
+   "name": "Deadline",
+   "url": "https://deadline.untergrund.net",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "links.json",
+   "name": "Demosplash",
+   "url": "https://www.demosplash.org",
+   "status": 503,
+   "error": "Service Unavailable"
+  },
+  {
+   "file": "links.json",
+   "name": "MountainBytes",
+   "url": "https://mountainbytes.ch",
+   "status": 404,
+   "error": "Not Found"
+  },
+  {
+   "file": "links.json",
+   "name": "TRSAC",
+   "url": "https://trsac.dk",
+   "status": 454,
+   "error": ""
+  },
+  {
+   "file": "links.json",
+   "name": "Battle of the Bits",
+   "url": "https://battleofthebits.com",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "links.json",
+   "name": "demoszene.de",
+   "url": "https://www.demoszene.de",
+   "status": 404,
+   "error": "Not Found"
+  },
+  {
+   "file": "links.json",
+   "name": "The Black Lotus (TBL)",
+   "url": "https://www.tbl.org",
+   "status": 0,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+  },
+  {
+   "file": "links.json",
+   "name": "Royal Belgian Beer Squadron",
+   "url": "https://www.rbbs.be",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "links.json",
+   "name": "Art of Coding",
+   "url": "https://demoscene-the-art-of-coding.net",
+   "status": 0,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  {
+   "file": "links.json",
+   "name": "Demoscene Ethics",
+   "url": "https://www.demoscene-ethics.org",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "library.json",
+   "name": "Demos from Assembly Summer 2012",
+   "url": "https://i-programmer.info/news/204/4603.html",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "library.json",
+   "name": "Digitale Kunst: Demoszene wird Immaterielles Kulturerbe",
+   "url": "https://netzpolitik.org/2021/digitale-kunst-demoszene-wird-immaterielles-kulturerbe/",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "library.json",
+   "name": "Computer Dealer Demos: Selling Home Computers with Bouncing Balls and Animated L",
+   "url": "https://digilab.uwr.edu.pl/en/dlibra/publication/111786/computer-dealer-demos-selling-home-computers-with-bouncing-balls-and-animated-logos-wasiak-patryk",
+   "status": 0,
+   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+  },
+  {
+   "file": "library.json",
+   "name": "Kunst, Code und Maschine. Die Ästhetik der Computer-Demoszene",
+   "url": "https://www.transcript-verlag.de/978-3-8376-1749-8/kunst-code-und-maschine/",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "library.json",
+   "name": "Networked creativity: ethnographic perspectives on chipmusic",
+   "url": "https://ora.ox.ac.uk/objects/uuid:2c16d1ac-10c8-4493-b624-ebe5be41c9f4",
+   "status": 403,
+   "error": "Forbidden"
+  },
+  {
+   "file": "library.json",
+   "name": "La Démoscène : passé, présent, postérité, à l'âge de l'intelligence artificielle",
+   "url": "https://theses.fr/s436569",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "library.json",
+   "name": "8000 octets, un mouton et une fleur.",
+   "url": "https://www.lesmondesdecyborgjeff.be/2023/04/11/8000-octets-un-mouton-et-une-fleur/",
+   "status": 0,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  },
+  {
+   "file": "library.json",
+   "name": "Scene World Podcast",
+   "url": "https://sceneworld.org/podcast/",
+   "status": 0,
+   "error": "<urlopen error timed out>"
+  },
+  {
+   "file": "library.json",
+   "name": "Certificate of recognition as France's cultural heritage",
+   "url": "https://demoscene-the-art-of-coding.net/2026/01/08/certificate-of-recognition-as-frances-cultural-heritage/",
+   "status": 0,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
+  }
+ ],
+ "redirected": [
+  {
+   "file": "links.json",
+   "name": "The Meteoriks",
+   "url": "https://meteoriks.org",
+   "final_url": "https://2027.meteoriks.org/"
+  },
+  {
+   "file": "links.json",
+   "name": "Revision",
+   "url": "https://revision-party.net",
+   "final_url": "https://2026.revision-party.net/"
+  },
+  {
+   "file": "links.json",
+   "name": "Assembly",
+   "url": "https://assembly.org",
+   "final_url": "https://assembly.party/"
+  },
+  {
+   "file": "links.json",
+   "name": "Evoke",
+   "url": "https://www.evoke.eu",
+   "final_url": "https://2027.evoke.eu/"
+  },
+  {
+   "file": "links.json",
+   "name": "Xenium",
+   "url": "https://xenium.rocks",
+   "final_url": "https://2026.xenium.rocks/"
+  },
+  {
+   "file": "links.json",
+   "name": "NOVA",
+   "url": "https://www.novaparty.org",
+   "final_url": "https://2026.novaparty.org/"
+  },
+  {
+   "file": "links.json",
+   "name": "Function",
+   "url": "https://function.hu",
+   "final_url": "https://2023.function.hu/"
+  },
+  {
+   "file": "links.json",
+   "name": "Euskal Encounter",
+   "url": "https://www.euskalencounter.org",
+   "final_url": "https://ee34.euskalencounter.org/"
+  },
+  {
+   "file": "links.json",
+   "name": "Fairlight",
+   "url": "https://www.fairlight.nu",
+   "final_url": "https://csdb.dk/group/?id=20"
+  },
+  {
+   "file": "library.json",
+   "name": "ZINE: The Radio Show",
+   "url": "https://creators.spotify.com/pod/profile/zinetheradioshow/",
+   "final_url": "https://open.spotify.com/show/0ZXwGYi1n37da40bLmQZ6q"
+  }
+ ]
+}

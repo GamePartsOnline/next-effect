@@ -1,195 +1,148 @@
 {
- "checked": "2026-12-14T23:04Z",
+ "checked": "2026-12-20T12:22Z",
  "explored_count": 10,
  "explored": [
   {
-   "name": "IRCnet : #pouet.net (webchat)",
-   "url": "https://webchat.ircnet.net/?channels=%23pouet.net&uio=OT10cnVlde"
+   "name": "modules.pl",
+   "url": "https://www.modules.pl"
   },
   {
-   "name": "scene.org Curio",
-   "url": "https://curio.scene.org/"
+   "name": "Lovebyte",
+   "url": "https://lovebyte.party"
   },
   {
-   "name": "The Telnet BBS Guide",
-   "url": "https://www.telnetbbsguide.com"
+   "name": "Art of Coding",
+   "url": "https://demoscene-the-art-of-coding.net"
   },
   {
-   "name": "SceneSat",
-   "url": "https://scenesat.com"
-  },
-  {
-   "name": "ZX-Art",
-   "url": "https://zxart.ee"
-  },
-  {
-   "name": "Digitale Kultur e.V.",
-   "url": "https://www.digitalekultur.org"
-  },
-  {
-   "name": "Impulse (Inércia)",
-   "url": "https://impulse.inercia.pt"
-  },
-  {
-   "name": "Compocrew ry",
-   "url": "https://compocrew.fi/"
+   "name": "The Book of Shaders",
+   "url": "https://thebookofshaders.com"
   },
   {
    "name": "Cookie Collective",
    "url": "https://cookie.paris"
   },
   {
-   "name": "Scene World",
-   "url": "https://sceneworld.org"
+   "name": "Brutal Deluxe",
+   "url": "https://www.brutaldeluxe.fr/"
+  },
+  {
+   "name": "SizeCoding",
+   "url": "http://www.sizecoding.org"
+  },
+  {
+   "name": "The Meteoriks",
+   "url": "https://meteoriks.org"
+  },
+  {
+   "name": "Compocrew ry",
+   "url": "https://compocrew.fi/"
+  },
+  {
+   "name": "Nectarine",
+   "url": "https://scenestream.net"
   }
  ],
  "new_feeds": [
   {
-   "source": "scene.org Curio",
-   "feed_url": "https://curio.scene.org/rss/"
-  },
-  {
-   "source": "The Telnet BBS Guide",
-   "feed_url": "https://www.telnetbbsguide.com/feed/"
-  },
-  {
-   "source": "The Telnet BBS Guide",
-   "feed_url": "https://www.telnetbbsguide.com/comments/feed/"
-  },
-  {
-   "source": "SceneSat",
-   "feed_url": "https://scenesat.com/rss/itunes"
-  },
-  {
-   "source": "SceneSat",
-   "feed_url": "https://scenesat.com/rss/schedule"
-  },
-  {
-   "source": "SceneSat",
-   "feed_url": "https://scenesat.com/live/schedule.atom"
-  },
-  {
-   "source": "SceneSat",
-   "feed_url": "https://scenesat.com/rss/videoarchive"
-  },
-  {
-   "source": "ZX-Art",
-   "feed_url": "https://zxart.ee/rss/rus/"
-  },
-  {
-   "source": "Scene World",
-   "feed_url": "http://feeds.feedburner.com/sceneworldpodcast"
+   "source": "SizeCoding",
+   "feed_url": "http://www.sizecoding.org/index.php?title=Special:RecentChanges&feed=atom"
   }
  ],
  "candidate_sites": [
   {
-   "found_on": "The Telnet BBS Guide",
-   "url": "http://gmpg.org/xfn/11",
-   "title": "XFN 1.1 profile"
+   "found_on": "Lovebyte",
+   "url": "http://canonical.org/~kragen/bytebeat/",
+   "title": "Bytebeat — Kragen"
   },
   {
-   "found_on": "The Telnet BBS Guide",
-   "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css",
-   "title": ""
+   "found_on": "Lovebyte",
+   "url": "https://tcc.lovebyte.party",
+   "title": "Tiny Code Christmas"
   },
   {
-   "found_on": "The Telnet BBS Guide",
-   "url": "https://use.fontawesome.com/releases/v7.3.1/css/all.css?wpfas=true",
-   "title": ""
+   "found_on": "Lovebyte",
+   "url": "https://graphics.social/@lovebyteparty",
+   "title": "Lovebyte Demoparty (@lovebyteparty@graphics.social) - Graphics.social"
   },
   {
-   "found_on": "The Telnet BBS Guide",
-   "url": "http://www.dmine.com/",
-   "title": "The Diamond Mine Online System"
+   "found_on": "The Book of Shaders",
+   "url": "https://patriciogonzalezvivo.com/",
+   "title": "Patricio Gonzalez Vivo - New media artist, oil paint & code"
   },
   {
-   "found_on": "The Telnet BBS Guide",
-   "url": "https://statcounter.com/",
-   "title": "Web Analytics Made Easy - Statcounter"
+   "found_on": "The Book of Shaders",
+   "url": "https://www.jenlowe.net/",
+   "title": "Jen Lowe"
   },
   {
-   "found_on": "SceneSat",
-   "url": "https://starport.scenesat.com/assets/vendor/fontawesome/css/all.min.css",
-   "title": ""
+   "found_on": "The Book of Shaders",
+   "url": "https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=B5FSVSHGEATCG&ssrt=1797769281174",
+   "title": "Donate"
   },
   {
-   "found_on": "SceneSat",
-   "url": "https://sound.of.scenes.at/vol/8",
-   "title": "The Sound of SceneSat Volume 8"
+   "found_on": "The Book of Shaders",
+   "url": "https://vimeo.com/patriciogv",
+   "title": "Patricio Gonzalez Vivo"
   },
   {
-   "found_on": "SceneSat",
-   "url": "https://cosmodrome.scenesat.com",
-   "title": "Organizer workspace for SceneSat Events · SceneSat Cosmodrome"
+   "found_on": "The Book of Shaders",
+   "url": "https://www.flickr.com/photos/106950246@N06/",
+   "title": "Patricio Gonzalez Vivo | Flickr"
   },
   {
-   "found_on": "Digitale Kultur e.V.",
-   "url": "https://matomo.dkev.org",
-   "title": "Sign in - Matomo"
+   "found_on": "The Book of Shaders",
+   "url": "http://karim.naaji.fr/",
+   "title": "Projects"
   },
   {
-   "found_on": "Digitale Kultur e.V.",
-   "url": "https://social.cologne/@digitalekultur",
-   "title": "digitale kultur e.V. (@digitalekultur@social.cologne) - Mastodon"
+   "found_on": "The Book of Shaders",
+   "url": "https://andy.stanton.is/",
+   "title": "Andy Stanton is ..."
   },
   {
-   "found_on": "Compocrew ry",
-   "url": "https://cdnjs.cloudflare.com/ajax/libs/bootswatch/5.3.3/lux/bootstrap.min.css",
-   "title": ""
+   "found_on": "The Book of Shaders",
+   "url": "https://mastodon.gamedev.place/@bookofshaders",
+   "title": "The Book of Shaders (@bookofshaders@mastodon.gamedev.place) - Gamedev Mastodon"
   },
   {
-   "found_on": "Scene World",
-   "url": "http://feeds.feedburner.com/sceneworldpodcast",
-   "title": "Scene World – The C64 NTSC/PAL Disk Magazine – Podcast"
+   "found_on": "Brutal Deluxe",
+   "url": "http://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/",
+   "title": "APPLE2.ORG.ZA - Mirrors"
   },
   {
-   "found_on": "Scene World",
-   "url": "https://social.sceneworld.org/@sceneworld",
-   "title": "Scene World Magazine :ve: (@sceneworld@social.sceneworld.org) - Scene World Magazine"
+   "found_on": "SizeCoding",
+   "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents",
+   "title": "Help:Contents - MediaWiki"
   },
   {
-   "found_on": "Scene World",
-   "url": "https://activatejavascript.org/en/instructions",
-   "title": "How to activate & enable JavaScript in web & mobile web browsers"
+   "found_on": "The Meteoriks",
+   "url": "https://2026.meteoriks.org/laureates/",
+   "title": "Nominees and Laureates | The Meteoriks 2026"
   },
   {
-   "found_on": "Scene World",
-   "url": "https://vice-emu.sourceforge.io",
-   "title": "VICE - the Versatile Commodore Emulator"
+   "found_on": "The Meteoriks",
+   "url": "https://tastatur-und-maus.net/en/",
+   "title": "Tastatur und Maus e.V. · We love computer art."
+  },
+  {
+   "found_on": "The Meteoriks",
+   "url": "https://icosahedron.website/@meteoriks",
+   "title": "The Meteoriks (@meteoriks@icosahedron.website) - Icosahedron"
+  },
+  {
+   "found_on": "Nectarine",
+   "url": "https://www.google.com/search?q=iirc+acronym",
+   "title": "Google Search"
+  },
+  {
+   "found_on": "Nectarine",
+   "url": "http://raina.daug.net/",
+   "title": "Apache2 Debian Default Page: It works"
   }
  ],
  "https_ready": [],
  "new_articles": [
-  {
-   "source": "Les Mondes de CyborgJeff",
-   "title": "La dernière lettre à Saint Nicolas ?",
-   "url": "https://www.lesmondesdecyborgjeff.be/2026/11/25/la-derniere-lettre-a-saint-nicolas/"
-  },
-  {
-   "source": "Les Mondes de CyborgJeff",
-   "title": "FLOP 50 vidéoludique",
-   "url": "https://www.lesmondesdecyborgjeff.be/2026/11/03/flop-50-videoludique/"
-  },
-  {
-   "source": "Les Mondes de CyborgJeff",
-   "title": "Un autre mois d’Octobre",
-   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/31/un-autre-mois-doctobre/"
-  },
-  {
-   "source": "Les Mondes de CyborgJeff",
-   "title": "In My Pistachio Era",
-   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/30/in-my-pistachio-era/"
-  },
-  {
-   "source": "Les Mondes de CyborgJeff",
-   "title": "Anamorphose, le nouvel album de Charly",
-   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/25/anamorphose-le-nouvel-album-de-charly/"
-  },
-  {
-   "source": "Les Mondes de CyborgJeff",
-   "title": "Ré-imagination de mes chansons des années 2000",
-   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/21/re-imagination-de-mes-chansons-des-annees-2000/"
-  },
   {
    "source": "Fabien Sanglard",
    "title": "My agent.md to improve LLM-assisted code quality",
@@ -221,22 +174,6 @@
    "url": "https://fabiensanglard.net/silpheed/index.html"
   }
  ],
- "heritage_alerts": [
-  {
-   "source": "Art of Coding",
-   "title": "Norway recognizes the demoscene as national UNESCO cultural heritage",
-   "url": "https://demoscene-the-art-of-coding.net/2026/04/25/norway-recognizes-the-demoscene-as-national-unesco-cultural-heritage/"
-  },
-  {
-   "source": "Art of Coding",
-   "title": "French Minister of Culture presented French community certificate of recognition as France’s cultural heritage",
-   "url": "https://demoscene-the-art-of-coding.net/2026/01/08/certificate-of-recognition-as-frances-cultural-heritage/"
-  },
-  {
-   "source": "Art of Coding",
-   "title": "Demoscene became national UNESCO cultural heritage in France",
-   "url": "https://demoscene-the-art-of-coding.net/2025/04/15/demoscene-became-national-unesco-cultural-heritage-in-france/"
-  }
- ],
+ "heritage_alerts": [],
  "new_seminars": []
 }
