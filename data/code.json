@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T10:56Z",
+ "checked": "2026-12-20T11:00Z",
  "count": 240,
  "items": [
   {
@@ -305,14 +305,14 @@
   {
    "url": "https://www.pouet.net/prod.php?which=107621",
    "name": "Structural Changes",
-   "group": "Musk",
+   "group": "mu6k",
    "party": "Experience",
    "year": "2026",
    "type": "4k, procedural graphics",
    "date": "2026-12-15",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107621.jpg",
    "source": "pouet.net",
-   "credit": "Image : Musk, via pouet.net"
+   "credit": "Image : mu6k, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107620",
@@ -337,6 +337,30 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107622.jpg",
    "source": "pouet.net",
    "credit": "Image : XYNTEX, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107626",
+   "name": "Digital Sound on a VCS?",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107626.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107624",
+   "name": "Scream of Soul",
+   "group": "Adept",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107624.png",
+   "source": "pouet.net",
+   "credit": "Image : Adept, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -2850,30 +2874,6 @@
    "url": "https://www.pouet.net/prod.php?which=22959",
    "name": "Dark Side",
    "group": "The Dominators",
-   "party": "",
-   "year": "0",
-   "type": "cracktro",
-   "date": "1988-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=24318",
-   "name": "Darkside",
-   "group": "Ikari",
-   "party": "",
-   "year": "0",
-   "type": "cracktro",
-   "date": "1988-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=33215",
-   "name": "Darkside",
-   "group": "The Softkiller Crew",
    "party": "",
    "year": "0",
    "type": "cracktro",

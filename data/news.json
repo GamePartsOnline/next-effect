@@ -1,7 +1,147 @@
 {
- "checked": "2026-12-19T10:55Z",
+ "checked": "2026-12-20T10:58Z",
  "errors": [],
  "items": [
+  {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1797757013&ucat=1&ct=nowinki",
+   "title": "Kto odświeża Bajtki i inne pisma?",
+   "date": "2026-12-20T08:56Z",
+   "summary": "Gościem kolejnego odcinka rozmów na kanale AtariOnline.pl jest Krzysztof \"Faust\" Karkosza , twórca serwisu Try2Emu (t2e.pl) oraz projektu Redux (Reduks) , w ramach którego odświeża i składa na nowo...",
+   "source": "AtariOnline.pl (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00140-EN.html",
+   "title": "Aminet uploads until 19.12.2026",
+   "date": "2026-12-20T08:19Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00139-EN.html",
+   "title": "OS4Depot uploads until 19.12.2026",
+   "date": "2026-12-20T08:19Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00138-EN.html",
+   "title": "AROS Archives uploads until 19.12.2026",
+   "date": "2026-12-20T08:19Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00137-EN.html",
+   "title": "MorphOS-Storage uploads until 19.12.2026",
+   "date": "2026-12-20T08:19Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/oro-cade-teraz-ze-swiatecznym-klimatem-i-obsluga-thea1200.html",
+   "title": "Oro Cade teraz ze świątecznym klimatem i obsługą TheA1200 | PPA.pl",
+   "date": "2026-12-20T08:12Z",
+   "summary": "Zespół Crylic Studios przygotował nową wersję \"Oro Cade\" - trójwymiarowej gry logiczno-zręcznościowej z realistyczną fizyką. Tytuł oraz oprawa stworzone zostały przy asyście sztucznej inteligencji....",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107626",
+   "title": "Digital Sound on a VCS?",
+   "date": "2026-12-19T23:19Z",
+   "summary": "demo / Atari VCS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Digital Sound on a VCS?",
+   "group": "",
+   "type": "demo",
+   "platform": "Atari VCS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107626.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/850/openmpt-1-32-13-00-released",
+   "title": "OpenMPT 1.32.13.00 released",
+   "date": "2026-12-19T22:12Z",
+   "summary": "This update to OpenMPT 1.32 fixes quite a number of bugs, many which could result in crashing the application. It also brings a few other small improvements. Here's a list...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/teenagent-kolejna-wersja-w-rodzynkach.html",
+   "title": "Teenagent - kolejna wersja w \"Rodzynkach\" | PPA.pl",
+   "date": "2026-12-19T21:44Z",
+   "summary": "Dzięki działaniom grupy Polish Amiga Floppy Preservation Group w dziale Rodzynki zamieszczona została kolejna wersja gry \"Teenagent\". Tym razem, do już istniejących, dołączyła polska wersja 1.3...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/oybed-0-5-3.html",
+   "title": "oybED 0.5.3 | PPA.pl",
+   "date": "2026-12-19T19:44Z",
+   "summary": "Edytor tekstu oybED otrzymał aktualizację. Wersja 0.5.3 zdejmuje wymaganie dotyczące konieczności posiadania MUI. Jeżeli w systemie nie zostanie wykryte w ogóle lub w odpowiedniej wersji, program...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107625",
+   "title": "General Eight (sequencer)",
+   "date": "2026-12-19T18:36Z",
+   "summary": "demotool / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "General Eight (sequencer)",
+   "group": "",
+   "type": "demotool",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107625.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=EcTX69cLgkI",
+   "title": "Hexcells Infinite - Hard seed: 19122026",
+   "date": "2026-12-19T18:30Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "EcTX69cLgkI",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amiga-podcast-odcinek-komediowy-11.html",
+   "title": "Amiga Podcast - Odcinek komediowy 11 | PPA.pl",
+   "date": "2026-12-19T14:35Z",
+   "summary": "Krzysztof Radzikowski wspólnie z Pianą zapraszają na ostatni tegoroczny Odcinek Komediowy. Gościem specjalnym będzie THEA1200, z którą to powalczymy na żywo na wizji. Transmisja odbędzie się 30...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/849/reservoir-gods-universal-un-packer",
+   "title": "Reservoir Gods Universal (Un)Packer",
+   "date": "2026-12-19T14:12Z",
+   "summary": "Reservoir Gods bring you rg-pack, a universal (un)packer that supports over 100 families of Atari packers. Whilst there have been countless other utilities that...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107624",
+   "title": "Scream of Soul (Adept)",
+   "date": "2026-12-19T12:37Z",
+   "summary": "demo / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Scream of Soul",
+   "group": "Adept",
+   "type": "demo",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107624.png",
+   "pouet_checked": true
+  },
   {
    "url": "https://www.youtube.com/watch?v=wWojX3dvjEg",
    "title": "Top ZX Spectrum 2026 demoscene releases",
@@ -76,13 +216,13 @@
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107621",
-   "title": "Structural Changes (Musk)",
+   "title": "Structural Changes (mu6k)",
    "date": "2026-12-18T11:04Z",
    "summary": "4k / Windows",
    "source": "pouet.net",
    "kind": "prod",
    "name": "Structural Changes",
-   "group": "Musk",
+   "group": "mu6k",
    "type": "4k",
    "platform": "Windows",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107621.jpg",
@@ -146,11 +286,35 @@
    "channel": "psenough"
   },
   {
+   "url": "https://news.scene.org/news/848/electrocomp-eml-101-synthesizer",
+   "title": "Electrocomp EML-101 synthesizer",
+   "date": "2026-12-17T21:21Z",
+   "summary": "[Offer] Other · Trade (by porocyon) The Electrocomp EML-101 is an analog synthesizer from 1972. This particular unit has several defects: * Most knobs are bad and need...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
    "url": "https://www.ppa.pl/aktualnosci/ultimate-xtreme-racing.html",
    "title": "Ultimate XTreme Racing | PPA.pl",
    "date": "2026-12-17T20:25Z",
    "summary": "Ultimate XTreme Racing to projekt, który stanowi rekonstrukcję gry \"Xtreme Racing\" w języku C z wykorzystaniem biblioteki SDL, pozwalając uruchomić grę na kartach graficznych, z możliwością wskazania...",
    "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/846/macintosh-7-reference-book",
+   "title": "Macintosh 7 Reference book",
+   "date": "2026-12-17T20:17Z",
+   "summary": "[Offer] Print · Buy me a drink (by porocyon) Double-wire bound paperback reference guide of System 7 / Mac OS 7, for 68k and PPC Macs. 300-odd pages. Interested? Claim this...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/847/book-borland-turbo-assembler-quick-reference-guide",
+   "title": "Book: Borland Turbo Assembler: Quick Reference guide",
+   "date": "2026-12-17T20:17Z",
+   "summary": "[Offer] Print · Buy me a drink (by porocyon) Spiral-bound paperback of the Borland Turbo Assembler quick reference guide, from the mid-90s...",
+   "source": "news.scene.org",
    "kind": "news"
   },
   {
@@ -1618,14 +1782,6 @@
    "kind": "news"
   },
   {
-   "url": "https://www.demoparty.net/news/1931-heads-up-demoparty-net-is-moving.html",
-   "title": "Heads up: demoparty.net is moving servers",
-   "date": "2026-10-18T18:59Z",
-   "summary": "We are upgrading our infrastructure and will move to a new server in the coming days (probably early next week). Expect a brief downtime while we flip the switch.",
-   "source": "demoparty.net",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=F9-6dBjZwiA",
    "title": "Evoke 2026 Drone Light Show Competition",
    "date": "2026-10-09T16:29Z",
@@ -1716,14 +1872,6 @@
    "channel": "Deadline"
   },
   {
-   "url": "https://www.echtzeitkultur.org/2026/cyberdelia-c64-demo-maker-weekend/",
-   "title": "CYBERDELIA – C64 Demo Maker Weekend",
-   "date": "2026-10-01T06:15Z",
-   "summary": "On November 28-29 2026 , as part of the event series CYBERDELIA , and neatly at the same time as Transmission64 demoparty, we invite you to the space of Odenwilusenz in Beringen! You already have...",
-   "source": "Echtzeit (CH)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=4kPgw-MyPhw",
    "title": "Introdução à Demoscene",
    "date": "2026-09-29T01:58Z",
@@ -1772,14 +1920,6 @@
    "kind": "video",
    "video": "3ewqWhvMwH4",
    "channel": "Xenium"
-  },
-  {
-   "url": "https://scenesat.com/show/4651",
-   "title": "The Chip SID Show SceneSat Edition #22",
-   "date": "2026-09-27T18:05Z",
-   "summary": "It's time for the twentysecond episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
-   "source": "SceneSat",
-   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=kCAl4KImoaw",
@@ -1832,22 +1972,6 @@
    "channel": "Evoke"
   },
   {
-   "url": "https://www.echtzeitkultur.org/2026/report-graffathon-2026-coding-becomes-art/",
-   "title": "Report: Graffathon 2026 – Coding becomes Art",
-   "date": "2026-09-13T15:25Z",
-   "summary": "The 2026 Bern Graffathon took place in a special atmosphere, namely in the premises of an art studio where primarily visual art is produced. «Coding goes Art» was the motto of this edition, which was...",
-   "source": "Echtzeit (CH)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.echtzeitkultur.org/2026/grade-in-paris-an-event-co-organised-by-echtzeit-the-cookie-collective-and-doc-paris/",
-   "title": "GRADE in Paris: An event co-organised by Echtzeit, the Cookie Collective and DOC Paris",
-   "date": "2026-09-05T08:41Z",
-   "summary": "Research meets Art meets Free Knowledge meets Activism meets Institutions Too often our different groups work in silos, follow completely different ways of working and still all have the same goal:...",
-   "source": "Echtzeit (CH)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=NfFp2dBm40g",
    "title": "Skipp / Urban Pulse live #Xenium24",
    "date": "2026-09-04T22:43Z",
@@ -1898,14 +2022,6 @@
    "channel": "Inigo Quilez"
   },
   {
-   "url": "https://www.echtzeitkultur.org/2026/report-demoshow-at-chaos-jetzt-14-in-bern-august-8th-chaostreff-bern/",
-   "title": "Report: Demoshow at chaos.jetzt #14 in Bern, August 8th, Chaostreff Bern",
-   "date": "2026-09-04T15:27Z",
-   "summary": "chaos.jetzt is the community platform for young hackers between 18 and 25 – so it was rather exciting to be invited to talk a little about the demoscene! But... How would one go about presenting the...",
-   "source": "Echtzeit (CH)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=zNW3Kxxcs3E",
    "title": "Evoke 2026 Aftermovie",
    "date": "2026-08-28T12:46Z",
@@ -1914,80 +2030,6 @@
    "kind": "video",
    "video": "zNW3Kxxcs3E",
    "channel": "Evoke"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=yj8Gu6kAQbY",
-   "title": "Evoke 2026",
-   "date": "2026-08-23T00:08Z",
-   "summary": "",
-   "source": "YouTube, Evoke",
-   "kind": "video",
-   "video": "yj8Gu6kAQbY",
-   "channel": "Evoke"
-  },
-  {
-   "url": "https://gotpapers.scene.org/?p=4301",
-   "title": "HBH Letters Collection Vol. 1",
-   "date": "2026-05-22T14:41Z",
-   "summary": "Finally, we managed to put up the first installment of scans from the collection of Norwegian C64 & Amiga scener HBH (a.k.a. Sorry Morry, a.k.a. ZTH), who had kindly sent it to us back in 2023....",
-   "source": "Got Papers?",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.birdie.org/minecraftbingo/",
-   "title": "Minecraft-bingo",
-   "date": "2026-05-14T11:58Z",
-   "summary": "https://minecraftbingo.com/?s=2-0-0-5_61161 Server: 195.42.110.48",
-   "source": "Birdie (SE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.scene.hu/2026/05/13/budapest-micro-vol-3-elmenybeszamolo/",
-   "title": "Budapest Micro Vol.3 élménybeszámoló",
-   "date": "2026-05-13T19:58Z",
-   "summary": "Március 28-án egy kellemes tavaszias szombati délutánon az Erzsébet híd pesti hídfőjénél lévő Három Holló kávéházban kezdtek gyülekezni a retro videojátékokat (és zenéjüket), illetve a demoscene...",
-   "source": "Scene.hu (HU)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.birdie.org/birdie-arsmote-2026/",
-   "title": "Birdie – årsmöte 2026",
-   "date": "2026-03-15T11:12Z",
-   "summary": "Lördag den 28e mars, klockan 14:00 är det dags för årsmöte. Vi behöver en ny kassör, är du intressearad? Hör av dig till gabriel.fornaeus@birdie.org i så fall. Mötet kommer att hållas på Uppsala...",
-   "source": "Birdie (SE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://instanssi.org/2026#208",
-   "title": "Instanssi 2026 tulokset arkistossa!",
-   "date": "2026-03-02T07:47Z",
-   "summary": "Instanssin 2026 kompoentryt, videotallenteet ja tulokset löytyvät nyt uudistetusta arkistosta ! Tarjolla on myös perinteinen results.txt.",
-   "source": "Instanssi (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://instanssi.org/2026#207",
-   "title": "Instanssi 2026 on ohi, anna palautetta! / Instanssi 2026 is over, give feedback!",
-   "date": "2026-03-01T10:46Z",
-   "summary": "Instanssi 2026 on nyt päättymässä! Muistakaa pakata kaikki tavaranne ja siivota jälkenne, ja kulkekaa varovasti liukkaalla säässä! Palautelomake on nyt avattu! Voit vastata kävijäpalautteeseen, jos...",
-   "source": "Instanssi (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://instanssi.org/2026#206",
-   "title": "Muistakaa äänestää !! // Remember To Vote !!",
-   "date": "2026-02-28T22:50Z",
-   "summary": "Äänestysaikaa klo 08:00 asti, muistakaa äänestää suosikkejanne kompomaatissa https://instanssi.org/kompomaatti/25/",
-   "source": "Instanssi (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://instanssi.org/2026#205",
-   "title": "Varjostin jammailua myöhäisillassa! // Shader jamming in the dark of the night",
-   "date": "2026-02-27T20:09Z",
-   "summary": "Aloitellaan puolenyön maissa. Tsekkaa lisätiedot ja osallistumisohjeet: https://instanssi.org/2026/ohjelma/#296 Check out Compo recordings from Youtube Summamutikka:...",
-   "source": "Instanssi (FI)",
-   "kind": "news"
   }
  ]
 }

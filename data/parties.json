@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-19T10:54Z",
+ "checked": "2026-12-20T10:57Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1359,6 +1359,18 @@
    "url": "https://www.demoparty.net/experience/experience-2026"
   },
   {
+   "id": "vintage-computing-carinthia-42",
+   "name": "Vintage Computing Carinthia $42",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "cc": "AT",
+   "country": "Austria",
+   "city": "Klagenfurt am Wörthersee",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-42"
+  },
+  {
    "id": "dream210-2026",
    "name": "Dream210 2026",
    "start": "2026-12-27",
@@ -1615,7 +1627,8 @@
    "city": "United Kingdom",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/nova/nova-2027"
+   "url": "https://www.demoparty.net/nova/nova-2027",
+   "website": "http://novaparty.org/"
   },
   {
    "id": "furulund-party-2027",
