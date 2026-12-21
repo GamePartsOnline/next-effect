@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T11:00Z",
+ "checked": "2026-12-21T13:21Z",
  "count": 240,
  "items": [
   {
@@ -361,6 +361,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107624.png",
    "source": "pouet.net",
    "credit": "Image : Adept, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107627",
+   "name": "Merry Christmas 2026",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107627.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -1165,6 +1177,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107532.png",
    "source": "pouet.net",
    "credit": "Image : Italian bad boys, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107628",
+   "name": "Fusion",
+   "group": "Arkham",
+   "party": "",
+   "year": "0",
+   "type": "intro",
+   "date": "1993-00-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107628.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Arkham, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107534",
@@ -2854,30 +2878,6 @@
    "year": "0",
    "type": "intro",
    "date": "1988-10-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=53566",
-   "name": "Soundtracker IX Intro",
-   "group": "Doctor Mabuse Orgasm Crackings",
-   "party": "",
-   "year": "1988",
-   "type": "intro",
-   "date": "1988-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=22959",
-   "name": "Dark Side",
-   "group": "The Dominators",
-   "party": "",
-   "year": "0",
-   "type": "cracktro",
-   "date": "1988-07-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

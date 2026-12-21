@@ -1,7 +1,74 @@
 {
- "checked": "2026-12-20T10:58Z",
+ "checked": "2026-12-21T13:19Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00142-EN.html",
+   "title": "Blog: Datagubbe on the THEA1200",
+   "date": "2026-12-21T08:51Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00141-EN.html",
+   "title": "Datatype: WarpPNG 45.28",
+   "date": "2026-12-21T08:37Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1XznJnl86HA",
+   "title": "Binding of Isaac: Bloody Mary Challenge attempts",
+   "date": "2026-12-21T04:07Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "1XznJnl86HA",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107627",
+   "title": "Merry Christmas 2026",
+   "date": "2026-12-21T00:12Z",
+   "summary": "demo / Playstation",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Merry Christmas 2026",
+   "group": "",
+   "type": "demo",
+   "platform": "Playstation",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107627.png",
+   "video": "x96k7S0fZ4o",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/disco-1-0.html",
+   "title": "Disco 1.0 | PPA.pl",
+   "date": "2026-12-20T18:59Z",
+   "summary": "Disco to nowy menedżer plików i pulpit dla systemu AmigaOS. Można z niego korzystać równolegle z systemowym środowiskiem Workbench lub całkowicie je zastąpić. Disco oferuje: Listery: okna z...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6KkRIRPIqow",
+   "title": "Binding of Isaac: Bloody Mary Challenge attempts",
+   "date": "2026-12-20T13:30Z",
+   "summary": "",
+   "source": "YouTube, psenough",
+   "kind": "video",
+   "video": "6KkRIRPIqow",
+   "channel": "psenough"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amilux-nowy-program-do-modelowania-i-renderowania-grafiki-3d.html",
+   "title": "Amilux - nowy program do modelowania i renderowania grafiki 3D | PPA.pl",
+   "date": "2026-12-20T11:18Z",
+   "summary": "AmiLux to napisany od podstaw program do tworzenia grafiki trójwymiarowej z wbudowanym raytracerem. Aplikacja umożliwia modelowanie obiektów 3D, tworzenie realistycznych scen oraz przygotowywanie...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
   {
    "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1797757013&ucat=1&ct=nowinki",
    "title": "Kto odświeża Bajtki i inne pisma?",
@@ -90,12 +157,12 @@
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107625",
-   "title": "General Eight (sequencer)",
+   "title": "General Eight (midi sequencer)",
    "date": "2026-12-19T18:36Z",
    "summary": "demotool / Amiga OCS/ECS",
    "source": "pouet.net",
    "kind": "prod",
-   "name": "General Eight (sequencer)",
+   "name": "General Eight (midi sequencer)",
    "group": "",
    "type": "demotool",
    "platform": "Amiga OCS/ECS",
@@ -1740,14 +1807,6 @@
    "channel": "psenough"
   },
   {
-   "url": "https://www.demoparty.net/inercia/inercia-2026/news/1933-theme-for-this-year-tempo.html",
-   "title": "Inércia 2026: Theme for this year \"tempo\"",
-   "date": "2026-10-28T14:37Z",
-   "summary": "The theme at Inércia this year is “tempo”, Portuguese word that can mean both the weather, time itself or compass timming of things. Got an idea? You still have 1 month to finish your entries. See...",
-   "source": "demoparty.net",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=7a1JGZkna34",
    "title": "Vlog | What's up October 2026",
    "date": "2026-10-27T16:08Z",
@@ -1756,30 +1815,6 @@
    "kind": "video",
    "video": "7a1JGZkna34",
    "channel": "psenough"
-  },
-  {
-   "url": "https://scenesat.com/show/4654",
-   "title": "The Chip SID Show SceneSat Edition #23",
-   "date": "2026-10-25T19:00Z",
-   "summary": "It's time for the twentythird episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
-   "source": "SceneSat",
-   "kind": "news"
-  },
-  {
-   "url": "https://scenesat.com/show/4655",
-   "title": "Soothing Sounds",
-   "date": "2026-10-24T18:00Z",
-   "summary": "Come join Steph as we listen to some comfy old favorites for maximum warm fuzzies.",
-   "source": "SceneSat",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.demoparty.net/news/1932-new-server-more-self-reliance.html",
-   "title": "New Server, More Self-Reliance & Faster Search",
-   "date": "2026-10-20T05:40Z",
-   "summary": "After more than 1½ years without updates to demoparty.net, once Evoke 2026 was wrapped up it was about time to finally show a little bit of love to the site. Today, we completed the move to a new...",
-   "source": "demoparty.net",
-   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=F9-6dBjZwiA",
@@ -2010,26 +2045,6 @@
    "kind": "video",
    "video": "2gN7RC1OoTU",
    "channel": "Xenium"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=qzIFpSIrVck",
-   "title": "Distorting space with sine functions #maths #math #mathematics",
-   "date": "2026-09-04T20:42Z",
-   "summary": "",
-   "source": "YouTube, Inigo Quilez",
-   "kind": "video",
-   "video": "qzIFpSIrVck",
-   "channel": "Inigo Quilez"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=zNW3Kxxcs3E",
-   "title": "Evoke 2026 Aftermovie",
-   "date": "2026-08-28T12:46Z",
-   "summary": "",
-   "source": "YouTube, Evoke",
-   "kind": "video",
-   "video": "zNW3Kxxcs3E",
-   "channel": "Evoke"
   }
  ]
 }
