@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T13:21Z",
+ "checked": "2026-12-22T12:54Z",
  "count": 240,
  "items": [
   {
@@ -373,6 +373,78 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107627.png",
    "source": "pouet.net",
    "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107638",
+   "name": "Before Christmas",
+   "group": "Agima",
+   "party": "",
+   "year": "0",
+   "type": "64k",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107638.png",
+   "source": "pouet.net",
+   "credit": "Image : Agima, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107637",
+   "name": "Christmas",
+   "group": "mudlord",
+   "party": "",
+   "year": "0",
+   "type": "64k",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107637.jpg",
+   "source": "pouet.net",
+   "credit": "Image : mudlord, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107636",
+   "name": "Demo for Xeno",
+   "group": "Triumph",
+   "party": "",
+   "year": "0",
+   "type": "demo, game",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107636.png",
+   "source": "pouet.net",
+   "credit": "Image : Triumph, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107634",
+   "name": "Santa Claus Fever",
+   "group": "Nah-Kolor",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107634.png",
+   "source": "pouet.net",
+   "credit": "Image : Nah-Kolor, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107631",
+   "name": "Commodore Christmas Demo 2026",
+   "group": "Censor Design",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107631.png",
+   "source": "pouet.net",
+   "credit": "Image : Censor Design, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107629",
+   "name": "MMSCII",
+   "group": "Monarchy",
+   "party": "",
+   "year": "0",
+   "type": "dentro",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107629.png",
+   "source": "pouet.net",
+   "credit": "Image : Monarchy, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -1186,7 +1258,7 @@
    "year": "0",
    "type": "intro",
    "date": "1993-00-15",
-   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107628.jpg",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107628.gif",
    "source": "pouet.net",
    "credit": "Image : Arkham, via pouet.net"
   },
@@ -1201,6 +1273,42 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107534.png",
    "source": "pouet.net",
    "credit": "Image : Italian bad boys, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107635",
+   "name": "First Demo",
+   "group": "Dream",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "1992-00-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107635.png",
+   "source": "pouet.net",
+   "credit": "Image : Dream, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107632",
+   "name": "Anthrox Demo Compact 21",
+   "group": "Anthrox",
+   "party": "",
+   "year": "0",
+   "type": "demopack",
+   "date": "1991-03-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107632.png",
+   "source": "pouet.net",
+   "credit": "Image : Anthrox, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107633",
+   "name": "Anthrox Demo Compact 18",
+   "group": "Anthrox",
+   "party": "",
+   "year": "0",
+   "type": "demopack",
+   "date": "1990-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107633.png",
+   "source": "pouet.net",
+   "credit": "Image : Anthrox, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107531",
@@ -1237,6 +1345,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107529.png",
    "source": "pouet.net",
    "credit": "Image : Knight Hawks, Italian bad boys, Digital Technology, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107630",
+   "name": "doom.gif",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "game, wild",
+   "date": "2026-12-15",
+   "screenshot": "",
+   "source": "pouet.net",
+   "credit": "Source : pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107387",
@@ -2758,126 +2878,6 @@
    "year": "1989",
    "type": "cracktro",
    "date": "1989-11-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=19082",
-   "name": "soundtracker v2.4 intro",
-   "group": "Spreadpoint",
-   "party": "Alpha flight & Vision factory & Powerslaves copy party",
-   "year": "1989",
-   "type": "demo",
-   "date": "1989-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=19056",
-   "name": "Intro for Soundtracker v2.3",
-   "group": "Spreadpoint",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1989-05-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=46787",
-   "name": "All Music Of The Last Ninja 2",
-   "group": "quartet",
-   "party": "",
-   "year": "1989",
-   "type": "demo",
-   "date": "1989-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=27651",
-   "name": "BBC Digi-music",
-   "group": "Bad Brew Crew",
-   "party": "",
-   "year": "1989",
-   "type": "demo",
-   "date": "1989-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=74361",
-   "name": "Soundtracker Collection V1.0",
-   "group": "Access",
-   "party": "",
-   "year": "0",
-   "type": "demopack, demotool",
-   "date": "1989-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=74095",
-   "name": "Soundtracker Disk V1.0 Intro",
-   "group": "Election, D.I.E.D.",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1989-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=89899",
-   "name": "Antares Soundtrack",
-   "group": "Desaster Area",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1988-12-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=73597",
-   "name": "Soundtracker Collection",
-   "group": "Happy Cracking Service",
-   "party": "",
-   "year": "0",
-   "type": "demopack, demotool",
-   "date": "1988-12-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=35982",
-   "name": "Absolute Music",
-   "group": "Microsystems Digital Technologies",
-   "party": "",
-   "year": "1988",
-   "type": "demo",
-   "date": "1988-11-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=89219",
-   "name": "Acid for President",
-   "group": "Anthrax",
-   "party": "",
-   "year": "0",
-   "type": "intro",
-   "date": "1988-10-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

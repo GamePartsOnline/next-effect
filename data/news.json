@@ -1,7 +1,188 @@
 {
- "checked": "2026-12-21T13:19Z",
+ "checked": "2026-12-22T12:52Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.pouet.net/prod.php?which=107638",
+   "title": "Before Christmas (Agima)",
+   "date": "2026-12-22T12:24Z",
+   "summary": "64k / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Before Christmas",
+   "group": "Agima",
+   "type": "64k",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107638.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00155-EN.html",
+   "title": "Christmas-shoot 'em up: Christmas Defender",
+   "date": "2026-12-22T12:20Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00154-EN.html",
+   "title": "'Skins' for AmigaOS 3 window frames: SkinPatch 1.7",
+   "date": "2026-12-22T12:17Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00153-EN.html",
+   "title": "3D puzzle game: Oro Cade 1.1.2 with christmas mode",
+   "date": "2026-12-22T12:12Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00152-EN.html",
+   "title": "Lumi-DataTypes: Audio, AVIF, HEIC and LumiSound",
+   "date": "2026-12-22T12:06Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/releasefetcher.html",
+   "title": "ReleaseFetcher | PPA.pl",
+   "date": "2026-12-22T11:14Z",
+   "summary": "ReleaseFetcher to program napisany w Hollywood, korzystający z interfesju MUI, który pozwala pobrać wybrany plik z sekcji releases ze strony dowolnego projektu na GitHub. Wystarczy wpisać adres...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/power-1-1-3.html",
+   "title": "Power$ 1.1.3 | PPA.pl",
+   "date": "2026-12-22T08:44Z",
+   "summary": "Grupa XTeam Game opublikowała aktualizację gry \"POWER$\", nowej izometrycznej gry strategiczno-ekonomicznej. Tytuł powstaje w środowisku AmiBlitz3 i nawiązuje do klasycznych symulacji menedżerskich z...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amimaps-0-1-1-mapy-openstreetmap-w-oknie-workbencha.html",
+   "title": "AmiMaps 0.1.1 - mapy OpenStreetMap w oknie Workbencha | PPA.pl",
+   "date": "2026-12-22T08:10Z",
+   "summary": "AmiMaps to nowa przeglądarka map OpenStreetMap dla AmigaOS 3.2. Mapa otwiera się w oknie na ekranie Workbencha. Przesuwana jest myszą, a skalę zmieniać można kółkiem albo podwójnym kliknięciem....",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/thea1200-w-pelni-odblokowana.html",
+   "title": "TheA1200 w pełni odblokowana! | PPA.pl",
+   "date": "2026-12-22T08:02Z",
+   "summary": "Wystarczy plik .cfg i darmowe narzędzie. To przełom dla wszystkich posiadaczy THE A1200. Wygląda na to, że dni ograniczenia do fabrycznej konfiguracji sprzętowej (nie)oficjalnie dobiegły końca....",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107637",
+   "title": "Christmas (mudlord)",
+   "date": "2026-12-22T06:16Z",
+   "summary": "64k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Christmas",
+   "group": "mudlord",
+   "type": "64k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107637.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107636",
+   "title": "Demo for Xeno (Triumph)",
+   "date": "2026-12-21T23:36Z",
+   "summary": "demo / Amiga AGA",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Demo for Xeno",
+   "group": "Triumph",
+   "type": "demo",
+   "platform": "Amiga AGA",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107636.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107634",
+   "title": "Santa Claus Fever (Nah-Kolor)",
+   "date": "2026-12-21T22:20Z",
+   "summary": "demo / Amiga AGA",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Santa Claus Fever",
+   "group": "Nah-Kolor",
+   "type": "demo",
+   "platform": "Amiga AGA",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107634.png",
+   "video": "Qw78XFnJAlo",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/852/1-555-ascii-clip-art-special-new-collection-by-mortimer-twang",
+   "title": "1-555-ASCII Clip Art Special - new collection by Mortimer Twang",
+   "date": "2026-12-21T21:38Z",
+   "summary": "Amiga music & ASCII art veteran Mortimer Twang is back on the Divine Stylers label with a new collection of lovely ASCII clip arts and doodles. Enjoy the fresh styles at asciiarena.se ! [ Submitted...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107631",
+   "title": "Commodore Christmas Demo 2026 (Censor Design)",
+   "date": "2026-12-21T21:30Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Commodore Christmas Demo 2026",
+   "group": "Censor Design",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107631.png",
+   "video": "WyNwOSzWPzM",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/851/meteoriks-2027-award-recommendations-open",
+   "title": "Meteoriks 2027 award recommendations open",
+   "date": "2026-12-21T20:35Z",
+   "summary": "The Meteoriks awards are back again to honour the best productions of the year 2026. Until 23:59 on Sunday, January 17th, you can suggest any production of...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107630",
+   "title": "doom.gif",
+   "date": "2026-12-21T19:45Z",
+   "summary": "game / Linux",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "doom.gif",
+   "group": "",
+   "type": "game",
+   "platform": "Linux",
+   "screenshot": "",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107629",
+   "title": "MMSCII (Monarchy)",
+   "date": "2026-12-21T17:11Z",
+   "summary": "dentro / C16/116/plus4",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "MMSCII",
+   "group": "Monarchy",
+   "type": "dentro",
+   "platform": "C16/116/plus4",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107629.png",
+   "video": "PnlD4KIpUB8",
+   "pouet_checked": true
+  },
   {
    "url": "https://www.amiga-news.de/en/news/AN-2026-12-00142-EN.html",
    "title": "Blog: Datagubbe on the THEA1200",
@@ -1497,30 +1678,6 @@
    "kind": "news"
   },
   {
-   "url": "https://news.scene.org/news/828/the-chip-sid-show-scenesat-edition-25-with-max-hall",
-   "title": "The Chip SID Show SceneSat Edition #25 with Max Hall",
-   "date": "2026-12-01T20:36Z",
-   "summary": "27 Dec 2026, 20:00 CET – 21:03 CET Audio · Channel: main It's time for the twentyfifth episode of the SceneSat edition of the Chip SID Show! All...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/827/demoscene-report-30-november-2026",
-   "title": "Demoscene Report 30 November 2026",
-   "date": "2026-11-30T22:58Z",
-   "summary": "All of the latest news, links and releases from the active demoscene community, this week with special focus on the releases from Polish Atari party Silly Venture Winter Edition, Syntax down-under in...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/826/making-of-t-973",
-   "title": "Making of T+973",
-   "date": "2026-11-30T21:05Z",
-   "summary": "Ahoi friend, Are you in love with the modern 1kb category, curious or even don't get the appeal of that category, the making of T+973 might be for you. http://www.p01.org/T+973/...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=emsAT4fpHmA",
    "title": "Empires - Live @ Revision 2024",
    "date": "2026-11-30T19:10Z",
@@ -1541,38 +1698,6 @@
    "channel": "psenough"
   },
   {
-   "url": "https://news.scene.org/news/825/what-s-new-since-the-redesign",
-   "title": "What's new since the redesign",
-   "date": "2026-11-30T08:16Z",
-   "summary": "Three weeks after the new look, here’s what else changed and what’s in it for you. Parties that fit you “For you” on the homepage : logged in, you get three party...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.demoparty.net/news/1937-what-s-new-since-the-redesign.html",
-   "title": "What's new since the redesign",
-   "date": "2026-11-30T07:50Z",
-   "summary": "Three weeks after the new look, here’s what else changed and what’s in it for you. Parties that fit you “For you” on the homepage : logged in, you get three party suggestions, each with a reason....",
-   "source": "demoparty.net",
-   "kind": "news"
-  },
-  {
-   "url": "https://scenesat.com/show/4660",
-   "title": "The Chip SID Show SceneSat Edition #24",
-   "date": "2026-11-29T19:00Z",
-   "summary": "It's time for the twentyfourth episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
-   "source": "SceneSat",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.commodoreplus.org/2026/11/dezeni-land.html",
-   "title": "Dezeni Land",
-   "date": "2026-11-28T18:45Z",
-   "summary": "Ryo vuelve a la carga y después de la segunda parte La Princesa Tomate y el Mundo de la Ensalada , esta vez nos trae la conversión y traducción de la precuela, cambiando de escenario, esta vez un...",
-   "source": "Commodore Plus (ES)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=E5WScml4Xm0",
    "title": "\"Forever We Shine\" by Radiance",
    "date": "2026-11-23T13:20Z",
@@ -1581,14 +1706,6 @@
    "kind": "video",
    "video": "E5WScml4Xm0",
    "channel": "Silly Venture"
-  },
-  {
-   "url": "https://www.commodoreplus.org/2026/11/la-princesa-tomate-en-el-reino-de-la.html",
-   "title": "La Princesa Tomate en el Reino de la Ensalada",
-   "date": "2026-11-23T07:26Z",
-   "summary": "Ryo ha dado a conocer la conversión para Commodore 64 de La Princesa Tomate en el Reino de la Ensalada (conocido originalmente en Japón como Salad no Kuni no Tomato Hime ), una de las aventuras...",
-   "source": "Commodore Plus (ES)",
-   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=peUuci2G2mA",
@@ -1661,14 +1778,6 @@
    "channel": "Silly Venture"
   },
   {
-   "url": "https://www.demoparty.net/transmission64/transmission64-2026/news/1935-register-and-upload-for-transmission64.html",
-   "title": "Transmission64 2026: Register and Upload for Transmission64 now",
-   "date": "2026-11-21T16:31Z",
-   "summary": "The Transmission64 party system for the upcoming 2026 edition is up and running at https://t64.to/register . Grab your access & vote key by either sending an email to keys@transmission64.com or use...",
-   "source": "demoparty.net",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=d1BkjrtTyaE",
    "title": "Demoscene Report 18 November 2026",
    "date": "2026-11-18T16:00Z",
@@ -1697,14 +1806,6 @@
    "kind": "video",
    "video": "gslwidZlNSM",
    "channel": "psenough"
-  },
-  {
-   "url": "https://www.demoparty.net/news/1934-design-refresh.html",
-   "title": "Design refresh",
-   "date": "2026-11-08T16:34Z",
-   "summary": "The design of demoparty.net has served us for many years, and it is due for a refresh. We have started tidying things up: one set of colours, a calmer map, a friendlier edit area, and a proper dark...",
-   "source": "demoparty.net",
-   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=9tzB6YcGOV0",
