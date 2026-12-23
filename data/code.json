@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T12:54Z",
+ "checked": "2026-12-23T12:33Z",
  "count": 240,
  "items": [
   {
@@ -445,6 +445,30 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107629.png",
    "source": "pouet.net",
    "credit": "Image : Monarchy, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107641",
+   "name": "Powerzone Revival 2026",
+   "group": "Powerzone",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107641.png",
+   "source": "pouet.net",
+   "credit": "Image : Powerzone, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107639",
+   "name": "Sol Invictus (Ave)",
+   "group": "Anksai Collective",
+   "party": "",
+   "year": "0",
+   "type": "64k",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107639.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Anksai Collective, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -2854,30 +2878,6 @@
    "year": "0",
    "type": "bbstro",
    "date": "1990-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=101794",
-   "name": "dark side BBS (2b)",
-   "group": "ANSI Creators in Demand",
-   "party": "",
-   "year": "0",
-   "type": "bbstro",
-   "date": "1990-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=60974",
-   "name": "8 Channel Soundtracker Intro",
-   "group": "Shining 8",
-   "party": "",
-   "year": "1989",
-   "type": "cracktro",
-   "date": "1989-11-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

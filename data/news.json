@@ -1,7 +1,75 @@
 {
- "checked": "2026-12-22T12:52Z",
+ "checked": "2026-12-23T12:31Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amigados-przygoda-z-wierszem-polecen-nowa-gra-na-ppa-pl.html",
+   "title": "AmigaDOS - przygoda z wierszem poleceń: nowa gra na PPA.pl | PPA.pl",
+   "date": "2026-12-23T11:50Z",
+   "summary": "Marzec 1994. Przejmujesz Amigę 1200 po poprzednim właścicielu, a na biurku leży dyskietka z karteczką: \"Zacznij od ReadMe\". Tak zaczyna się AmigaDOS - przygoda z wierszem poleceń, nowa, edukacyjna...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107641",
+   "title": "Powerzone Revival 2026 (Powerzone)",
+   "date": "2026-12-23T10:26Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Powerzone Revival 2026",
+   "group": "Powerzone",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107641.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/emu68-z-obsluga-powerpc-powerpc-library-w-akcji-i-test-voxelspace-warpup.html",
+   "title": "Emu68 z obsługą PowerPC: powerpc.library w akcji i test VoxelSpace (WarpUP) | PPA.pl",
+   "date": "2026-12-23T06:31Z",
+   "summary": "Michał Schulz zaprezentował pierwszy oficjalny test uruchamiania aplikacji PowerPC w Emu68. Działająca powerpc.library, w dużej mierze oparta na pracach Dennisa van der Boona, obsługuje już zadania,...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00156-EN.html",
+   "title": "Operating system for the Amiga: First beta version of Serena OS",
+   "date": "2026-12-23T06:05Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/picasso96-3-7-0.html",
+   "title": "Picasso96 3.7.0 | PPA.pl",
+   "date": "2026-12-23T04:37Z",
+   "summary": "Firma Individual Computers przygotowała aktualizację sterowników graficznych P96. Główna zmiana to rozszerzenie mechanizmu blittingu o obsługę przezroczystego koloru w formatach nieplanarnych oraz...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/santastic-swiateczny-prezent.html",
+   "title": "Santastic - świąteczny prezent | PPA.pl",
+   "date": "2026-12-22T20:52Z",
+   "summary": "\"Santastic\" to gra Pawła \"Tukinema\" Tukatscha, która zadebiutowała rok temu i doczekała się fizycznego wydania nakładem wydawnictwa K&A. Wersja cyfrowa jest wciąż dostępna za kwotę 6 dolarów (netto)...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107639",
+   "title": "Sol Invictus (Ave) (Anksai Collective)",
+   "date": "2026-12-22T17:06Z",
+   "summary": "64k / JavaScript",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Sol Invictus (Ave)",
+   "group": "Anksai Collective",
+   "type": "64k",
+   "platform": "JavaScript",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107639.jpg",
+   "pouet_checked": true
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107638",
    "title": "Before Christmas (Agima)",
@@ -1635,46 +1703,6 @@
    "date": "2026-12-04T21:11Z",
    "summary": "Wywiad pierwotnie był umieszczony na nieistniejącej już stronie Classic Games Maniac w dniu 22 stycznia 2019 roku. Ile butów ma Jack, dlaczego nosi słuchawki i zbiera nuty? Skąd pomysł na gry Jet...",
    "source": "AtariOnline.pl (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/831/lodge-chromavoyage-released-for-iphone-and-ipad",
-   "title": "Lodge ChromaVoyage released for iPhone and iPad",
-   "date": "2026-12-04T17:21Z",
-   "summary": "Lodge Corporation has released Lodge ChromaVoyage , a free real-time audiovisual megademo for iPhone and iPad (iOS or iPadOS 17 and later). Designed and coded by Dinky Doodle, it takes its cue from...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/830/in-rcia-2026",
-   "title": "Inércia 2026",
-   "date": "2026-12-04T11:14Z",
-   "summary": "4 Dec – 6 Dec 2026 Event website: https://inercia.party Listen or watch on SceneSat · Full schedule",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.commodoreplus.org/2026/12/dezeni-world.html",
-   "title": "Dezeni World",
-   "date": "2026-12-04T07:07Z",
-   "summary": "Ryo vuelve al ataque y esta vez para regalarnos el cierre de la trilogía con este Dezeni World, que vuelve con el mismo parser que la primera parte, a la antigua usanza, escribiendo las acciones que...",
-   "source": "Commodore Plus (ES)",
-   "kind": "news"
-  },
-  {
-   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1796339176&ucat=1&ct=nowinki",
-   "title": "Wyniki ATASCII Compo 2026",
-   "date": "2026-12-03T23:06Z",
-   "summary": "W tegorocznej edycji ATASCII Compo, organizowanej od 6 lat przez Logikera z Austrii, wystawiono siedem grafik w kategorii klasycznej (bez podkolorowania) i jedną w kategorii multicolor...",
-   "source": "AtariOnline.pl (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/829/resuls-of-6th-atascii-compo-2026-are-available",
-   "title": "Resuls of 6th ATASCII Compo 2026 are available",
-   "date": "2026-12-02T19:23Z",
-   "summary": "The results of this years ATASCII compo are available. winning entry \"Art Deco Lovers\" by Odyn1ec ATASCII Compo results website ATASCII Compo results...",
-   "source": "news.scene.org",
    "kind": "news"
   },
   {
