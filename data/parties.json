@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-23T12:30Z",
+ "checked": "2026-12-24T12:39Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1701,6 +1701,18 @@
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/evoke/evoke-2027"
+  },
+  {
+   "id": "acqua-party-2027",
+   "name": "ACQUA Party 2027",
+   "start": "2027-08-27",
+   "end": "2027-08-29",
+   "cc": "DE",
+   "country": "Germany",
+   "city": "Vreden",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/acqua-party/acqua-party-2027"
   },
   {
    "id": "jumalauta-2027",
