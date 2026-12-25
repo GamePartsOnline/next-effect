@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-24T12:39Z",
+ "checked": "2026-12-25T12:26Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1384,6 +1384,21 @@
    "website": "https://dream210.party/"
   },
   {
+   "id": "bepisdata-2027",
+   "name": "Bepisdata 2027",
+   "start": "2027-01-01",
+   "end": "2027-01-05",
+   "cc": "",
+   "country": "",
+   "city": "",
+   "online": true,
+   "status": [
+    "online"
+   ],
+   "url": "https://www.demoparty.net/unique-event/bepisdata-2027",
+   "website": "https://bepisdata.retroscene.org/"
+  },
+  {
    "id": "beacon-2027",
    "name": "Beacon 2027",
    "start": "2027-01-02",
@@ -1627,8 +1642,7 @@
    "city": "United Kingdom",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/nova/nova-2027",
-   "website": "http://novaparty.org/"
+   "url": "https://www.demoparty.net/nova/nova-2027"
   },
   {
    "id": "furulund-party-2027",
