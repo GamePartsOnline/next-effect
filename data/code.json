@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:28Z",
+ "checked": "2026-12-26T11:51Z",
  "count": 240,
  "items": [
   {
@@ -601,6 +601,42 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107652.png",
    "source": "pouet.net",
    "credit": "Image : Tristar & Red Sector Inc., via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107663",
+   "name": "Plus 8",
+   "group": "Amiga Birthday Committee",
+   "party": "",
+   "year": "0",
+   "type": "intro",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107663.png",
+   "source": "pouet.net",
+   "credit": "Image : Amiga Birthday Committee, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107662",
+   "name": "A Sad Holy Hippy",
+   "group": "Platon",
+   "party": "",
+   "year": "0",
+   "type": "64k",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107662.png",
+   "source": "pouet.net",
+   "credit": "Image : Platon, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107661",
+   "name": "FAIRTHWERK presents WAVEWERK – Pushing the Limits of SID",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107661.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -1345,6 +1381,54 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00059/00059280.jpg",
    "source": "pouet.net",
    "credit": "Image : Fit, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107660",
+   "name": "Francuski Piesek II",
+   "group": "Fraction",
+   "party": "Stary Piernik",
+   "year": "2012",
+   "type": "demo",
+   "date": "2012-04-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107660.png",
+   "source": "pouet.net",
+   "credit": "Image : Fraction, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107659",
+   "name": "Pytanie do Raf'a",
+   "group": "",
+   "party": "Stary Piernik",
+   "year": "2012",
+   "type": "demo",
+   "date": "2012-04-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107659.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107658",
+   "name": "Piernik 7 Intro",
+   "group": "",
+   "party": "Stary Piernik",
+   "year": "2012",
+   "type": "demo",
+   "date": "2012-04-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107658.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107657",
+   "name": "Ewolucja Kisiela",
+   "group": "",
+   "party": "Stary Piernik",
+   "year": "2012",
+   "type": "demo",
+   "date": "2012-04-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107657.png",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=12039",
@@ -2794,90 +2878,6 @@
    "year": "1993",
    "type": "demo",
    "date": "1993-07-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=22456",
-   "name": "Believe the Music",
-   "group": "Redlite Crew",
-   "party": "",
-   "year": "1993",
-   "type": "demo",
-   "date": "1993-02-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=78796",
-   "name": "DNA Chiptunes 1",
-   "group": "Legacy",
-   "party": "",
-   "year": "0",
-   "type": "64k, musicdisk",
-   "date": "1993-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=76261",
-   "name": "afl-dist side board",
-   "group": "",
-   "party": "",
-   "year": "0",
-   "type": "4k, bbstro",
-   "date": "1993-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=48780",
-   "name": "Dark Side BBS",
-   "group": "The Orb",
-   "party": "",
-   "year": "0",
-   "type": "bbstro",
-   "date": "1993-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=35268",
-   "name": "Awake on the Wild Side",
-   "group": "Comic Pirates",
-   "party": "",
-   "year": "1992",
-   "type": "demo",
-   "date": "1992-03-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=64335",
-   "name": "AY Music Demo 2",
-   "group": "Tom",
-   "party": "",
-   "year": "0",
-   "type": "demo",
-   "date": "1992-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=101990",
-   "name": "The Hard-Scroll Soundtrack Demo",
-   "group": "Hydroxid",
-   "party": "",
-   "year": "0",
-   "type": "demo",
-   "date": "1992-00-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"

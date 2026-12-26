@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:27Z",
+ "checked": "2026-12-26T11:50Z",
  "items": [
   {
    "url": "https://www.pouet.net/prod.php?which=107621",
@@ -540,6 +540,90 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00075/00075959.gif",
    "source": "pouet.net",
    "credit": "Image : Masters Of The Art Experience, via pouet.net"
+  },
+  {
+   "url": "https://csdb.dk/release/?id=266968&rss",
+   "name": "Target Plus [lightgun] by DDM (2026)",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "C64 GFX",
+   "date": "2026-12-26",
+   "screenshot": "",
+   "source": "csdb.dk",
+   "credit": "Source : csdb.dk"
+  },
+  {
+   "url": "https://csdb.dk/release/?id=258066&rss",
+   "name": "Quarx +D by Cracker Force Nijmegen (2025)",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "C64 GFX",
+   "date": "2026-12-26",
+   "screenshot": "",
+   "source": "csdb.dk",
+   "credit": "Source : csdb.dk"
+  },
+  {
+   "url": "https://csdb.dk/release/?id=258226&rss",
+   "name": "Quarx +D (fix) by Cracker Force Nijmegen (2025)",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "C64 GFX",
+   "date": "2026-12-26",
+   "screenshot": "",
+   "source": "csdb.dk",
+   "credit": "Source : csdb.dk"
+  },
+  {
+   "url": "https://csdb.dk/release/?id=266963&rss",
+   "name": "Maniac Mansion and Zak McKracken V6 [1351 mouse] [german] by Binary Legends (2026)",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "C64 GFX",
+   "date": "2026-12-26",
+   "screenshot": "",
+   "source": "csdb.dk",
+   "credit": "Source : csdb.dk"
+  },
+  {
+   "url": "https://csdb.dk/release/?id=266962&rss",
+   "name": "Maniac Mansion and Zak McKracken V4 [1351 mouse] by Binary Legends (2026)",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "C64 GFX",
+   "date": "2026-12-26",
+   "screenshot": "",
+   "source": "csdb.dk",
+   "credit": "Source : csdb.dk"
+  },
+  {
+   "url": "https://csdb.dk/release/?id=266964&rss",
+   "name": "Mad Octapolis by The Mad Monks (1988)",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "C64 GFX",
+   "date": "2026-12-26",
+   "screenshot": "",
+   "source": "csdb.dk",
+   "credit": "Source : csdb.dk"
+  },
+  {
+   "url": "https://zxart.ee/rus/avtory/e/evgen/s-nastupajuschim-2027/",
+   "name": "С наступающим 2027!",
+   "group": "",
+   "party": "",
+   "year": "2026",
+   "type": "ZX Spectrum GFX",
+   "date": "2026-12-25",
+   "screenshot": "",
+   "source": "zxart.ee",
+   "credit": "Source : zxart.ee"
   },
   {
    "url": "https://csdb.dk/release/?id=266916&rss",
@@ -2796,90 +2880,6 @@
    "screenshot": "",
    "source": "zxart.ee",
    "credit": "Source : zxart.ee"
-  },
-  {
-   "url": "https://zxart.ee/rus/avtory/m/mborik/stay-chiptuned-ts-remix/",
-   "name": "Stay Chiptuned! [TS Remix]",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "ZX Spectrum GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "zxart.ee",
-   "credit": "Source : zxart.ee"
-  },
-  {
-   "url": "https://csdb.dk/release/?id=266687&rss",
-   "name": "Space Harrier Arcade [scpu] by Jpl (2026)",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "C64 GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "csdb.dk",
-   "credit": "Source : csdb.dk"
-  },
-  {
-   "url": "https://csdb.dk/release/?id=104953&rss",
-   "name": "Sacred Intro 10 by Sacred (1993)",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "C64 GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "csdb.dk",
-   "credit": "Source : csdb.dk"
-  },
-  {
-   "url": "https://csdb.dk/release/?id=104954&rss",
-   "name": "Sacred Intro 03 by Sacred (1993)",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "C64 GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "csdb.dk",
-   "credit": "Source : csdb.dk"
-  },
-  {
-   "url": "https://csdb.dk/release/?id=266682&rss",
-   "name": "Rootkit by Strate (2026)",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "C64 GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "csdb.dk",
-   "credit": "Source : csdb.dk"
-  },
-  {
-   "url": "https://zxart.ee/rus/avtory/m/mborik/romulus-3-rom-di-prisco-cover/",
-   "name": "Romulus 3 [Rom Di Prisco cover]",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "ZX Spectrum GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "zxart.ee",
-   "credit": "Source : zxart.ee"
-  },
-  {
-   "url": "https://csdb.dk/release/?id=266683&rss",
-   "name": "Rob Hubbard Demo #3 by Rabbisoft Inc.",
-   "group": "",
-   "party": "",
-   "year": "2026",
-   "type": "C64 GFX",
-   "date": "2026-12-18",
-   "screenshot": "",
-   "source": "csdb.dk",
-   "credit": "Source : csdb.dk"
   }
  ]
 }

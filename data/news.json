@@ -1,7 +1,116 @@
 {
- "checked": "2026-12-25T12:27Z",
+ "checked": "2026-12-26T11:49Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.ppa.pl/aktualnosci/onedrive-amiga.html",
+   "title": "OneDrive-Amiga | PPA.pl",
+   "date": "2026-12-26T07:53Z",
+   "summary": "OneDrive-Amiga to narzędzie, które pozwala połączyć z usługą MicroSoft OneDrive. Po uruchomieniu użytkownik otrzymuje dostęp wolumenu ONEDRIVE:, który stanowi zawartość dokumentów w usłudze. Można je...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/whatiff-22.html",
+   "title": "WhatIFF? #22 | PPA.pl",
+   "date": "2026-12-26T07:30Z",
+   "summary": "Przygotowano dwudziesty drugi numer magazynu WhatIFF? dystrybuowanego w postaci pliku AmigaGuide. W najnowszym wydaniu między innymi można przeczytać recenzję urządzeń TF1232, A591, a także programów...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/pefpef.html",
+   "title": "PefPef | PPA.pl",
+   "date": "2026-12-26T07:16Z",
+   "summary": "Michał Żukowski udostęnił pierwszą wersję PefPef - oprogramowania umożliwiającego uruchamianie programów z MacOS 7.x - 9.x bezpośrednio na systemie operacyjnym MorphOS bez potrzeby uruchamiania...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107663",
+   "title": "Plus 8 (Amiga Birthday Committee)",
+   "date": "2026-12-26T03:07Z",
+   "summary": "intro / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Plus 8",
+   "group": "Amiga Birthday Committee",
+   "type": "intro",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107663.png",
+   "video": "eOQMmzBh5bM",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107662",
+   "title": "A Sad Holy Hippy (Platon)",
+   "date": "2026-12-25T23:04Z",
+   "summary": "64k / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "A Sad Holy Hippy",
+   "group": "Platon",
+   "type": "64k",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107662.png",
+   "video": "Cy6DuSgit2I",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107661",
+   "title": "FAIRTHWERK presents WAVEWERK – Pushing the Limits of SID",
+   "date": "2026-12-25T22:42Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "FAIRTHWERK presents WAVEWERK – Pushing the Limits of SID",
+   "group": "",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107661.jpg",
+   "video": "bWnx3ItX7xU",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00174-EN.html",
+   "title": "Sound Card: MIDI driver for AmiGUS, new firmware for AmiGUS mini",
+   "date": "2026-12-25T21:53Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00173-EN.html",
+   "title": "Video player: MintVID 1.6.1",
+   "date": "2026-12-25T21:47Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/aquabyss-1-0.html",
+   "title": "Aquabyss 1.0 | PPA.pl",
+   "date": "2026-12-25T21:35Z",
+   "summary": "Prace nad grą \"Aquabyss\" trwają już 11 lat! I to licząc tylko od rozpoczęcia prac na Amidze w 2015 roku, bo sam rozwój gry rozpoczął się już w 2003 roku. Dzisiaj zadebiutowała wersja 1.0, która jest...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00172-EN.html",
+   "title": "Amiga emulator: CopperScreen 1.4.0 for Windows, macOS and Linux",
+   "date": "2026-12-25T21:21Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00171-EN.html",
+   "title": "CRT-style graphics for vAmiga and other macOS applications: RetroVisor 1.0",
+   "date": "2026-12-25T20:01Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
   {
    "url": "https://www.ppa.pl/aktualnosci/magic-menu-3-2.html",
    "title": "Magic Menu 3.2 | PPA.pl",
@@ -102,6 +211,14 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107654.jpg",
    "video": "pyDJ3lVTCfo",
    "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/857/acqua-party-2027",
+   "title": "ACQUA Party 2027",
+   "date": "2026-12-24T20:29Z",
+   "summary": "26–28 August 2027 · ACQUA party invi slide · https://acqua.abyss-connection.de/",
+   "source": "news.scene.org",
+   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107653",
@@ -1672,78 +1789,6 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107535.gif",
    "video": "FZ83ZmNsZK8",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/reticulating-splines-free-standalone.html",
-   "title": "Reticulating Splines - A free, standalone recompiled fan remake of SimCity 2000!",
-   "date": "2026-12-12T13:13Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/penguin-adventure-conversion-based-on.html",
-   "title": "Penguin Adventure - A conversion based on the original 1986 MSX version for the Commodore Amiga 500",
-   "date": "2026-12-12T12:55Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/alien-vs-predator-aga-rebellions-1994.html",
-   "title": "Alien vs Predator AGA - Rebellion's 1994 Jaguar classic, rebuilt for the Commodore Amiga AGA",
-   "date": "2026-12-12T12:39Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/835/sos8-release-show-part-1-with-steph-kevman",
-   "title": "SoS8 Release Show part 1 with Steph & Kevman",
-   "date": "2026-12-12T09:08Z",
-   "summary": "12 Dec 2026, 19:00 CET – 20:40 CET Audio · Channel: main Steph and Kevman are here to give you a first taste of the new compilation, playing an assorted...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/836/sos8-release-show-part-2-with-ziphoid-firefox-alpa",
-   "title": "SoS8 Release Show part 2 with Ziphoid, Firefox & ALPA",
-   "date": "2026-12-12T09:08Z",
-   "summary": "12 Dec 2026, 20:45 CET – 23:00 CET Audio & video · Channel: main In the second part of this evening, Ziphoid, Firefox and ALPA will give you...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/solar-rescue-new-space-shooter-for.html",
-   "title": "Solar Rescue - A new space shooter for the Amiga dev'd with SEUCK from 1997",
-   "date": "2026-12-11T22:27Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00072-EN.html",
-   "title": "A festive take on Boulder Dash: SantaDash",
-   "date": "2026-12-11T21:39Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00071-EN.html",
-   "title": "Amiga emulator with IDE: Amulet 0.3.0 for Windows, macOS and Linux",
-   "date": "2026-12-11T21:13Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00070-EN.html",
-   "title": "Amiga emulator: Denise 3.0",
-   "date": "2026-12-11T20:46Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107524",
