@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T11:51Z",
+ "checked": "2026-12-27T11:58Z",
  "count": 240,
  "items": [
   {
@@ -637,6 +637,78 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107661.jpg",
    "source": "pouet.net",
    "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107671",
+   "name": "Noether's Theorem",
+   "group": "YOLO",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107671.png",
+   "source": "pouet.net",
+   "credit": "Image : YOLO, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107670",
+   "name": "The Ninth Light",
+   "group": "",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107670.jpg",
+   "source": "pouet.net",
+   "credit": "Image : auteur non précisé, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107669",
+   "name": "Going Down",
+   "group": "Velvet Blank",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107669.png",
+   "source": "pouet.net",
+   "credit": "Image : Velvet Blank, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107668",
+   "name": "Större Bror - Thank you, Mahoney",
+   "group": "6510.nl",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107668.gif",
+   "source": "pouet.net",
+   "credit": "Image : 6510.nl, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107667",
+   "name": "Converted Skeptics Die Believers",
+   "group": "Samar Productions",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107667.png",
+   "source": "pouet.net",
+   "credit": "Image : Samar Productions, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107666",
+   "name": "Snowfake",
+   "group": "Fatum",
+   "party": "",
+   "year": "0",
+   "type": "demo",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107666.png",
+   "source": "pouet.net",
+   "credit": "Image : Fatum, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107363",
@@ -2806,78 +2878,6 @@
    "year": "0",
    "type": "demopack",
    "date": "1994-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=83000",
-   "name": "Devil Inside #6",
-   "group": "Lloret Free Byte",
-   "party": "",
-   "year": "0",
-   "type": "demopack",
-   "date": "1994-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=83001",
-   "name": "Devil Inside #7",
-   "group": "Lloret Free Byte",
-   "party": "",
-   "year": "0",
-   "type": "demopack",
-   "date": "1994-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=83006",
-   "name": "Devil Inside #8",
-   "group": "Lloret Free Byte",
-   "party": "",
-   "year": "0",
-   "type": "demopack",
-   "date": "1994-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=83007",
-   "name": "Devil Inside #9",
-   "group": "Lloret Free Byte",
-   "party": "",
-   "year": "0",
-   "type": "demopack",
-   "date": "1994-00-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=102636",
-   "name": "Soundtracker Disk #3",
-   "group": "Titanium",
-   "party": "",
-   "year": "0",
-   "type": "demopack",
-   "date": "1993-10-15",
-   "screenshot": "",
-   "source": "pouet.net",
-   "credit": "Source : pouet.net"
-  },
-  {
-   "url": "https://www.pouet.net/prod.php?which=22941",
-   "name": "Bright Side Of Live",
-   "group": "Deathstone, Track 41",
-   "party": "",
-   "year": "1993",
-   "type": "demo",
-   "date": "1993-07-15",
    "screenshot": "",
    "source": "pouet.net",
    "credit": "Source : pouet.net"
