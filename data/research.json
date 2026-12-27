@@ -1,38 +1,10 @@
 {
- "checked": "2026-12-20T12:22Z",
+ "checked": "2026-12-27T13:21Z",
  "explored_count": 10,
  "explored": [
   {
-   "name": "modules.pl",
-   "url": "https://www.modules.pl"
-  },
-  {
-   "name": "Lovebyte",
-   "url": "https://lovebyte.party"
-  },
-  {
-   "name": "Art of Coding",
-   "url": "https://demoscene-the-art-of-coding.net"
-  },
-  {
-   "name": "The Book of Shaders",
-   "url": "https://thebookofshaders.com"
-  },
-  {
-   "name": "Cookie Collective",
-   "url": "https://cookie.paris"
-  },
-  {
-   "name": "Brutal Deluxe",
-   "url": "https://www.brutaldeluxe.fr/"
-  },
-  {
-   "name": "SizeCoding",
-   "url": "http://www.sizecoding.org"
-  },
-  {
-   "name": "The Meteoriks",
-   "url": "https://meteoriks.org"
+   "name": "executable.graphics",
+   "url": "https://executable.graphics/"
   },
   {
    "name": "Compocrew ry",
@@ -41,95 +13,43 @@
   {
    "name": "Nectarine",
    "url": "https://scenestream.net"
+  },
+  {
+   "name": "Scene.hu",
+   "url": "https://www.scene.hu"
+  },
+  {
+   "name": "Brutal Deluxe",
+   "url": "https://www.brutaldeluxe.fr/"
+  },
+  {
+   "name": "scene.org",
+   "url": "https://www.scene.org"
+  },
+  {
+   "name": "SNDH",
+   "url": "https://sndh.atari.org"
+  },
+  {
+   "name": "Janeway",
+   "url": "https://janeway.exotica.org.uk"
+  },
+  {
+   "name": "Targhan",
+   "url": "https://www.julien-nevo.com"
+  },
+  {
+   "name": "GoatTracker",
+   "url": "https://cadaver.github.io/tools.html"
   }
  ],
  "new_feeds": [
   {
-   "source": "SizeCoding",
-   "feed_url": "http://www.sizecoding.org/index.php?title=Special:RecentChanges&feed=atom"
+   "source": "Scene.hu",
+   "feed_url": "https://www.scene.hu/comments/feed/"
   }
  ],
  "candidate_sites": [
-  {
-   "found_on": "Lovebyte",
-   "url": "http://canonical.org/~kragen/bytebeat/",
-   "title": "Bytebeat — Kragen"
-  },
-  {
-   "found_on": "Lovebyte",
-   "url": "https://tcc.lovebyte.party",
-   "title": "Tiny Code Christmas"
-  },
-  {
-   "found_on": "Lovebyte",
-   "url": "https://graphics.social/@lovebyteparty",
-   "title": "Lovebyte Demoparty (@lovebyteparty@graphics.social) - Graphics.social"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://patriciogonzalezvivo.com/",
-   "title": "Patricio Gonzalez Vivo - New media artist, oil paint & code"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://www.jenlowe.net/",
-   "title": "Jen Lowe"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://www.paypal.com/donate/?cmd=_s-xclick&hosted_button_id=B5FSVSHGEATCG&ssrt=1797769281174",
-   "title": "Donate"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://vimeo.com/patriciogv",
-   "title": "Patricio Gonzalez Vivo"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://www.flickr.com/photos/106950246@N06/",
-   "title": "Patricio Gonzalez Vivo | Flickr"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "http://karim.naaji.fr/",
-   "title": "Projects"
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://andy.stanton.is/",
-   "title": "Andy Stanton is ..."
-  },
-  {
-   "found_on": "The Book of Shaders",
-   "url": "https://mastodon.gamedev.place/@bookofshaders",
-   "title": "The Book of Shaders (@bookofshaders@mastodon.gamedev.place) - Gamedev Mastodon"
-  },
-  {
-   "found_on": "Brutal Deluxe",
-   "url": "http://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/",
-   "title": "APPLE2.ORG.ZA - Mirrors"
-  },
-  {
-   "found_on": "SizeCoding",
-   "url": "https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Contents",
-   "title": "Help:Contents - MediaWiki"
-  },
-  {
-   "found_on": "The Meteoriks",
-   "url": "https://2026.meteoriks.org/laureates/",
-   "title": "Nominees and Laureates | The Meteoriks 2026"
-  },
-  {
-   "found_on": "The Meteoriks",
-   "url": "https://tastatur-und-maus.net/en/",
-   "title": "Tastatur und Maus e.V. · We love computer art."
-  },
-  {
-   "found_on": "The Meteoriks",
-   "url": "https://icosahedron.website/@meteoriks",
-   "title": "The Meteoriks (@meteoriks@icosahedron.website) - Icosahedron"
-  },
   {
    "found_on": "Nectarine",
    "url": "https://www.google.com/search?q=iirc+acronym",
@@ -139,10 +59,115 @@
    "found_on": "Nectarine",
    "url": "http://raina.daug.net/",
    "title": "Apache2 Debian Default Page: It works"
+  },
+  {
+   "found_on": "Scene.hu",
+   "url": "https://www.md1.hu/",
+   "title": "Magyar Demoscene Egyesület"
+  },
+  {
+   "found_on": "Scene.hu",
+   "url": "https://budapestmicro.org/",
+   "title": "Budapest Micro"
+  },
+  {
+   "found_on": "Scene.hu",
+   "url": "https://qbparty.hu/2024/",
+   "title": "qbparty infinite"
+  },
+  {
+   "found_on": "Scene.hu",
+   "url": "https://www.designcontest.com/website-design/",
+   "title": "Website Design by Professionals | 100% Risk Free | DesignContest ®"
+  },
+  {
+   "found_on": "Scene.hu",
+   "url": "https://fabthemes.com/",
+   "title": "Everything WordPress: Fabulous Themes, Must-Have Plugins, Proven Strategies & Essential Resources"
+  },
+  {
+   "found_on": "Brutal Deluxe",
+   "url": "http://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/",
+   "title": "APPLE2.ORG.ZA - Mirrors"
+  },
+  {
+   "found_on": "scene.org",
+   "url": "https://id.scene.org",
+   "title": "SceneID"
+  },
+  {
+   "found_on": "scene.org",
+   "url": "https://stats.uptimerobot.com/MBC5JSb8XD",
+   "title": "Scene.org"
+  },
+  {
+   "found_on": "scene.org",
+   "url": "https://pastebin.com/6St3BpPv",
+   "title": "Email addresses students course V1K6 - Pastebin.com"
+  },
+  {
+   "found_on": "SNDH",
+   "url": "https://cat.sync.wtf/index.html",
+   "title": "Chip 'n Tell"
+  },
+  {
+   "found_on": "GoatTracker",
+   "url": "https://www.libsdl.org/",
+   "title": "Simple DirectMedia Layer - Homepage"
+  },
+  {
+   "found_on": "GoatTracker",
+   "url": "https://dasm-assembler.github.io/",
+   "title": "dasm - macro assembler for 8-bit machines"
+  },
+  {
+   "found_on": "GoatTracker",
+   "url": "https://sourceforge.net/projects/goattracker2/",
+   "title": "GoatTracker 2 download | SourceForge.net"
+  },
+  {
+   "found_on": "GoatTracker",
+   "url": "https://packages.debian.org/search?keywords=goattracker",
+   "title": "Debian -- Package Search Results -- goattracker"
+  },
+  {
+   "found_on": "GoatTracker",
+   "url": "https://www.twinbirds.com/goattracker/GoatTracker.zip",
+   "title": ""
   }
  ],
  "https_ready": [],
  "new_articles": [
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "Souvenirs de Wonder Boy III sur la Game Gear",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/12/06/souvenirs-de-wonder-boy-iii-sur-la-game-gear/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "La dernière lettre à Saint Nicolas ?",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/11/25/la-derniere-lettre-a-saint-nicolas/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "FLOP 50 vidéoludique",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/11/03/flop-50-videoludique/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "Un autre mois d’Octobre",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/31/un-autre-mois-doctobre/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "In My Pistachio Era",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/30/in-my-pistachio-era/"
+  },
+  {
+   "source": "Les Mondes de CyborgJeff",
+   "title": "Anamorphose, le nouvel album de Charly",
+   "url": "https://www.lesmondesdecyborgjeff.be/2026/10/25/anamorphose-le-nouvel-album-de-charly/"
+  },
   {
    "source": "Fabien Sanglard",
    "title": "My agent.md to improve LLM-assisted code quality",
@@ -174,6 +199,17 @@
    "url": "https://fabiensanglard.net/silpheed/index.html"
   }
  ],
- "heritage_alerts": [],
+ "heritage_alerts": [
+  {
+   "source": "Art of Coding",
+   "title": "Norway recognizes the demoscene as national UNESCO cultural heritage",
+   "url": "https://demoscene-the-art-of-coding.net/2026/04/25/norway-recognizes-the-demoscene-as-national-unesco-cultural-heritage/"
+  },
+  {
+   "source": "Art of Coding",
+   "title": "Demoscene became national UNESCO cultural heritage in France",
+   "url": "https://demoscene-the-art-of-coding.net/2025/04/15/demoscene-became-national-unesco-cultural-heritage-in-france/"
+  }
+ ],
  "new_seminars": []
 }

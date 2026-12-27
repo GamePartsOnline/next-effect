@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-20T12:30Z",
+ "checked": "2026-12-27T13:26Z",
  "total_checked": 273,
- "broken_count": 27,
+ "broken_count": 15,
  "redirected_count": 10,
  "broken": [
   {
@@ -27,20 +27,6 @@
   },
   {
    "file": "links.json",
-   "name": "Gury's Atari 8-bit Portal",
-   "url": "https://gury.atari8.info",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "file": "links.json",
-   "name": "Scene World",
-   "url": "https://sceneworld.org",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "file": "links.json",
    "name": "Shadertoy",
    "url": "https://www.shadertoy.com",
    "status": 403,
@@ -55,13 +41,6 @@
   },
   {
    "file": "links.json",
-   "name": "modules.pl",
-   "url": "https://www.modules.pl",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "file": "links.json",
    "name": "Deadline",
    "url": "https://deadline.untergrund.net",
    "status": 403,
@@ -71,8 +50,8 @@
    "file": "links.json",
    "name": "Demosplash",
    "url": "https://www.demosplash.org",
-   "status": 503,
-   "error": "Service Unavailable"
+   "status": 0,
+   "error": "<urlopen error [Errno -2] Name or service not known>"
   },
   {
    "file": "links.json",
@@ -80,20 +59,6 @@
    "url": "https://mountainbytes.ch",
    "status": 404,
    "error": "Not Found"
-  },
-  {
-   "file": "links.json",
-   "name": "TRSAC",
-   "url": "https://trsac.dk",
-   "status": 454,
-   "error": ""
-  },
-  {
-   "file": "links.json",
-   "name": "Battle of the Bits",
-   "url": "https://battleofthebits.com",
-   "status": 0,
-   "error": "<urlopen error timed out>"
   },
   {
    "file": "links.json",
@@ -110,27 +75,6 @@
    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
   },
   {
-   "file": "links.json",
-   "name": "Royal Belgian Beer Squadron",
-   "url": "https://www.rbbs.be",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "file": "links.json",
-   "name": "Art of Coding",
-   "url": "https://demoscene-the-art-of-coding.net",
-   "status": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  {
-   "file": "links.json",
-   "name": "Demoscene Ethics",
-   "url": "https://www.demoscene-ethics.org",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
    "file": "library.json",
    "name": "Demos from Assembly Summer 2012",
    "url": "https://i-programmer.info/news/204/4603.html",
@@ -139,10 +83,10 @@
   },
   {
    "file": "library.json",
-   "name": "Digitale Kunst: Demoszene wird Immaterielles Kulturerbe",
-   "url": "https://netzpolitik.org/2021/digitale-kunst-demoszene-wird-immaterielles-kulturerbe/",
-   "status": 0,
-   "error": "<urlopen error timed out>"
+   "name": "Illegal Guys: A History of Digital Subcultures in Europe during the 1980s",
+   "url": "https://zeithistorische-forschungen.de/2-2012/4746",
+   "status": 502,
+   "error": "Bad Gateway"
   },
   {
    "file": "library.json",
@@ -164,34 +108,6 @@
    "url": "https://ora.ox.ac.uk/objects/uuid:2c16d1ac-10c8-4493-b624-ebe5be41c9f4",
    "status": 403,
    "error": "Forbidden"
-  },
-  {
-   "file": "library.json",
-   "name": "La Démoscène : passé, présent, postérité, à l'âge de l'intelligence artificielle",
-   "url": "https://theses.fr/s436569",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "file": "library.json",
-   "name": "8000 octets, un mouton et une fleur.",
-   "url": "https://www.lesmondesdecyborgjeff.be/2023/04/11/8000-octets-un-mouton-et-une-fleur/",
-   "status": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
-  },
-  {
-   "file": "library.json",
-   "name": "Scene World Podcast",
-   "url": "https://sceneworld.org/podcast/",
-   "status": 0,
-   "error": "<urlopen error timed out>"
-  },
-  {
-   "file": "library.json",
-   "name": "Certificate of recognition as France's cultural heritage",
-   "url": "https://demoscene-the-art-of-coding.net/2026/01/08/certificate-of-recognition-as-frances-cultural-heritage/",
-   "status": 0,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
   }
  ],
  "redirected": [
