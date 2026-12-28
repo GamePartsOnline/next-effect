@@ -1,7 +1,98 @@
 {
- "checked": "2026-12-27T11:56Z",
+ "checked": "2026-12-28T14:39Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.ppa.pl/aktualnosci/art-of-fighting.html",
+   "title": "Art of Fighting | PPA.pl",
+   "date": "2026-12-28T12:48Z",
+   "summary": "\"Art of Fighting\" to bijatyka wydana w 1992 roku przez firmę SNK. Castel Fabrega, przy wykorzystaniu sztucznej inteligencji, przygotował nieoficjalny port tej gry przeznaczony dla Amigi CD32. Tytuł...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/thea1200-dostaje-specjalna-stacje-dyskow.html",
+   "title": "TheA1200 dostaje specjalną stację dysków | PPA.pl",
+   "date": "2026-12-28T12:15Z",
+   "summary": "Posiadacze TheA1200 dopiero co otworzyli pudełka z nowym komputerem, a już mogą sięgnąć po pierwsze urządzenia peryferyjne kompatybilne z tym sprzętem. Firma TruMouse do swojej oferty wprowadziła...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/amical.html",
+   "title": "AmiCal | PPA.pl",
+   "date": "2026-12-28T11:23Z",
+   "summary": "AmiCal to narzędzie stanowiące odpowiednik podręcznego kalendarza z możliwością wprowadzania notatek oraz wydarzeń. Wydarzenia rozróżniane są kolorami, a notatki wprowadzane w widoku przypominającym...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107675",
+   "title": "we made a demo about it (United Force)",
+   "date": "2026-12-28T10:53Z",
+   "summary": "demo / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "we made a demo about it",
+   "group": "United Force",
+   "type": "demo",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107675.jpg",
+   "video": "VJeOGB-FDbg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/corsixth-czyli-theme-hospital-dla-amigaos-3.html",
+   "title": "CorsixTH, czyli Theme Hospital dla AmigaOS 3 | PPA.pl",
+   "date": "2026-12-28T10:15Z",
+   "summary": "CorsixTH to silnik, który umożliwia uruchomienie gry \"Theme Hospital\", czyli tytułu, w którym można wcielić się w zarządcę szpitalem. Dla systemu AmigaOS 3 dostępna jest wersja 0.70.3 portu, która...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00192-EN.html",
+   "title": "Motorola68k emulation: Emu68 26.0 supports Raspberry-Pi-5 and PowerPC",
+   "date": "2026-12-28T07:26Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107674",
+   "title": "CNR C64 Demo Series #1 (Crack'n Rom)",
+   "date": "2026-12-27T23:55Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "CNR C64 Demo Series #1",
+   "group": "Crack'n Rom",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107674.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://scenesat.com/show/4663",
+   "title": "The Chip SID Show SceneSat Edition #25",
+   "date": "2026-12-27T19:00Z",
+   "summary": "It's time for the twentyfifth episode of the SceneSat edition of the Chip SID Show! All tracks recorded from the original 6581 and 8580 SID Chips, directly from the rear end of the Commodore 64 home...",
+   "source": "SceneSat",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107672",
+   "title": "4 Voices für ein Halleluja (Monarchy)",
+   "date": "2026-12-27T15:34Z",
+   "summary": "64k / C16/116/plus4",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "4 Voices für ein Halleluja",
+   "group": "Monarchy",
+   "type": "64k",
+   "platform": "C16/116/plus4",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107672.png",
+   "pouet_checked": true
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107671",
    "title": "Noether's Theorem (YOLO)",
@@ -93,6 +184,14 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107669.png",
    "video": "4RY3B7_Bdnw",
    "pouet_checked": true
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=2075&rss",
+   "title": "Slator left Quantum",
+   "date": "2026-12-26T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107668",
@@ -1753,46 +1852,6 @@
    "kind": "news"
   },
   {
-   "url": "https://www.ppa.pl/aktualnosci/warphub.html",
-   "title": "WarpHub | PPA.pl",
-   "date": "2026-12-13T13:18Z",
-   "summary": "WarpHub to nowy program, który pozwala na wygodne przeglądanie, instalowanie oraz aktualizację portów gier oraz aplikacji publikowanych na GitHub. Projekt jest skierowany przede wszystkim do...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/ghouls-n-ghosts-cfou-also-sets-out-to.html",
-   "title": "Ghouls 'n Ghosts - CFou! also sets out to improve an Amiga port of an Arcade classic {WIP}",
-   "date": "2026-12-13T12:22Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/220-rather-cool-browser-based-homage-to.html",
-   "title": "220 - A rather cool browser based homage to the Amiga racer Jaguar XJ220",
-   "date": "2026-12-13T11:49Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/iris-1-59.html",
-   "title": "Iris 1.59 | PPA.pl",
-   "date": "2026-12-13T10:23Z",
-   "summary": "Jacek Piszczek przygotował aktualizację programu do obsługi poczty elektronicznej Iris. Zawiera obejmują wprowadzenie okresowego odświeżania kalendarzy dostępnych na serwerze oraz sprawdzanie czy w...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/dopus-4-21.html",
-   "title": "Dopus 4.21 | PPA.pl",
-   "date": "2026-12-13T10:14Z",
-   "summary": "Dla AmigaOS 3 dostępna jest nowa wersja słynnego programu do zarządzania plikami Directory Opus 4. Spiidy wprowadził w niej głównie poprawki, które niepostrzeżenie wkradły się do ostatniej wersji....",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107539",
    "title": "Ant Fugue (Bits Lab)",
    "date": "2026-12-13T08:49Z",
@@ -1820,22 +1879,6 @@
    "platform": "ZX Spectrum",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107538.png",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00092-EN.html",
-   "title": "Aminet uploads until 12.12.2026",
-   "date": "2026-12-13T07:14Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00091-EN.html",
-   "title": "OS4Depot uploads until 12.12.2026",
-   "date": "2026-12-13T07:14Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107537",
