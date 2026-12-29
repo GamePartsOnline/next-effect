@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-28T14:37Z",
+ "checked": "2026-12-29T13:45Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1529,6 +1529,19 @@
    "website": "https://www.lowres.no"
   },
   {
+   "id": "fioniadata-2027",
+   "name": "Fioniadata 2027",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "cc": "DK",
+   "country": "Denmark",
+   "city": "Langeskov",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/fioniadata/fioniadata-2027",
+   "website": "https://www.fioniadata.dk/"
+  },
+  {
    "id": "edison-winter-experiments-2027",
    "name": "Edison Winter Experiments 2027",
    "start": "2027-03-13",
@@ -1616,8 +1629,7 @@
    "city": "Den Haag",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/outline/outline-2027",
-   "website": "https://outlinedemoparty.nl/"
+   "url": "https://www.demoparty.net/outline/outline-2027"
   },
   {
    "id": "nova-2027",

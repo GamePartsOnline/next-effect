@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-28T14:41Z",
- "count": 114,
+ "checked": "2026-12-29T13:48Z",
+ "count": 115,
  "items": [
   {
    "url": "https://www.pouet.net/prod.php?which=107648",
@@ -13,6 +13,18 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107648.jpg",
    "source": "pouet.net",
    "credit": "Image : Desire, via pouet.net"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107680",
+   "name": "A Merry Tasse Kaffee",
+   "group": "Slipstream",
+   "party": "Dream210",
+   "year": "2026",
+   "type": "musicdisk",
+   "date": "2026-12-15",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107680.jpg",
+   "source": "pouet.net",
+   "credit": "Image : Slipstream, via pouet.net"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=95621",

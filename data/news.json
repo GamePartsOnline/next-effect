@@ -1,7 +1,216 @@
 {
- "checked": "2026-12-28T14:39Z",
+ "checked": "2026-12-29T13:46Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.pouet.net/prod.php?which=107686",
+   "title": "Mibrishow #40 (Atlantis)",
+   "date": "2026-12-29T13:41Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Mibrishow #40",
+   "group": "Atlantis",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107686.gif",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00210-EN.html",
+   "title": "Repair manual: Classic Amiga Pro Repair Book",
+   "date": "2026-12-29T13:03Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00209-EN.html",
+   "title": "AI experiment: JoystickBench lets five neural networks play Dyna Blaster",
+   "date": "2026-12-29T12:55Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00208-EN.html",
+   "title": "Lumi-DataTypes: LumiQOA and transparent colors",
+   "date": "2026-12-29T12:47Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00207-EN.html",
+   "title": "Real-time strategy: V-Commando 1.6.0",
+   "date": "2026-12-29T12:40Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107685",
+   "title": "Ferrox",
+   "date": "2026-12-29T12:32Z",
+   "summary": "game / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Ferrox",
+   "group": "",
+   "type": "game",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107685.png",
+   "video": "euwoFQpV_P4",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/openswos-wersja-ecs-multiplayer-oraz-amigaos-4.html",
+   "title": "OpenSWOS - wersja ECS, multiplayer oraz AmigaOS 4 | PPA.pl",
+   "date": "2026-12-29T11:52Z",
+   "summary": "OpenSWOS to przepisana w języku C wersja gry \"Sensible World of Soccer 96/97\" dostępna dla Amigi oraz systemów Windows, macOS, Linux. Oferuje wiele ulepszeń w postaci poprawionej grafiki,...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/filer-53-50.html",
+   "title": "Filer 53.50 | PPA.pl",
+   "date": "2026-12-29T11:39Z",
+   "summary": "Firma Hyperion Entertainment przygotowała nową wersję Filera - menedżera plików przeznaczonego dla AmigaOS 4. Program nie jest klasycznym dwupanelowcem, lecz reprezentuje styl \"Magellana\" otwierając...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107684",
+   "title": "Loose Ends (Haujobb)",
+   "date": "2026-12-29T10:14Z",
+   "summary": "dentro / PICO-8",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Loose Ends",
+   "group": "Haujobb",
+   "type": "dentro",
+   "platform": "PICO-8",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107684.png",
+   "video": "kf4MCgJNhjk",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107683",
+   "title": "DriveBy",
+   "date": "2026-12-29T08:07Z",
+   "summary": "demo / Wild",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "DriveBy",
+   "group": "",
+   "type": "demo",
+   "platform": "Wild",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107683.png",
+   "video": "EzzTVt3FzPE",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107682",
+   "title": "People Get Hurt at Christmas (Fearmoths)",
+   "date": "2026-12-29T04:39Z",
+   "summary": "demo / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "People Get Hurt at Christmas",
+   "group": "Fearmoths",
+   "type": "demo",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107682.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107681",
+   "title": "BENT (Velvet Blank)",
+   "date": "2026-12-29T02:19Z",
+   "summary": "demo / Amiga AGA",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "BENT",
+   "group": "Velvet Blank",
+   "type": "demo",
+   "platform": "Amiga AGA",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107681.jpg",
+   "video": "HgMAkT2nw0M",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107680",
+   "title": "A Merry Tasse Kaffee (Slipstream)",
+   "date": "2026-12-28T23:14Z",
+   "summary": "musicdisk / JavaScript",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "A Merry Tasse Kaffee",
+   "group": "Slipstream",
+   "type": "musicdisk",
+   "platform": "JavaScript",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107680.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107679",
+   "title": "Drive (Midnight Machine)",
+   "date": "2026-12-28T23:07Z",
+   "summary": "16k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Drive",
+   "group": "Midnight Machine",
+   "type": "16k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107679.jpg",
+   "video": "a0tGhNZfbxo",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/scummvm-2026-4-0-2612281605.html",
+   "title": "ScummVM 2026.4.0 | PPA.pl",
+   "date": "2026-12-28T23:05Z",
+   "summary": "Maijestro przygotował dla AmigaOS 4 port ScummVM w wersji 2026.4.0 (oficjalnie zadebiutowała w październiku 2026). W nowej wersji jest łącznie 113 silników, a do listy obsługiwanych tytułów dołączyły...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107677",
+   "title": "PreTracker 2.0 (Abyss)",
+   "date": "2026-12-28T16:48Z",
+   "summary": "demotool / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "PreTracker 2.0",
+   "group": "Abyss",
+   "type": "demotool",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107677.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107676",
+   "title": "Quite Useless Greeting Card Generator 2026 (Pixel Punx)",
+   "date": "2026-12-28T16:35Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Quite Useless Greeting Card Generator 2026",
+   "group": "Pixel Punx",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107676.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/netsurf-3-12.html",
+   "title": "NetSurf 3.12 | PPA.pl",
+   "date": "2026-12-28T14:44Z",
+   "summary": "Dostępna jest nowa wersja portu przeglądarki internetowej NetSurf. Wersja 3.12 zapewnia polepszoną obsługę CSS, HTML oraz mnóstwo poprawek. Dodatkowo pojawił się nowy interfejs QT. Dokładny opis...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
   {
    "url": "https://www.ppa.pl/aktualnosci/art-of-fighting.html",
    "title": "Art of Fighting | PPA.pl",
@@ -1636,14 +1845,6 @@
    "kind": "news"
   },
   {
-   "url": "https://www.ppa.pl/aktualnosci/amelinium-2-x.html",
-   "title": "Amelinium 2.x | PPA.pl",
-   "date": "2026-12-14T23:01Z",
-   "summary": "Przeglądarka internetowa Amelinium oraz program pocztowy Emalinium awansowały do wersji 2.0 (a nawet już 2.0.1). Wprowadzone elementy, na które warto zwrócić uwagę to funkcja możliwości dobrania...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107549",
    "title": "I STARED INTO THE EYE OF EVERYTHING demo edition (United Force)",
    "date": "2026-12-14T21:19Z",
@@ -1659,14 +1860,6 @@
    "pouet_checked": true
   },
   {
-   "url": "https://www.demoparty.net/dream210/dream210-2026/news/1939-compo-rules-online.html",
-   "title": "Dream210 2026: Compo rules online!",
-   "date": "2026-12-14T17:27Z",
-   "summary": "Good news, sea dwellers: Our compo rules have emerged from the depth of the oceans! Dive into your favorite platform, let your creative currents flow and support the great vibes of our party with...",
-   "source": "demoparty.net",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107547",
    "title": "Glitch Factory #5 (Condense)",
    "date": "2026-12-14T16:14Z",
@@ -1679,14 +1872,6 @@
    "platform": "Amstrad CPC",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107547.gif",
    "pouet_checked": true
-  },
-  {
-   "url": "https://news.scene.org/news/840/dream210-compo-rules-online",
-   "title": "Dream210: Compo Rules online!",
-   "date": "2026-12-14T16:02Z",
-   "summary": "Good news, sea dwellers: Our compo rules have emerged from the depth of the oceans! Dive into your favorite platform, let your creative currents flow and support the great vibes of our party with...",
-   "source": "news.scene.org",
-   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=YsPWd140RJQ",
@@ -1739,14 +1924,6 @@
    "pouet_checked": true
   },
   {
-   "url": "https://csdb.dk/scener/?id=3631&rss",
-   "title": "Jedi joined Hoodlum as Coder, Logo Graphician and Organizer",
-   "date": "2026-12-13T23:00Z",
-   "summary": "",
-   "source": "CSDb",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107544",
    "title": "benediction coding party #6 pack",
    "date": "2026-12-13T21:44Z",
@@ -1776,14 +1953,6 @@
    "pouet_checked": true
   },
   {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00093-EN.html",
-   "title": "AROS: Progress in week 50, 2026",
-   "date": "2026-12-13T19:05Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107542",
    "title": "Tiny Bits (MoonShine)",
    "date": "2026-12-13T19:02Z",
@@ -1796,14 +1965,6 @@
    "platform": "Wild",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107542.jpg",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.indieretronews.com/2026/12/cactstyle-tales-of-also-lovely-xmas.html",
-   "title": "Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!",
-   "date": "2026-12-13T14:41Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107541",
@@ -1821,14 +1982,6 @@
    "pouet_checked": true
   },
   {
-   "url": "https://www.indieretronews.com/2026/12/altered-beast-new-conversion-of-segas.html",
-   "title": "Altered Beast - A new conversion of Sega's 1988 coin-op for the Commodore Amiga via AI/GuruVision",
-   "date": "2026-12-13T14:11Z",
-   "summary": "",
-   "source": "IndieRetroNews (UK)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107540",
    "title": "demojoe goes on vacation (Tifeco)",
    "date": "2026-12-13T14:10Z",
@@ -1842,14 +1995,6 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107540.png",
    "video": "ji6p9mmQhpQ",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/amimail-pudelkowa-wersja-programu.html",
-   "title": "AmiMAIL - pudełkowa wersja programu | PPA.pl",
-   "date": "2026-12-13T13:24Z",
-   "summary": "W ofercie sklepu APC&TCP dostępna jest fizyczna wersja programu AmiMAIL. Jest to program pocztowy przeznaczony dla systemu AmigaOS 3.2. Stworzony został przez Andreasa Stuermera z wykorzystaniem...",
-   "source": "PPA (PL)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107539",
