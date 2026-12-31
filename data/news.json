@@ -1,7 +1,229 @@
 {
- "checked": "2026-12-30T13:00Z",
+ "checked": "2026-12-31T13:20Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.pouet.net/prod.php?which=107722",
+   "title": "Castlevania II - Demo tribute",
+   "date": "2026-12-31T13:16Z",
+   "summary": "64k / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Castlevania II - Demo tribute",
+   "group": "",
+   "type": "64k",
+   "platform": "Commodore 64",
+   "screenshot": "",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107721",
+   "title": "89 seconds (YOLO)",
+   "date": "2026-12-31T11:24Z",
+   "summary": "demo / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "89 seconds",
+   "group": "YOLO",
+   "type": "demo",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107721.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107720",
+   "title": "Chronos 2027",
+   "date": "2026-12-31T11:21Z",
+   "summary": "16k / JavaScript",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Chronos 2027",
+   "group": "",
+   "type": "16k",
+   "platform": "JavaScript",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107720.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107719",
+   "title": "Uncommon - A story to think about",
+   "date": "2026-12-31T11:07Z",
+   "summary": "demo / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Uncommon - A story to think about",
+   "group": "",
+   "type": "demo",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107719.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107718",
+   "title": "Silent Night (Oftenhide)",
+   "date": "2026-12-31T10:10Z",
+   "summary": "procedural graphics / Linux",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Silent Night",
+   "group": "Oftenhide",
+   "type": "procedural graphics",
+   "platform": "Linux",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107718.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107717",
+   "title": "seasons beatings (Fake)",
+   "date": "2026-12-31T08:17Z",
+   "summary": "32k / Linux",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "seasons beatings",
+   "group": "Fake",
+   "type": "32k",
+   "platform": "Linux",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107717.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107716",
+   "title": "co4l (Fake)",
+   "date": "2026-12-31T08:12Z",
+   "summary": "4k / Linux",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "co4l",
+   "group": "Fake",
+   "type": "4k",
+   "platform": "Linux",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107716.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107715",
+   "title": "Technically Still Christmas (VMW Productions)",
+   "date": "2026-12-31T06:10Z",
+   "summary": "16k / Atari VCS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Technically Still Christmas",
+   "group": "VMW Productions",
+   "type": "16k",
+   "platform": "Atari VCS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107715.gif",
+   "video": "nTXUOUenjZU",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107714",
+   "title": "Torus & Cubes (Avenue)",
+   "date": "2026-12-31T06:04Z",
+   "summary": "demo / Amiga OCS/ECS",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Torus & Cubes",
+   "group": "Avenue",
+   "type": "demo",
+   "platform": "Amiga OCS/ECS",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107714.png",
+   "video": "ClA9_OPBPbo",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/pyamide-srodowisko-micropythona-dla-amigaos.html",
+   "title": "PyAmIDE - środowisko MicroPythona dla AmigaOS | PPA.pl",
+   "date": "2026-12-31T05:46Z",
+   "summary": "Na Aminecie dostępne jest pierwsze wydanie PyAmIDE. Jest to niewielkie środowisko programistyczne dla MicroPythona, napisane w asemblerze 68020 i działające pod AmigaOS 3.0 lub nowszym. W jednym...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107710",
+   "title": "Megasoft Intro 2027 (Megasoft Argentina)",
+   "date": "2026-12-31T02:44Z",
+   "summary": "64k / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Megasoft Intro 2027",
+   "group": "Megasoft Argentina",
+   "type": "64k",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107710.jpg",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/mblue-1-5.html",
+   "title": "MBlue 1.5 | PPA.pl",
+   "date": "2026-12-30T23:57Z",
+   "summary": "BeWorld przygotował aktualizację MBlue - natywnego stosu Bluetooth dla systemu MorphOS. Wersja 1.5 poprawa szybkość ponownego nawiązania połączenia z klawiaturami oraz myszkami, wyeliminowano...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/-polanie-1-1.html",
+   "title": "\"Polanie\" 1.1 | PPA.pl",
+   "date": "2026-12-30T19:41Z",
+   "summary": "Benedykt Dziubałtowski, przy wykorzystaniu sztucznej inteligencji, udostępnił nową wersję portu gry \"Polanie\", polskiej strategii czasu rzeczywistego z 1996 roku. Najważniejsze zmiany względem...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/fotografista-aktualizacja-z-30-grudnia.html",
+   "title": "Fotografista: aktualizacja z 30 grudnia | PPA.pl",
+   "date": "2026-12-30T19:35Z",
+   "summary": "Dostępna jest nowa wersja programu Fotografista, edytora zdjęć napisanego w Hollywood z RapaGUI. Aktualizacja wnosi wiele nowych elementów, a wśród nich, między innymi, automatyczna korekta, korekta...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00218-EN.html",
+   "title": "Amiga Game Selector 3.1 for THEA1200: Guidance in German",
+   "date": "2026-12-30T16:25Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00217-EN.html",
+   "title": "Igor Majstorovic on legal situation of Vampire Turbo Cards and Apollo",
+   "date": "2026-12-30T16:23Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/886/microtone-6-0-released-a-tracker-with-effect-commands-you-design-yourself",
+   "title": "Microtone 6.0 released: a tracker with effect commands you design yourself",
+   "date": "2026-12-30T14:38Z",
+   "summary": "Microtone , a tracker in the ScreamTracker and Impulse Tracker lineage that runs in the browser and as a desktop app, has reached version 6.0, its largest update so far. The headline feature is...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00216-EN.html",
+   "title": "Chica 500D (Pi 5) released and new JIT",
+   "date": "2026-12-30T14:24Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00215-EN.html",
+   "title": "AROS: Summary of 2026",
+   "date": "2026-12-30T14:24Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://news.scene.org/news/885/free-dark-synth-and-cyberpunk-soundtracks-for-demo-productions",
+   "title": "Free dark-synth and cyberpunk soundtracks for demo productions",
+   "date": "2026-12-30T13:32Z",
+   "summary": "Hello, I'm Dean Souter from Carmarthenshire, Wales (UK time). I make synthwave, dark-synth and cyberpunk music on an iPad under the name...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107704",
    "title": "Stumbling down memory lane (Genesis Project)",
@@ -390,6 +612,14 @@
    "kind": "news"
   },
   {
+   "url": "https://news.scene.org/news/883/aura-high-fidelity-dreams-the-sound-we-dreamed-of",
+   "title": "AURA: High Fidelity Dreams - The Sound We Dreamed Of",
+   "date": "2026-12-28T12:50Z",
+   "summary": "Aeon / AURA is back! Following the release of his shortro ENJOY THE FLOW earlier in 2026, Aeon returns with a very special Christmas gift for the...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
    "url": "https://www.ppa.pl/aktualnosci/art-of-fighting.html",
    "title": "Art of Fighting | PPA.pl",
    "date": "2026-12-28T12:48Z",
@@ -493,6 +723,14 @@
    "platform": "Commodore 64",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107671.png",
    "pouet_checked": true
+  },
+  {
+   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1798366776&ucat=1&ct=nowinki",
+   "title": "Mordobicie i czeskie tekstówki",
+   "date": "2026-12-27T10:19Z",
+   "summary": "Zbyněk Haase , który już wspierał AtariOnline.pl programami zarchiwizowanymi na jego kasetach (tutaj wątek na forum ) podesłał tym razem nowe, zrobione przez siebie, dwie gry tekstowe. Pierwsza z...",
+   "source": "AtariOnline.pl (PL)",
+   "kind": "news"
   },
   {
    "url": "https://www.ppa.pl/aktualnosci/morphuae-2-1.html",
@@ -1855,22 +2093,6 @@
    "kind": "news"
   },
   {
-   "url": "https://news.scene.org/news/844/looking-for-amiga-tracker-musician",
-   "title": "Looking for Amiga tracker musician",
-   "date": "2026-12-16T20:42Z",
-   "summary": "Have a new Amiga OCS oldskool style demo ready, need an experienced tracker musician to compose multi-part music in theme with the different parts of the demo.",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "http://atarionline.pl/v01/index.php?subaction=showfull&id=1797439875&ucat=1&ct=nowinki",
-   "title": "Robin Hood w naszym lesie!",
-   "date": "2026-12-16T16:51Z",
-   "summary": "Robin Hood to postać banity z brytyjskich średniowiecznych legend. Ponoć świetny łucznik, który ukrywał się w lesie Sherwood, stał po stronie uciśnionych, walczył z szeryfem z Nottingham i miał...",
-   "source": "AtariOnline.pl (PL)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107578",
    "title": "KAY PIRINHA – XMAS & NEW YEAR DEMO (DEADDISK)",
    "date": "2026-12-16T15:27Z",
@@ -1886,62 +2108,6 @@
    "pouet_checked": true
   },
   {
-   "url": "https://instanssi.org/2027#210",
-   "title": "Instanssi 2027 / Hae vapaaehtoiseksi!",
-   "date": "2026-12-16T14:15Z",
-   "summary": "Kuten sivujen yläpalkki osaa sen jo kertoa, Digitaalisen tekemisen festivaali Instanssi tulee taas 4.3.-7.3.2027 ! Paikkana on jo viimevuodelta tuttu Jyväskylän Normaalikoulun yläaste ja lukio ....",
-   "source": "Instanssi (FI)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00116-EN.html",
-   "title": "Tennis against the machines, through a wall of bricks: Deuce ex machina",
-   "date": "2026-12-16T11:13Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00115-EN.html",
-   "title": "AmigaOS 4 for PiStorm Amigas: AmiPi603",
-   "date": "2026-12-16T11:13Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00114-EN.html",
-   "title": "Wireless host stack for AmigaOS 3.2: Harald 0.1",
-   "date": "2026-12-16T11:12Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00113-EN.html",
-   "title": "AmiHID: Bluetooth LE and USB mice, trackballs and gamepads on the Amiga",
-   "date": "2026-12-16T11:12Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/lumiamp-0-6.html",
-   "title": "LumiAMP 0.6 | PPA.pl",
-   "date": "2026-12-15T23:15Z",
-   "summary": "LumiAMP to odtwarzacz muzyczny przeznaczony dla AmigaOS 3.x z możliwością działania w trybie commodity. Program obsługuje praktycznie wszystkie popularne formaty plików (MP3, AAC, FLAC, Ogg Vorbis)...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/ap68060.html",
-   "title": "AP68060 | PPA.pl",
-   "date": "2026-12-15T22:18Z",
-   "summary": "AP68060 to całkowicie otwarty i darmowy projekt procesora Motorola 68060 autorstwa Adama Polkośnika, stworzony z myślą o współczesnych komputerach opartych o układy FPGA (takich jak popularny MiSTer...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.youtube.com/watch?v=nc2W2GJXAv0",
    "title": "Vlog | What's up December 2026",
    "date": "2026-12-15T16:42Z",
@@ -1950,22 +2116,6 @@
    "kind": "video",
    "video": "nc2W2GJXAv0",
    "channel": "psenough"
-  },
-  {
-   "url": "https://news.scene.org/news/843/versus-torch-is-lit-and-it-s-being-passed-on",
-   "title": "Versus torch is lit and it’s being passed on",
-   "date": "2026-12-15T15:19Z",
-   "summary": "by Browallia^Nukleus and Puni^Void “By keeping what has been working and people have enjoyed, we can continue...",
-   "source": "news.scene.org",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/nie-zyje-hal-barwood.html",
-   "title": "Nie żyje Hal Barwood | PPA.pl",
-   "date": "2026-12-15T12:54Z",
-   "summary": "7 grudnia 2026 w wieku 86 lat zmarł Hal Barwood, scenarzysta i producent współpracujący z Georgem Lucasem i Stevenem Spielbergiem. Od poczatku lat 90. aż do 2003 roku był mocno związany z firmą...",
-   "source": "PPA (PL)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107569",
@@ -1981,14 +2131,6 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107569.jpg",
    "video": "3EPKwwZrnx4",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00110-EN.html",
-   "title": "Computer history: Jeff Bruette, Jack Tramiel & the miniature boss inside the PET",
-   "date": "2026-12-15T12:17Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107549",

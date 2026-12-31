@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-30T12:58Z",
+ "checked": "2026-12-31T13:18Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1371,6 +1371,18 @@
    "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-42"
   },
   {
+   "id": "dream210-2026",
+   "name": "Dream210 2026",
+   "start": "2026-12-27",
+   "end": "2026-12-30",
+   "cc": "DE",
+   "country": "Germany",
+   "city": "AKK Karlsruhe",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/dream210/dream210-2026"
+  },
+  {
    "id": "bepisdata-2027",
    "name": "Bepisdata 2027",
    "start": "2027-01-01",
@@ -1629,7 +1641,8 @@
    "city": "Warsaw",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/speccy-pl-party/speccy-pl-party-2027"
+   "url": "https://www.demoparty.net/speccy-pl-party/speccy-pl-party-2027",
+   "website": "https://party.speccy.pl/"
   },
   {
    "id": "outline-2027",
