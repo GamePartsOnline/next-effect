@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2026-12-31T13:18Z",
+ "checked": "2027-01-01T13:49Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -14,7 +14,8 @@
    "status": [
     "rescheduled"
    ],
-   "url": "https://www.demoparty.net/beacon/beaconlan-1-2026"
+   "url": "https://www.demoparty.net/beacon/beaconlan-1-2026",
+   "archived": true
   },
   {
    "id": "last-party-2026",
@@ -26,7 +27,8 @@
    "city": "Licheń Stary",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/last-party/last-party-2026"
+   "url": "https://www.demoparty.net/last-party/last-party-2026",
+   "archived": true
   },
   {
    "id": "dihalt-2026-winter",
@@ -38,7 +40,8 @@
    "city": "Afansevo villiage",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/dihalt/dihalt-2026-winter"
+   "url": "https://www.demoparty.net/dihalt/dihalt-2026-winter",
+   "archived": true
   },
   {
    "id": "rsync-2026",
@@ -50,7 +53,8 @@
    "city": "Leuven",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/rsync/rsync-2026"
+   "url": "https://www.demoparty.net/rsync/rsync-2026",
+   "archived": true
   },
   {
    "id": "operator-digitalfest-2026",
@@ -62,7 +66,8 @@
    "city": "Taipei",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/operator-digitalfest/operator-digitalfest-2026"
+   "url": "https://www.demoparty.net/operator-digitalfest/operator-digitalfest-2026",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-38",
@@ -74,7 +79,8 @@
    "city": "Villach",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-38"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-38",
+   "archived": true
   },
   {
    "id": "gerp-2026",
@@ -86,7 +92,8 @@
    "city": "Skövde Kulturhus",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/gerp/gerp-2026"
+   "url": "https://www.demoparty.net/gerp/gerp-2026",
+   "archived": true
   },
   {
    "id": "berlin-demoscene-meeting-january-2026",
@@ -98,7 +105,8 @@
    "city": "Berlin",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-january-2026"
+   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-january-2026",
+   "archived": true
   },
   {
    "id": "fjalldata-2026",
@@ -110,7 +118,8 @@
    "city": "Östersund",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/fjalldata/fjalldata-2026"
+   "url": "https://www.demoparty.net/fjalldata/fjalldata-2026",
+   "archived": true
   },
   {
    "id": "jumalauta-winterfarjan-2026",
@@ -122,7 +131,8 @@
    "city": "Helsinki",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/jumalauta/jumalauta-winterfarjan-2026"
+   "url": "https://www.demoparty.net/jumalauta/jumalauta-winterfarjan-2026",
+   "archived": true
   },
   {
    "id": "momentum-27",
@@ -134,7 +144,8 @@
    "city": "Almada",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/momentum/momentum-27"
+   "url": "https://www.demoparty.net/momentum/momentum-27",
+   "archived": true
   },
   {
    "id": "assembly-winter-2026",
@@ -146,7 +157,8 @@
    "city": "Helsinki",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/assembly/assembly-winter-2026"
+   "url": "https://www.demoparty.net/assembly/assembly-winter-2026",
+   "archived": true
   },
   {
    "id": "bcc-party-20",
@@ -158,7 +170,8 @@
    "city": "Berlin",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/bcc/bcc-party-20"
+   "url": "https://www.demoparty.net/bcc/bcc-party-20",
+   "archived": true
   },
   {
    "id": "boozedrome-winter-2026",
@@ -172,7 +185,8 @@
    "status": [
     "online"
    ],
-   "url": "https://www.demoparty.net/boozedrome/boozedrome-winter-2026"
+   "url": "https://www.demoparty.net/boozedrome/boozedrome-winter-2026",
+   "archived": true
   },
   {
    "id": "instanssi-2026",
@@ -184,7 +198,8 @@
    "city": "Jyväskylän Normaalikoulu",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/instanssi/instanssi-2026"
+   "url": "https://www.demoparty.net/instanssi/instanssi-2026",
+   "archived": true
   },
   {
    "id": "mountainbytes-2026",
@@ -196,7 +211,8 @@
    "city": "Dreiklang, Steinhausen",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/mountainbytes/mountainbytes-2026"
+   "url": "https://www.demoparty.net/mountainbytes/mountainbytes-2026",
+   "archived": true
   },
   {
    "id": "fioniadata-2026",
@@ -208,7 +224,8 @@
    "city": "Langeskov",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/fioniadata/fioniadata-2026"
+   "url": "https://www.demoparty.net/fioniadata/fioniadata-2026",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-39",
@@ -220,7 +237,8 @@
    "city": "Klagenfurt am Wörthersee",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-39"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-39",
+   "archived": true
   },
   {
    "id": "amiparty-35",
@@ -232,7 +250,8 @@
    "city": "Chełm",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/amiparty/amiparty-35"
+   "url": "https://www.demoparty.net/amiparty/amiparty-35",
+   "archived": true
   },
   {
    "id": "forever-2026",
@@ -244,7 +263,8 @@
    "city": "Slovakia",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/forever/forever-2026"
+   "url": "https://www.demoparty.net/forever/forever-2026",
+   "archived": true
   },
   {
    "id": "kozmos-2026",
@@ -256,7 +276,8 @@
    "city": "Finland",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/kozmos/kozmos-2026"
+   "url": "https://www.demoparty.net/kozmos/kozmos-2026",
+   "archived": true
   },
   {
    "id": "momentum-28",
@@ -268,7 +289,8 @@
    "city": "Lisbon",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/momentum/momentum-28"
+   "url": "https://www.demoparty.net/momentum/momentum-28",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-3a",
@@ -280,7 +302,8 @@
    "city": "Villach",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3a"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3a",
+   "archived": true
   },
   {
    "id": "the-gathering-2026",
@@ -292,7 +315,8 @@
    "city": "Hamar",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/the-gathering/the-gathering-2026"
+   "url": "https://www.demoparty.net/the-gathering/the-gathering-2026",
+   "archived": true
   },
   {
    "id": "lahti-copy-party-2026",
@@ -304,7 +328,8 @@
    "city": "Lahti",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/lahti-copy-party/lahti-copy-party-2026"
+   "url": "https://www.demoparty.net/lahti-copy-party/lahti-copy-party-2026",
+   "archived": true
   },
   {
    "id": "revision-2026",
@@ -316,7 +341,8 @@
    "city": "Saarbrücken",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/revision/revision-2026"
+   "url": "https://www.demoparty.net/revision/revision-2026",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-3b",
@@ -328,7 +354,8 @@
    "city": "Klagenfurt am Wörthersee",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3b"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3b",
+   "archived": true
   },
   {
    "id": "berlin-demoscene-meeting-april-2026",
@@ -340,7 +367,8 @@
    "city": "Berlin",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-april-2026"
+   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-april-2026",
+   "archived": true
   },
   {
    "id": "commodore-los-angeles-super-show-2026",
@@ -352,7 +380,8 @@
    "city": "Burbank: VFW USS Gudgeon Ship 8310",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/class/commodore-los-angeles-super-show-2026"
+   "url": "https://www.demoparty.net/class/commodore-los-angeles-super-show-2026",
+   "archived": true
   },
   {
    "id": "multimatograf-2026",
@@ -364,7 +393,8 @@
    "city": "Vologda",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/multimatograf/multimatograf-2026"
+   "url": "https://www.demoparty.net/multimatograf/multimatograf-2026",
+   "archived": true
   },
   {
    "id": "speccy-pl-party-2026",
@@ -376,7 +406,8 @@
    "city": "Warsaw",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/speccy-pl-party/speccy-pl-party-2026"
+   "url": "https://www.demoparty.net/speccy-pl-party/speccy-pl-party-2026",
+   "archived": true
   },
   {
    "id": "gemtos-2026",
@@ -388,7 +419,8 @@
    "city": "Saint-Just-en-Chaussée",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/gemtos/gemtos-2026"
+   "url": "https://www.demoparty.net/gemtos/gemtos-2026",
+   "archived": true
   },
   {
    "id": "buxton-bytes-2026",
@@ -400,7 +432,8 @@
    "city": "Buxton",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/buxton-bytes/buxton-bytes-2026"
+   "url": "https://www.demoparty.net/buxton-bytes/buxton-bytes-2026",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-3c",
@@ -412,7 +445,8 @@
    "city": "Gaming Museum Döbriach",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3c"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3c",
+   "archived": true
   },
   {
    "id": "birdie-36",
@@ -424,7 +458,8 @@
    "city": "Uppsala",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/birdie/birdie-36"
+   "url": "https://www.demoparty.net/birdie/birdie-36",
+   "archived": true
   },
   {
    "id": "outline-2026",
@@ -436,7 +471,8 @@
    "city": "RC Ommen",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/outline/outline-2026"
+   "url": "https://www.demoparty.net/outline/outline-2026",
+   "archived": true
   },
   {
    "id": "68k-inside-2026",
@@ -448,7 +484,8 @@
    "city": "Hämeenlinna",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/68k-inside/68k-inside-2026"
+   "url": "https://www.demoparty.net/68k-inside/68k-inside-2026",
+   "archived": true
   },
   {
    "id": "layerone-demoparty-2026",
@@ -460,7 +497,8 @@
    "city": "Pasadena Hilton",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/layerone/layerone-demoparty-2026"
+   "url": "https://www.demoparty.net/layerone/layerone-demoparty-2026",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-3d-1",
@@ -472,7 +510,8 @@
    "city": "Villach",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3d-1"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3d-1",
+   "archived": true
   },
   {
    "id": "moonshine-dragons-2026",
@@ -484,7 +523,8 @@
    "city": "Działkowiec Opolski",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/moonshine-dragons/moonshine-dragons-2026"
+   "url": "https://www.demoparty.net/moonshine-dragons/moonshine-dragons-2026",
+   "archived": true
   },
   {
    "id": "atk-lohja-summer-2026",
@@ -496,7 +536,8 @@
    "city": "Lohja",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/atk-lohja/atk-lohja-summer-2026"
+   "url": "https://www.demoparty.net/atk-lohja/atk-lohja-summer-2026",
+   "archived": true
   },
   {
    "id": "graffathon-2026",
@@ -508,7 +549,8 @@
    "city": "Espoo",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/graffathon/graffathon-2026"
+   "url": "https://www.demoparty.net/graffathon/graffathon-2026",
+   "archived": true
   },
   {
    "id": "x-2026",
@@ -520,7 +562,8 @@
    "city": "Someren",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/x/x-2026"
+   "url": "https://www.demoparty.net/x/x-2026",
+   "archived": true
   },
   {
    "id": "momentum-29",
@@ -532,7 +575,8 @@
    "city": "Almada",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/momentum/momentum-29"
+   "url": "https://www.demoparty.net/momentum/momentum-29",
+   "archived": true
   },
   {
    "id": "nova-26",
@@ -544,7 +588,8 @@
    "city": "Budleigh Salterton",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/nova/nova-26"
+   "url": "https://www.demoparty.net/nova/nova-26",
+   "archived": true
   },
   {
    "id": "atparty-2026",
@@ -556,7 +601,8 @@
    "city": "Boston",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/atparty/atparty-2026"
+   "url": "https://www.demoparty.net/atparty/atparty-2026",
+   "archived": true
   },
   {
    "id": "roma-exe-2026",
@@ -568,7 +614,8 @@
    "city": "Roma",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/roma-exe-2026"
+   "url": "https://www.demoparty.net/unique-event/roma-exe-2026",
+   "archived": true
   },
   {
    "id": "pt-weekender-x",
@@ -582,7 +629,8 @@
    "status": [
     "online"
    ],
-   "url": "https://www.demoparty.net/ptweekender/pt-weekender-x"
+   "url": "https://www.demoparty.net/ptweekender/pt-weekender-x",
+   "archived": true
   },
   {
    "id": "posadas-2026",
@@ -594,7 +642,8 @@
    "city": "Auditorio Municipal de Posadas",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/posadas/posadas-2026"
+   "url": "https://www.demoparty.net/posadas/posadas-2026",
+   "archived": true
   },
   {
    "id": "shadow-party-2026",
@@ -606,7 +655,8 @@
    "city": "Aubervilliers Gymnase Manouchian",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/shadow-party/shadow-party-2026"
+   "url": "https://www.demoparty.net/shadow-party/shadow-party-2026",
+   "archived": true
   },
   {
    "id": "sommarhack-2026",
@@ -618,7 +668,8 @@
    "city": "Grådö",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/sommarhack/sommarhack-2026"
+   "url": "https://www.demoparty.net/sommarhack/sommarhack-2026",
+   "archived": true
   },
   {
    "id": "lost-party-2026",
@@ -630,7 +681,8 @@
    "city": "Licheń Stary",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/lost-party/lost-party-2026"
+   "url": "https://www.demoparty.net/lost-party/lost-party-2026",
+   "archived": true
   },
   {
    "id": "black-valley-2026",
@@ -642,7 +694,8 @@
    "city": "Blaker Samfunnshus",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/black-valley/black-valley-2026"
+   "url": "https://www.demoparty.net/black-valley/black-valley-2026",
+   "archived": true
   },
   {
    "id": "dihalt-2026-summer",
@@ -654,7 +707,8 @@
    "city": "Nizhny Novgorod",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/dihalt/dihalt-2026-summer"
+   "url": "https://www.demoparty.net/dihalt/dihalt-2026-summer",
+   "archived": true
   },
   {
    "id": "impulse-2026",
@@ -666,7 +720,8 @@
    "city": "Porto",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/inercia/impulse-2026"
+   "url": "https://www.demoparty.net/inercia/impulse-2026",
+   "archived": true
   },
   {
    "id": "field-fx-2026",
@@ -678,7 +733,8 @@
    "city": "United Kingdom",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/fieldfx/field-fx-2026"
+   "url": "https://www.demoparty.net/fieldfx/field-fx-2026",
+   "archived": true
   },
   {
    "id": "vammala-party-2026",
@@ -690,7 +746,8 @@
    "city": "Ikaalinen",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/vammala-party-2026"
+   "url": "https://www.demoparty.net/unique-event/vammala-party-2026",
+   "archived": true
   },
   {
    "id": "edison-2026",
@@ -702,7 +759,8 @@
    "city": "M/S Borgila, Stockholm",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/edison/edison-2026"
+   "url": "https://www.demoparty.net/edison/edison-2026",
+   "archived": true
   },
   {
    "id": "arok-party-2026",
@@ -714,7 +772,8 @@
    "city": "Ajka Jégcsarnok - Ice Stadium",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/arok/arok-party-2026"
+   "url": "https://www.demoparty.net/arok/arok-party-2026",
+   "archived": true
   },
   {
    "id": "euskal-encounter-34",
@@ -726,7 +785,8 @@
    "city": "Bilbao Exhibition Centre (BEC)",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/euskal/euskal-encounter-34"
+   "url": "https://www.demoparty.net/euskal/euskal-encounter-34",
+   "archived": true
   },
   {
    "id": "pagadata-2026",
@@ -738,7 +798,8 @@
    "city": "Svalöv Folkets Hus",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/pagadata/pagadata-2026"
+   "url": "https://www.demoparty.net/pagadata/pagadata-2026",
+   "archived": true
   },
   {
    "id": "assembly-summer-2026",
@@ -750,7 +811,8 @@
    "city": "Helsinki",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/assembly/assembly-summer-2026"
+   "url": "https://www.demoparty.net/assembly/assembly-summer-2026",
+   "archived": true
   },
   {
    "id": "silly-venture-2026-se",
@@ -762,7 +824,8 @@
    "city": "Gdańsk",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/silly-venture/silly-venture-2026-se"
+   "url": "https://www.demoparty.net/silly-venture/silly-venture-2026-se",
+   "archived": true
   },
   {
    "id": "berlin-demoscene-meeting-july-2026",
@@ -774,7 +837,8 @@
    "city": "Berlin",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-july-2026"
+   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-july-2026",
+   "archived": true
   },
   {
    "id": "atari-days-nancy-2026",
@@ -786,7 +850,8 @@
    "city": "Tantonville",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/atari-days-nancy/atari-days-nancy-2026"
+   "url": "https://www.demoparty.net/atari-days-nancy/atari-days-nancy-2026",
+   "archived": true
   },
   {
    "id": "syntax-society-sommarhack-2026",
@@ -798,7 +863,8 @@
    "city": "Syntax Society, Landskrona",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/syntax-society/syntax-society-sommarhack-2026"
+   "url": "https://www.demoparty.net/syntax-society/syntax-society-sommarhack-2026",
+   "archived": true
   },
   {
    "id": "dunken-2026",
@@ -810,7 +876,8 @@
    "city": "Sweden",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/dunken/dunken-2026"
+   "url": "https://www.demoparty.net/dunken/dunken-2026",
+   "archived": true
   },
   {
    "id": "breakout-2026",
@@ -822,7 +889,8 @@
    "city": "Seevetal",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/breakout/breakout-2026"
+   "url": "https://www.demoparty.net/breakout/breakout-2026",
+   "archived": true
   },
   {
    "id": "undefined-summer-2026",
@@ -834,7 +902,8 @@
    "city": "Roschino village",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/undefined/undefined-summer-2026"
+   "url": "https://www.demoparty.net/undefined/undefined-summer-2026",
+   "archived": true
   },
   {
    "id": "evoke-2026",
@@ -846,7 +915,8 @@
    "city": "Köln",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/evoke/evoke-2026"
+   "url": "https://www.demoparty.net/evoke/evoke-2026",
+   "archived": true
   },
   {
    "id": "xenium-2026",
@@ -858,7 +928,8 @@
    "city": "Poland",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/xenium/xenium-2026"
+   "url": "https://www.demoparty.net/xenium/xenium-2026",
+   "archived": true
   },
   {
    "id": "byterapers-40th-anniversary-party",
@@ -870,7 +941,8 @@
    "city": "Finland",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/byterapers-40th-anniversary-party"
+   "url": "https://www.demoparty.net/unique-event/byterapers-40th-anniversary-party",
+   "archived": true
   },
   {
    "id": "jumalauta-2026",
@@ -882,7 +954,8 @@
    "city": "Finland",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/jumalauta/jumalauta-2026"
+   "url": "https://www.demoparty.net/jumalauta/jumalauta-2026",
+   "archived": true
   },
   {
    "id": "doreco-party-2026",
@@ -894,7 +967,8 @@
    "city": "Anröchte-Altenmellrich",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/doreco/doreco-party-2026"
+   "url": "https://www.demoparty.net/doreco/doreco-party-2026",
+   "archived": true
   },
   {
    "id": "xzentrix-2026",
@@ -906,7 +980,8 @@
    "city": "Gemeindesaal Seeshaupt",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/xzentrix/xzentrix-2026"
+   "url": "https://www.demoparty.net/xzentrix/xzentrix-2026",
+   "archived": true
   },
   {
    "id": "mysdata-2026",
@@ -918,7 +993,8 @@
    "city": "Karlskrona",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/mysdata/mysdata-2026"
+   "url": "https://www.demoparty.net/mysdata/mysdata-2026",
+   "archived": true
   },
   {
    "id": "psykoz-2026",
@@ -930,7 +1006,8 @@
    "city": "Finland",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/psykoz/psykoz-2026"
+   "url": "https://www.demoparty.net/psykoz/psykoz-2026",
+   "archived": true
   },
   {
    "id": "skrolli-party-2026",
@@ -942,7 +1019,8 @@
    "city": "Espoo",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/skrolli/skrolli-party-2026"
+   "url": "https://www.demoparty.net/skrolli/skrolli-party-2026",
+   "archived": true
   },
   {
    "id": "momentum-30",
@@ -954,7 +1032,8 @@
    "city": "Almada",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/momentum/momentum-30"
+   "url": "https://www.demoparty.net/momentum/momentum-30",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-3f",
@@ -966,7 +1045,8 @@
    "city": "Klagenfurt am Wörthersee",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3f"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-3f",
+   "archived": true
   },
   {
    "id": "akiba-executable-party-2026",
@@ -978,7 +1058,8 @@
    "city": "Tokio",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/akiba-executable-party-2026"
+   "url": "https://www.demoparty.net/unique-event/akiba-executable-party-2026",
+   "archived": true
   },
   {
    "id": "deadline-2026",
@@ -990,7 +1071,8 @@
    "city": "Berlin",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/deadline-berlin/deadline-2026"
+   "url": "https://www.demoparty.net/deadline-berlin/deadline-2026",
+   "archived": true
   },
   {
    "id": "hackfest-2026",
@@ -1002,7 +1084,8 @@
    "city": "Enschede",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/hackfest/hackfest-2026"
+   "url": "https://www.demoparty.net/hackfest/hackfest-2026",
+   "archived": true
   },
   {
    "id": "trsac-2026",
@@ -1014,7 +1097,8 @@
    "city": "Skødstrup",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/trsac/trsac-2026"
+   "url": "https://www.demoparty.net/trsac/trsac-2026",
+   "archived": true
   },
   {
    "id": "brown-birdie-2026",
@@ -1026,7 +1110,8 @@
    "city": "Delsbo",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/brown-birdie/brown-birdie-2026"
+   "url": "https://www.demoparty.net/brown-birdie/brown-birdie-2026",
+   "archived": true
   },
   {
    "id": "nrg-2026",
@@ -1038,7 +1123,8 @@
    "city": "Poznan",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/nrg-2026"
+   "url": "https://www.demoparty.net/unique-event/nrg-2026",
+   "archived": true
   },
   {
    "id": "vcc-40",
@@ -1050,7 +1136,8 @@
    "city": "Villach",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vcc-40"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vcc-40",
+   "archived": true
   },
   {
    "id": "benediction-coding-party-6",
@@ -1062,7 +1149,8 @@
    "city": "Lengronne",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/benediction-coding-party/benediction-coding-party-6"
+   "url": "https://www.demoparty.net/benediction-coding-party/benediction-coding-party-6",
+   "archived": true
   },
   {
    "id": "berlin-demoscene-meeting-october-2026",
@@ -1074,7 +1162,8 @@
    "city": "Berlin",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-october-2026"
+   "url": "https://www.demoparty.net/bsm/berlin-demoscene-meeting-october-2026",
+   "archived": true
   },
   {
    "id": "zoo-2026",
@@ -1086,7 +1175,8 @@
    "city": "Finland",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/zoo/zoo-2026"
+   "url": "https://www.demoparty.net/zoo/zoo-2026",
+   "archived": true
   },
   {
    "id": "flashparty-2026",
@@ -1098,7 +1188,8 @@
    "city": "Buenos Aires",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/flashparty/flashparty-2026"
+   "url": "https://www.demoparty.net/flashparty/flashparty-2026",
+   "archived": true
   },
   {
    "id": "atascii-compo-2026",
@@ -1112,7 +1203,8 @@
    "status": [
     "online"
    ],
-   "url": "https://www.demoparty.net/atascii-compo/atascii-compo-2026"
+   "url": "https://www.demoparty.net/atascii-compo/atascii-compo-2026",
+   "archived": true
   },
   {
    "id": "comparade-2026",
@@ -1124,7 +1216,8 @@
    "city": "Kirchenhaus Emmering",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/comparade/comparade-2026"
+   "url": "https://www.demoparty.net/comparade/comparade-2026",
+   "archived": true
   },
   {
    "id": "flashback-symposium-2026",
@@ -1136,7 +1229,8 @@
    "city": "Gemeindezentrum Hasengrund - Jößnitz, Plauen",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/flashback-symposium/flashback-symposium-2026"
+   "url": "https://www.demoparty.net/flashback-symposium/flashback-symposium-2026",
+   "archived": true
   },
   {
    "id": "silly-venture-2026-we",
@@ -1148,7 +1242,8 @@
    "city": "Gdańsk",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/silly-venture/silly-venture-2026-we"
+   "url": "https://www.demoparty.net/silly-venture/silly-venture-2026-we",
+   "archived": true
   },
   {
    "id": "syntax-party-2026",
@@ -1160,7 +1255,8 @@
    "city": "Melbourne",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/syntax/syntax-party-2026"
+   "url": "https://www.demoparty.net/syntax/syntax-party-2026",
+   "archived": true
   },
   {
    "id": "retroistanbul-2026",
@@ -1172,7 +1268,8 @@
    "city": "Çekmeköy/İstanbul",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/retroistanbul-2026"
+   "url": "https://www.demoparty.net/unique-event/retroistanbul-2026",
+   "archived": true
   },
   {
    "id": "bera-mayor-50-45",
@@ -1184,7 +1281,8 @@
    "city": "Tampere",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/bera-mayor-50-45"
+   "url": "https://www.demoparty.net/unique-event/bera-mayor-50-45",
+   "archived": true
   },
   {
    "id": "demosplash-2026",
@@ -1196,7 +1294,8 @@
    "city": "Pittsburgh",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/demosplash/demosplash-2026"
+   "url": "https://www.demoparty.net/demosplash/demosplash-2026",
+   "archived": true
   },
   {
    "id": "momentum-32",
@@ -1208,7 +1307,8 @@
    "city": "Braga",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/momentum/momentum-32"
+   "url": "https://www.demoparty.net/momentum/momentum-32",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-41",
@@ -1220,7 +1320,8 @@
    "city": "Villach",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-41"
+   "url": "https://www.demoparty.net/vintage-computing-carinthia/vintage-computing-carinthia-41",
+   "archived": true
   },
   {
    "id": "demoscensklubben-stockholm-november-2026",
@@ -1232,7 +1333,8 @@
    "city": "Sweden",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/demosceneklubben/demoscensklubben-stockholm-november-2026"
+   "url": "https://www.demoparty.net/demosceneklubben/demoscensklubben-stockholm-november-2026",
+   "archived": true
   },
   {
    "id": "dos-inside-2026",
@@ -1244,7 +1346,8 @@
    "city": "Helsinki",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/68k-inside/dos-inside-2026"
+   "url": "https://www.demoparty.net/68k-inside/dos-inside-2026",
+   "archived": true
   },
   {
    "id": "cyberdelia-c64-assembler-workshop",
@@ -1256,7 +1359,8 @@
    "city": "Beringen",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/cyberdelia-c64-assembler-workshop"
+   "url": "https://www.demoparty.net/unique-event/cyberdelia-c64-assembler-workshop",
+   "archived": true
   },
   {
    "id": "transmission64-2026",
@@ -1270,7 +1374,8 @@
    "status": [
     "online"
    ],
-   "url": "https://www.demoparty.net/transmission64/transmission64-2026"
+   "url": "https://www.demoparty.net/transmission64/transmission64-2026",
+   "archived": true
   },
   {
    "id": "demonights-021",
@@ -1282,7 +1387,8 @@
    "city": "Chaostreff Bern",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/demonights/demonights-021"
+   "url": "https://www.demoparty.net/demonights/demonights-021",
+   "archived": true
   },
   {
    "id": "inercia-2026",
@@ -1294,7 +1400,8 @@
    "city": "Almada",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/inercia/inercia-2026"
+   "url": "https://www.demoparty.net/inercia/inercia-2026",
+   "archived": true
   },
   {
    "id": "juldunken-2026",
@@ -1306,7 +1413,8 @@
    "city": "Sweden",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/dunken/juldunken-2026"
+   "url": "https://www.demoparty.net/dunken/juldunken-2026",
+   "archived": true
   },
   {
    "id": "ptweekender-nutcracker-madness-ii",
@@ -1320,7 +1428,8 @@
    "status": [
     "online"
    ],
-   "url": "https://www.demoparty.net/ptweekender/ptweekender-nutcracker-madness-ii"
+   "url": "https://www.demoparty.net/ptweekender/ptweekender-nutcracker-madness-ii",
+   "archived": true
   },
   {
    "id": "ren-xmas-party-2026",
@@ -1332,7 +1441,8 @@
    "city": "Helsinki",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/unique-event/ren-xmas-party-2026"
+   "url": "https://www.demoparty.net/unique-event/ren-xmas-party-2026",
+   "archived": true
   },
   {
    "id": "syntax-society-julhack-2026",
@@ -1344,7 +1454,8 @@
    "city": "Syntax Society, Landskrona",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/syntax-society/syntax-society-julhack-2026"
+   "url": "https://www.demoparty.net/syntax-society/syntax-society-julhack-2026",
+   "archived": true
   },
   {
    "id": "experience-2026",
@@ -1356,7 +1467,8 @@
    "city": "Budapest",
    "online": false,
    "status": [],
-   "url": "https://www.demoparty.net/experience/experience-2026"
+   "url": "https://www.demoparty.net/experience/experience-2026",
+   "archived": true
   },
   {
    "id": "vintage-computing-carinthia-42",
@@ -1381,21 +1493,6 @@
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/dream210/dream210-2026"
-  },
-  {
-   "id": "bepisdata-2027",
-   "name": "Bepisdata 2027",
-   "start": "2027-01-01",
-   "end": "2027-01-05",
-   "cc": "",
-   "country": "",
-   "city": "",
-   "online": true,
-   "status": [
-    "online"
-   ],
-   "url": "https://www.demoparty.net/unique-event/bepisdata-2027",
-   "website": "https://bepisdata.retroscene.org/"
   },
   {
    "id": "beacon-2027",
@@ -1775,6 +1872,18 @@
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/deadline-berlin/deadline-2027"
+  },
+  {
+   "id": "mountainbytes-2028",
+   "name": "MountainBytes 2028",
+   "start": "2028-02-18",
+   "end": "2028-02-20",
+   "cc": "CH",
+   "country": "Switzerland",
+   "city": "Dreiklang, Steinhausen",
+   "online": false,
+   "status": [],
+   "url": "https://www.demoparty.net/mountainbytes/mountainbytes-2028"
   }
  ]
 }
