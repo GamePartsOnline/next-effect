@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T13:26Z",
+ "checked": "2027-01-01T12:48Z",
  "total_checked": 273,
  "broken_count": 15,
  "redirected_count": 10,
@@ -34,6 +34,13 @@
   },
   {
    "file": "links.json",
+   "name": "Hatari (émulateur Atari ST)",
+   "url": "https://hatari.tuxfamily.org/",
+   "status": 0,
+   "error": "The read operation timed out"
+  },
+  {
+   "file": "links.json",
    "name": "AMP",
    "url": "https://amp.dascene.net",
    "status": 401,
@@ -62,6 +69,13 @@
   },
   {
    "file": "links.json",
+   "name": "AmigaImpact",
+   "url": "https://www.amigaimpact.org",
+   "status": 0,
+   "error": "The read operation timed out"
+  },
+  {
+   "file": "links.json",
    "name": "demoszene.de",
    "url": "https://www.demoszene.de",
    "status": 404,
@@ -80,20 +94,6 @@
    "url": "https://i-programmer.info/news/204/4603.html",
    "status": 403,
    "error": "Forbidden"
-  },
-  {
-   "file": "library.json",
-   "name": "Illegal Guys: A History of Digital Subcultures in Europe during the 1980s",
-   "url": "https://zeithistorische-forschungen.de/2-2012/4746",
-   "status": 502,
-   "error": "Bad Gateway"
-  },
-  {
-   "file": "library.json",
-   "name": "Computer Dealer Demos: Selling Home Computers with Bouncing Balls and Animated L",
-   "url": "https://digilab.uwr.edu.pl/en/dlibra/publication/111786/computer-dealer-demos-selling-home-computers-with-bouncing-balls-and-animated-logos-wasiak-patryk",
-   "status": 0,
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
   },
   {
    "file": "library.json",
