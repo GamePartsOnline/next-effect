@@ -1,6 +1,6 @@
 {
  "source": "https://www.demoparty.net",
- "checked": "2027-01-01T13:49Z",
+ "checked": "2027-01-02T12:27Z",
  "events": [
   {
    "id": "beaconlan-1-2026",
@@ -1493,19 +1493,6 @@
    "online": false,
    "status": [],
    "url": "https://www.demoparty.net/dream210/dream210-2026"
-  },
-  {
-   "id": "beacon-2027",
-   "name": "Beacon 2027",
-   "start": "2027-01-02",
-   "end": "2027-01-05",
-   "cc": "SE",
-   "country": "Sweden",
-   "city": "Conventum Örebro",
-   "online": false,
-   "status": [],
-   "url": "https://www.demoparty.net/beacon/beacon-2027",
-   "website": "https://beaconlan.se"
   },
   {
    "id": "atari-last-party-2027",

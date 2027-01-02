@@ -1,7 +1,178 @@
 {
- "checked": "2027-01-01T13:51Z",
+ "checked": "2027-01-02T12:28Z",
  "errors": [],
  "items": [
+  {
+   "url": "https://www.ppa.pl/aktualnosci/vasm-2-1-i-vlink-0-18b.html",
+   "title": "vasm 2.1 i vlink 0.18b | PPA.pl",
+   "date": "2027-01-02T11:53Z",
+   "summary": "Frank Wille przygotował nowe wersje pomocniczych narzędzi deweloperskich vasm oraz vlink . Szczegółowa lista wprowadzonych zmian znajduje się na stronie każdego z projektów. Czytaj więcej na stronie...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/iron-rails-2-0.html",
+   "title": "Iron Rails 2.0 | PPA.pl",
+   "date": "2027-01-02T08:30Z",
+   "summary": "Została wydana wersja 2.0 gry \"Iron Rails\". Jest to tytuł inspirowany planszówką \"Ticket To Ride\" (polski tytuł: \"Wsiąść do pociągu\"). Gracz kontroluje imperium kolejowe, zbierając karty pociągów,...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107744",
+   "title": "Wideload (Nostalgia)",
+   "date": "2027-01-02T08:25Z",
+   "summary": "cracktro / Commodore 64",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Wideload",
+   "group": "Nostalgia",
+   "type": "cracktro",
+   "platform": "Commodore 64",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107744.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/openttd-16-0-2701020836.html",
+   "title": "OpenTTD 16.0 | PPA.pl",
+   "date": "2027-01-02T07:30Z",
+   "summary": "Falke przygotował dla systemu AmigaOS 4 aktualizację portu gry \"OpenTTD\", czyli klona gry \"Transport Tycoon Deluxe\" opartego na bibliotece SDL. Dla przypomnienia jest to gra strategiczna z kategorii...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107743",
+   "title": "xtremepack v1.0 (Neural)",
+   "date": "2027-01-02T04:10Z",
+   "summary": "demotool / Windows",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "xtremepack v1.0",
+   "group": "Neural",
+   "type": "demotool",
+   "platform": "Windows",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107743.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.ppa.pl/aktualnosci/directory-opus-5-109.html",
+   "title": "Directory Opus 5.109 | PPA.pl",
+   "date": "2027-01-01T23:06Z",
+   "summary": "Dimitris \"MiDWaN\" Panokostas przygotował nową wersję programu Directory Opus 5.109. Zapisywanie układu pulpitu uwzględnia teraz podwójne listery wraz z katalogami, sortowaniem i aktywnym panelem,...",
+   "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2027-01-00008-EN.html",
+   "title": "Motocross racing game: Mud Flaps! 0.7",
+   "date": "2027-01-01T21:47Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2027-01-00007-EN.html",
+   "title": "Menu patch: MagicMenu 3.3",
+   "date": "2027-01-01T21:41Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107742",
+   "title": "Time for a bong (CPC iz dead)",
+   "date": "2027-01-01T21:39Z",
+   "summary": "demo / Amstrad CPC",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Time for a bong",
+   "group": "CPC iz dead",
+   "type": "demo",
+   "platform": "Amstrad CPC",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107742.gif",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/889/sndh-archive-2027",
+   "title": "SNDH-archive 2027",
+   "date": "2027-01-01T20:51Z",
+   "summary": "It's slowly becoming a tradition, the SNDH-archive releasing their yearly upgrade on January 1st. Although a little late in the day, the 2027 SNDH-archive is now available! As a...",
+   "source": "news.scene.org",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107741",
+   "title": "SNDH 2027 Intro (Atariscne.Org)",
+   "date": "2027-01-01T20:28Z",
+   "summary": "musicdisk / Atari ST",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "SNDH 2027 Intro",
+   "group": "Atariscne.Org",
+   "type": "musicdisk",
+   "platform": "Atari ST",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107741.png",
+   "video": "jE0l6ItF1ZA",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2027-01-00006-EN.html",
+   "title": "Railway strategy game: Iron Rails 2.0",
+   "date": "2027-01-01T20:25Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.amiga-news.de/en/news/AN-2027-01-00005-EN.html",
+   "title": "File manager and desktop with network access: Zorro 1.85 for AmigaOS 3.2",
+   "date": "2027-01-01T19:46Z",
+   "summary": "",
+   "source": "Amiga-News.de (DE)",
+   "kind": "news"
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107739",
+   "title": "ST Connexion Anthology (ST Connexion)",
+   "date": "2027-01-01T16:03Z",
+   "summary": "demo / Atari ST",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "ST Connexion Anthology",
+   "group": "ST Connexion",
+   "type": "demo",
+   "platform": "Atari ST",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107739.png",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107738",
+   "title": "new years disk 2027 (PPS)",
+   "date": "2027-01-01T15:45Z",
+   "summary": "demopack / Atari XL/XE",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "new years disk 2027",
+   "group": "PPS",
+   "type": "demopack",
+   "platform": "Atari XL/XE",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107738.gif",
+   "pouet_checked": true
+  },
+  {
+   "url": "https://www.pouet.net/prod.php?which=107737",
+   "title": "Bonne année 2027 (Wide Dot)",
+   "date": "2027-01-01T15:14Z",
+   "summary": "demo / Thomson",
+   "source": "pouet.net",
+   "kind": "prod",
+   "name": "Bonne année 2027",
+   "group": "Wide Dot",
+   "type": "demo",
+   "platform": "Thomson",
+   "screenshot": "https://content.pouet.net/files/screenshots/00107/00107737.gif",
+   "pouet_checked": true
+  },
   {
    "url": "https://www.pouet.net/prod.php?which=107736",
    "title": "Neurotoxin (Fairthwerk)",
@@ -52,6 +223,14 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107734.png",
    "video": "1NOZrzWootE",
    "pouet_checked": true
+  },
+  {
+   "url": "https://news.scene.org/news/888/vuadek-authentic-amiga-music-playback-and-retro-module-conversion",
+   "title": "vUADEk -  authentic Amiga music playback and retro module conversion",
+   "date": "2027-01-01T11:02Z",
+   "summary": "vUADEk (pronounced VWAH-dek) is a free, open-source music player and converter for Amiga and retro-computer music, created with the help of Claude. Unlike generic tracker players, vUADEk uses UADE to...",
+   "source": "news.scene.org",
+   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107733",
@@ -157,6 +336,14 @@
    "date": "2026-12-31T23:00Z",
    "summary": "Redakcja PPA życzy wszystkim wszelkiej pomyślności w Nowym Roku! Czytaj więcej na stronie www.ppa.pl »",
    "source": "PPA (PL)",
+   "kind": "news"
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=37487&rss",
+   "title": "Hagiler left Blazon",
+   "date": "2026-12-31T23:00Z",
+   "summary": "",
+   "source": "CSDb",
    "kind": "news"
   },
   {
@@ -390,6 +577,14 @@
   {
    "url": "https://csdb.dk/scener/?id=40160&rss",
    "title": "Freeze passed away. RIP.",
+   "date": "2026-12-30T23:00Z",
+   "summary": "",
+   "source": "CSDb",
+   "kind": "news"
+  },
+  {
+   "url": "https://csdb.dk/scener/?id=40159&rss",
+   "title": "Cichlid passed away. RIP.",
    "date": "2026-12-30T23:00Z",
    "summary": "",
    "source": "CSDb",
@@ -2043,14 +2238,6 @@
    "kind": "news"
   },
   {
-   "url": "https://www.ppa.pl/aktualnosci/oybed-0-5-3.html",
-   "title": "oybED 0.5.3 | PPA.pl",
-   "date": "2026-12-19T19:44Z",
-   "summary": "Edytor tekstu oybED otrzymał aktualizację. Wersja 0.5.3 zdejmuje wymaganie dotyczące konieczności posiadania MUI. Jeżeli w systemie nie zostanie wykryte w ogóle lub w odpowiedniej wersji, program...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107625",
    "title": "General Eight (midi sequencer)",
    "date": "2026-12-19T18:36Z",
@@ -2073,22 +2260,6 @@
    "kind": "video",
    "video": "EcTX69cLgkI",
    "channel": "psenough"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/amiga-podcast-odcinek-komediowy-11.html",
-   "title": "Amiga Podcast - Odcinek komediowy 11 | PPA.pl",
-   "date": "2026-12-19T14:35Z",
-   "summary": "Krzysztof Radzikowski wspólnie z Pianą zapraszają na ostatni tegoroczny Odcinek Komediowy. Gościem specjalnym będzie THEA1200, z którą to powalczymy na żywo na wizji. Transmisja odbędzie się 30...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://news.scene.org/news/849/reservoir-gods-universal-un-packer",
-   "title": "Reservoir Gods Universal (Un)Packer",
-   "date": "2026-12-19T14:12Z",
-   "summary": "Reservoir Gods bring you rg-pack, a universal (un)packer that supports over 100 families of Atari packers. Whilst there have been countless other utilities that...",
-   "source": "news.scene.org",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107624",
@@ -2115,14 +2286,6 @@
    "channel": "psenough"
   },
   {
-   "url": "https://www.ppa.pl/aktualnosci/nowe-szaty-lemmingow.html",
-   "title": "Nowe szaty Lemmingów | PPA.pl",
-   "date": "2026-12-18T23:14Z",
-   "summary": "Przy wykorzystaniu sztucznej inteligencji powstały dwie nowe odmiany pierwszej części gry \"Lemmings\". Lemmings Let's Groove! to odmiana, która rozszerza ścieżkę dźwiękową gry o utwory towarzyszące...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
    "url": "https://www.pouet.net/prod.php?which=107622",
    "title": "Perpetuum (XYNTEX)",
    "date": "2026-12-18T21:53Z",
@@ -2135,46 +2298,6 @@
    "platform": "MacOS",
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107622.jpg",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00123-EN.html",
-   "title": "Print-/PDF magazine: Amiga Addict, issue 46",
-   "date": "2026-12-18T19:59Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00122-EN.html",
-   "title": "Video: Amiga Coding Episode 1",
-   "date": "2026-12-18T19:51Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/whatsami-1-41.html",
-   "title": "WhatsAmi 1.41 | PPA.pl",
-   "date": "2026-12-18T19:23Z",
-   "summary": "WhatsAmi, amigowy klient zapewniający komunikację z serwerami WhatsApp, to stale rozwijane narzędzie. Ostatnie kilka wersji wniosło do programu poprawki zgłoszonych błędów, pojawiły się nowe wtyczki...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/nanomig-kieszonkowa-amiga-z-aga.html",
-   "title": "NanoMig - kieszonkowa Amiga z AGA | PPA.pl",
-   "date": "2026-12-18T19:16Z",
-   "summary": "NanoMig (MiSTle-Dev/NanoMig) to otwartoźródłowy port rdzenia Minimig (bazującego na kodzie z MiSTera) przeniesiony na tanie, miniaturowe płytki rozwojowe FPGA - głównie z rodziny Sipeed Tang (Tang...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/igame-3-0-0.html",
-   "title": "iGame 3.0.0 | PPA.pl",
-   "date": "2026-12-18T18:50Z",
-   "summary": "George \"walkero\" Sokianos przygotował aktualizację iGame. Jest to graficzny frontend, oparty na MUI, który służy do uruchamiania własnych kolekcji gier WHDLoad (i nie tylko). W najnowszej wersji...",
-   "source": "PPA (PL)",
-   "kind": "news"
   },
   {
    "url": "https://www.pouet.net/prod.php?which=107621",
@@ -2204,30 +2327,6 @@
    "screenshot": "https://content.pouet.net/files/screenshots/00107/00107620.jpg",
    "video": "mjtmwwECoGM",
    "pouet_checked": true
-  },
-  {
-   "url": "https://www.ppa.pl/aktualnosci/lands-of-lore.html",
-   "title": "Lands of Lore | PPA.pl",
-   "date": "2026-12-18T05:22Z",
-   "summary": "Jardel \"CFOU!\" Bertrand przygotował dla AmigaOS 3 port gry \"Lands of Lore: The Throne of Chaos\". Jest to kultowy tytuł spod szyldu Westwood Studios. Port został rozszerzony o dodatkowe funkcje...",
-   "source": "PPA (PL)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00121-EN.html",
-   "title": "WHDLoad frontend: iGame 3.0.0 for AmigaOS 3/4, MorphOS",
-   "date": "2026-12-18T05:20Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
-  },
-  {
-   "url": "https://www.amiga-news.de/en/news/AN-2026-12-00120-EN.html",
-   "title": "Shoot'em Up: Demo version of Analogue Squadron",
-   "date": "2026-12-18T05:14Z",
-   "summary": "",
-   "source": "Amiga-News.de (DE)",
-   "kind": "news"
   },
   {
    "url": "https://www.youtube.com/watch?v=PYy9xKAoFN8",
